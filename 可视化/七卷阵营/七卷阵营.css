@@ -1,0 +1,38 @@
+.toolbar { margin: 22px 0 16px; }
+.toolbar button { display:flex; align-items:center; gap:8px; flex:auto; justify-content:center; }
+.toolbar img { width:36px; height:36px; object-fit:contain; }
+.layout { display:grid; grid-template-columns:minmax(0,1fr) 340px; gap:16px; }
+.layout header { display:flex; align-items:center; justify-content:space-between; padding:10px; border-bottom:1px solid var(--line); }
+.layout h2, h3 { margin:0; color:var(--accent); font-size:18px; }
+#crest, #summary, .faction-note, .page-note { color:var(--muted); font-size:14px; }
+.faction-note { margin-top:8px; line-height:1.55; }
+.page-note { margin:16px 0 0; line-height:1.55; }
+#graph { position:relative; }
+#graph svg { position:absolute; width:100%; height:100%; }
+.person { position:absolute; transform:translate(-50%,-50%); }
+.person a { position:absolute; top:100%; right:0; font-size:12px; padding:2px 7px; background:var(--well); border-radius:5px; }
+#graph button { width:100%; justify-content:center; text-align:center; min-height:64px; padding:6px; }
+#graph .card-name { font-size:15px; }
+#graph .card-note { font-size:12px; color:var(--tint); }
+#graph button[aria-pressed=true] { border-color:var(--tint); background:#39304c; }
+polyline { fill:none; vector-effect:non-scaling-stroke; stroke:currentColor; stroke-width:2; }
+.亲子, .同阵营 { color:var(--muted); }
+.骑士, .前骑士 { color:var(--accent); }
+.真身 { color:var(--purple); }
+.前骑士, .真身 { stroke-dasharray:5 4; }
+button.dim { opacity:.28; }
+polyline.dim { opacity:.12; }
+.dim:hover, .dim:focus-visible { opacity:1; }
+#relations { padding:0; list-style:none; font-size:14px; }
+#relations li { display:flex; align-items:center; padding:10px 0; border-top:1px solid var(--line); }
+#relations small { margin:0 10px; padding:1px 6px; background:var(--well); border-radius:5px; }
+@media(max-width:950px) { .layout { grid-template-columns:1fr; } }
+@media(max-width:560px) {
+  #graph .avatar { display:none; }
+  #graph .card-name { font-size:13px; }
+  #graph button { padding:2px; }
+  .toolbar { gap:6px; }
+  .toolbar button { width:48%; padding:4px; font-size:13px; }
+  .toolbar img { width:26px; height:26px; }
+}
+

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>影实圆桌骑士团席次</title>
+  <link rel="stylesheet" href="../影实界面.css">
+  <link rel="stylesheet" href="../影实工具.css">
+  <link rel="stylesheet" href="圆桌骑士.css">
+  <script defer src="圆桌骑士数据.js"></script>
+  <script defer src="圆桌骑士.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="mast">
+      <div>
+        <h1>圆桌骑士团席次</h1>
+        <p>迪亚波罗斯教团最高干部 · 第 1～12 席 · 含替换与位次变动</p>
+      </div>
+      <nav aria-label="影实资料">
+        <a href="../../index.html">首页</a>
+        <a href="../../角色设定卡/影实角色档案.html">档案</a>
+        <a href="../影实生日表.html">生日表</a>
+        <a href="../影实个人房间.html">个人房间</a>
+        <a href="../影实人物关系.html">人物关系</a>
+        <a href="../七卷阵营/影实七卷阵营.html">七卷阵营</a>
+        <a href="影实圆桌骑士.html" aria-current="page">圆桌骑士</a>
+        <a href="../../时间线/影实时间线_可视化.html">剧情时间线</a>
+      </nav>
+    </header>
+
+    <p class="banner" id="pending-note"></p>
+    <p class="banner" id="scope-note" style="margin-top:10px"></p>
+    <p class="banner" id="spoiler-note" style="margin-top:10px"></p>
+
+    <div class="toolbar" aria-label="视图切换">
+      <button type="button" class="control" data-view="round" aria-pressed="true">席位圆桌</button>
+      <button type="button" class="control" data-view="succession">历代更替</button>
+    </div>
+    <div class="toolbar" id="era-tabs" aria-label="阶段快照"></div>
+
+    <div class="layout" id="round-wrap">
+      <section class="panel round-panel">
+        <header>
+          <h2 id="era-title">判明一览</h2>
+        </header>
+        <p class="era-blurb" id="era-blurb"></p>
+        <div class="round-stage" id="round-stage">
+          <svg viewBox="0 0 100 100" aria-hidden="true"></svg>
+          <div class="center-label">
+            <b>圆桌骑士团</b>
+            <span>Knights of Rounds<br>点击席位查看历代</span>
+          </div>
+          <div id="seat-nodes"></div>
+        </div>
+      </section>
+      <aside class="panel aside" id="aside-body" aria-live="polite"></aside>
+    </div>
+
+    <div class="succession-grid" id="succession-grid" aria-label="历代更替"></div>
+
+    <section class="section" aria-labelledby="name-only-title">
+      <h2 id="name-only-title" class="panel-title">仅有名字、席次不明</h2>
+      <div class="name-only" id="name-only"></div>
+    </section>
+
+    <p class="page-note">
+      底本为非官方情报站整理，非原作官方设定表。仓库译名尚未统一；本页人名暂与时间线习惯对齐（如芬里尔、谢尔盖、尼尔森）。
+      「升席／替换」标签用于标示位次变动类型，便于对照后续《七影列传》补全。
+    </p>
+  </main>
+</body>
+</html>

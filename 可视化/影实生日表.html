@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>影实生日表</title>
+  <link rel="stylesheet" href="影实界面.css">
+  <link rel="stylesheet" href="影实工具.css">
+  <script defer src="影实可视化数据.js"></script>
+  <script defer src="影实工具.js"></script>
+  <script defer src="影实生日表.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="mast">
+      <div><h1>影实生日表</h1><p>查看近期生日，或按月份和角色查找全年记录。</p></div>
+      <nav aria-label="影实资料"><a href="../index.html">首页</a><a href="../角色设定卡/影实角色档案.html">档案</a><a href="影实生日表.html" aria-current="page">生日表</a><a href="影实个人房间.html">个人房间</a><a href="影实人物关系.html">人物关系</a><a href="../时间线/影实时间线_可视化.html">剧情时间线</a></nav>
+    </header>
+    <div class="section toolbar" aria-label="生日筛选">
+      <label>角色 <input id="birthday-search" type="search" placeholder="姓名、化名或别名"></label>
+      <label>月份 <select id="birthday-month"><option value="">全年</option></select></label>
+      <button id="birthday-reset" class="control" type="button" hidden>查看全部</button>
+      <output id="birthday-count" role="status" class="muted"></output>
+    </div>
+    <div class="birthday-layout section">
+      <section class="calendar-main" aria-labelledby="calendar-title">
+        <h2 class="panel-title" id="calendar-title">全年日历</h2>
+        <div class="months" id="birthday-calendar"></div>
+      </section>
+      <aside class="calendar-aside" aria-label="生日速查">
+        <section class="panel"><h2 class="panel-title">接下来的生日</h2><ul class="birthday-list" id="birthday-next"></ul><p class="muted small" id="birthday-today"></p></section>
+        <section class="panel"><h2 class="panel-title">暗影与七影</h2><ul class="birthday-list" id="birthday-seven"></ul></section>
+      </aside>
+    </div>
+    <p class="source-line">日期依据项目本地生日表。<a href="影实时间整理.md">查看原表整理</a></p>
+  </main>
+</body>
+</html>

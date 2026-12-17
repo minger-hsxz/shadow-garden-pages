@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>影实人物关系</title>
+  <link rel="stylesheet" href="影实界面.css">
+  <link rel="stylesheet" href="影实工具.css">
+  <script defer src="影实可视化数据.js"></script>
+  <script defer src="影实工具.js"></script>
+  <script defer src="影实人物关系.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="mast">
+      <div><h1>影实人物关系</h1><p>按部门查看暗影花园，或选一位角色查阅其隶属、治疗与互动关系。</p></div>
+      <nav aria-label="影实资料"><a href="../index.html">首页</a><a href="../角色设定卡/影实角色档案.html">档案</a><a href="影实生日表.html">生日表</a><a href="影实个人房间.html">个人房间</a><a href="影实人物关系.html" aria-current="page">人物关系</a><a href="七卷阵营/影实七卷阵营.html">七卷阵营</a><a href="圆桌骑士/影实圆桌骑士.html">圆桌骑士</a><a href="../时间线/影实时间线_可视化.html">剧情时间线</a></nav>
+    </header>
+    <div class="toolbar section" aria-label="关系视图">
+      <button type="button" class="control" id="network-org-button" aria-pressed="true">组织架构</button>
+      <button type="button" class="control" id="network-person-button" aria-pressed="false">人物关系</button>
+      <label>角色 <select id="network-person"><option value="">选择角色</option></select></label>
+    </div>
+    <section class="section" id="network-org" aria-label="组织架构"></section>
+    <section class="section" id="network-focus" aria-labelledby="network-title" hidden>
+      <header class="network-heading"><div><h2 class="panel-title" id="network-title" tabindex="-1"></h2><p class="muted" id="network-subtitle"></p></div><a id="network-profile">打开角色档案 ↗</a></header>
+      <div id="network-filters" class="toolbar network-filters" aria-label="关系类型"></div>
+      <div class="panel network-panel">
+        <p class="small muted network-instruction">点连线查看日文原文与中文释义，点头像切换中心人物。</p>
+        <div id="network-graph" class="network-graph">
+          <canvas id="network-lines" aria-hidden="true"></canvas>
+          <div id="network-left" class="network-side"></div><div id="network-center"></div><div id="network-right" class="network-side"></div>
+        </div>
+        <p class="small muted" id="network-empty" hidden>这一类在关系图里没有记录。</p>
+      </div>
+      <h3 class="network-detail-title">关系明细</h3>
+      <div id="network-details" class="network-details"></div>
+    </section>
+    <dialog class="panel edge-dialog" id="edge-dialog" aria-labelledby="edge-title">
+      <header><h2 id="edge-title" class="panel-title"></h2><form method="dialog"><button class="control" type="submit">关闭</button></form></header>
+      <ul id="edge-quotes"></ul>
+    </dialog>
+    <p class="source-line"><a href="../手游官网关系图/中文版/暗影庭园组织关系图.png">官网组织图（中文版）</a><a href="../手游官网关系图/组内关系图.jpg">官网日文原图</a><a href="../手游官网关系图/关系整合.md">关系整理与出处</a><a id="network-original" hidden>当前人物原图</a></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>影实个人房间</title>
+  <link rel="stylesheet" href="影实界面.css">
+  <link rel="stylesheet" href="影实工具.css">
+  <script defer src="影实可视化数据.js"></script>
+  <script defer src="影实工具.js"></script>
+  <script defer src="影实个人房间.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="mast">
+      <div><h1>影实个人房间</h1><p>暗影与七影的 24 小时安排，含原表汇总与全员对照。</p></div>
+      <nav aria-label="影实资料"><a href="../index.html">首页</a><a href="../角色设定卡/影实角色档案.html">档案</a><a href="影实生日表.html">生日表</a><a href="影实个人房间.html" aria-current="page">个人房间</a><a href="影实人物关系.html">人物关系</a><a href="../时间线/影实时间线_可视化.html">剧情时间线</a></nav>
+    </header>
+    <div class="toolbar section">
+      <label>角色 <select id="room-person"></select></label>
+      <a id="room-profile">打开角色档案 ↗</a>
+    </div>
+    <div class="room-layout section">
+      <section class="panel" aria-labelledby="room-title">
+        <h2 class="panel-title" id="room-title"></h2>
+        <div id="room-day"></div>
+        <p id="room-empty" class="muted" hidden>原表暂无这位角色的日程。</p>
+      </section>
+      <aside class="panel" aria-labelledby="summary-title">
+        <h2 class="panel-title" id="summary-title">睡眠与训练</h2>
+        <div class="legend"><span class="k-sleep">睡眠</span><span class="k-duty">训练／任务</span></div>
+        <div id="room-summary"></div>
+        <p class="muted small">条形长度取原表主数字。括注保留原表统计口径。</p>
+      </aside>
+    </div>
+    <details class="panel section room-compare">
+      <summary>全员 24 小时对照</summary>
+      <div class="table-scroll"><table id="room-compare"></table></div>
+    </details>
+    <p class="source-line">伽马、伊普西龙在原表无日程。原表末列的活动分类另有保留。<a href="影实时间整理.md">查看原表整理</a></p>
+  </main>
+</body>
+</html>

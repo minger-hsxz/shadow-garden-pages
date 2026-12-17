@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>影实七卷阵营</title>
+  <link rel="stylesheet" href="../影实界面.css">
+  <link rel="stylesheet" href="../影实工具.css">
+  <link rel="stylesheet" href="七卷阵营.css">
+  <script defer src="七卷阵营数据.js"></script>
+  <script defer src="七卷阵营.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="mast">
+      <div>
+        <h1>影实七卷阵营</h1>
+        <p>精灵国王位继承战 · 选择阵营，点击人物查看直接关系。</p>
+      </div>
+      <nav aria-label="影实资料">
+        <a href="../../index.html">首页</a>
+        <a href="../../角色设定卡/影实角色档案.html">档案</a>
+        <a href="../影实生日表.html">生日表</a>
+        <a href="../影实个人房间.html">个人房间</a>
+        <a href="../影实人物关系.html">人物关系</a>
+        <a href="影实七卷阵营.html" aria-current="page">七卷阵营</a>
+        <a href="../圆桌骑士/影实圆桌骑士.html">圆桌骑士</a>
+        <a href="../../时间线/影实时间线_可视化.html">剧情时间线</a>
+      </nav>
+    </header>
+
+    <div class="toolbar" id="faction-tabs" aria-label="阵营切换"></div>
+    <div class="layout">
+      <section class="panel network-panel">
+        <header><h2 id="title"></h2><span id="crest"></span></header>
+        <div id="graph"><svg aria-hidden="true"></svg></div>
+      </section>
+      <aside class="panel">
+        <h2>阵营概览</h2>
+        <p id="summary"></p>
+        <p id="note" class="faction-note" hidden></p>
+        <h3 id="focus-title"></h3>
+        <ul id="relations" aria-live="polite"></ul>
+        <button class="control" id="reset" hidden>显示全部关系</button>
+      </aside>
+    </div>
+    <p class="page-note">队伍标志：保守派、改革派、王弟派、三越派出自漫画，经 GPT 彩色化；阳之泉与荒野四天王为 GPT 设计。整体统一金边，并以配色区分各派。</p>
+  </main>
+</body>
+</html>

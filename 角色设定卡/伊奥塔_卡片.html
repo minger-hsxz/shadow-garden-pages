@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>伊奥塔 · 角色设定卡</title>
+<style>
+  :root {
+    --bg: #10131a;
+    --panel: #1a2030;
+    --line: #2e3850;
+    --text: #efe8e2;
+    --muted: #9aa3b5;
+    --accent: #f0a0c0;
+    --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: var(--font); color: var(--text);
+    background:
+      radial-gradient(800px 420px at 10% 0%, #3a2040 0%, transparent 55%),
+      radial-gradient(700px 400px at 100% 20%, #1a3050 0%, transparent 50%),
+      var(--bg);
+    min-height: 100vh;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 56px; }
+  h1 { margin: 0 0 6px; font-size: 26px; }
+  .sub { color: var(--muted); font-size: 13px; margin-bottom: 18px; line-height: 1.55; }
+  .grid {
+    display: grid; grid-template-columns: 300px 1fr; gap: 16px; align-items: start;
+  }
+  @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+  .shot {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 14px;
+    padding: 10px; overflow: hidden;
+  }
+  .shot img { width: 100%; display: block; border-radius: 8px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px;
+  }
+  .quote {
+    font-size: 15px; color: var(--accent); margin: 0 0 4px; font-style: italic;
+  }
+  .quote-jp { font-size: 12px; color: var(--muted); margin: 0 0 14px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { padding: 8px 6px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  th { width: 88px; color: var(--muted); font-weight: 600; }
+  .bio { margin-top: 14px; font-size: 13px; line-height: 1.65; color: #d7d0c8; }
+  .bio .orig { color: var(--muted); font-size: 12px; margin-top: 6px; }
+  .pill {
+    display: inline-block; margin: 2px 4px 2px 0; padding: 3px 9px; border-radius: 999px;
+    background: #2a3348; font-size: 12px;
+  }
+  .note {
+    margin-top: 16px; padding: 12px 14px; border-radius: 10px;
+    background: #151a24; border: 1px solid var(--line); font-size: 13px; color: var(--muted); line-height: 1.6;
+  }
+  a { color: #93c5fd; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>伊奥塔 <span style="color:var(--muted);font-size:18px;font-weight:500;">イオタ / Iota</span></h1>
+  <p class="sub">手游《影之实力者 Master of Garden》游戏内资料卡整理 · 截图已本地保存</p>
+
+  <div class="grid">
+    <div class="shot">
+      <img src="assets/iota_profile_mog.webp" alt="伊奥塔游戏内资料卡截图" />
+    </div>
+    <div class="card">
+      <p class="quote">「Ciao！我是诺维姆·西尔瓦～！」</p>
+      <p class="quote-jp">原文：チャオ！ ノウェム・シルワで～す！</p>
+      <table>
+        <tr><th>年龄</th><td><strong>20</strong></td></tr>
+        <tr><th>生日</th><td><strong>4 / 18</strong></td></tr>
+        <tr><th>喜欢</th><td><span class="pill">海</span><span class="pill">森林</span><span class="pill">跳舞</span></td></tr>
+        <tr><th>苦手</th><td><span class="pill">葱</span></td></tr>
+        <tr><th>种族</th><td>兽人（兔型）</td></tr>
+        <tr><th>CV</th><td>丰崎爱生</td></tr>
+        <tr><th>所属</th><td>暗影花园经营部 · Numbers 9（组织编号） · 伽马直属</td></tr>
+        <tr><th>对外化名</th><td>诺维姆·西尔瓦（ノウェム・シルワ / Novem Silva）；三越商会网红，常驻格拉兹海姆</td></tr>
+        <tr><th>加入前旧名</th><td>露露（ルールー，暂译）</td></tr>
+      </table>
+      <div class="bio">
+        <div><strong>介绍文</strong></div>
+        暗影花园 Numbers 9 号。原本是巡回各村、跳仪式之舞的森之民。
+        <div class="orig">原文：『シャドウガーデン』9番目のナンバーズ。もともとは村々を巡り、儀式の舞を踊る森の民だった。</div>
+      </div>
+      <div class="note">
+        <strong>时间线</strong>：按资料卡年龄 20、主线参照约 CC 15 反推 → 出生 <strong>BC 5</strong>（口径同拉姆达/纽）。
+        生日已与生日表 4/18 对齐，已写入剧情时间线 Excel / HTML。<br />
+        对照：<a href="https://altema.jp/kagemasu/chara/220" target="_blank" rel="noopener">Altema 伊奥塔页</a>
+        （年龄/喜好与截图一致；站内一般不写生日）
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

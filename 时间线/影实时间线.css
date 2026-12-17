@@ -1,0 +1,39 @@
+.timeline-views a { display: inline-flex; align-items: center; text-decoration: none; }
+.timeline-views [aria-current="page"] { background: #32283f; color: var(--accent); border-color: #8a7351; }
+.timeline-views .download { margin-left: auto; text-decoration: underline; }
+.timeline-controls label:first-child { flex: 1 1 240px; }
+.timeline-controls input { width: 100%; }
+.timeline-controls #timeline-categories { gap: 5px; }
+.timeline-controls #timeline-categories button { min-height: 32px; font-size: 13px; }
+.timeline-count { margin: 12px 0 21px; font-size: 13px; }
+.era { display: grid; grid-template-columns: minmax(68px, .16fr) minmax(0, 1fr); gap: clamp(8px, 2vw, 23px); align-items: start; margin-bottom: 16px; }
+.era > h2 { position: sticky; top: 12px; color: var(--accent); font-size: clamp(18px, 3vw, 29px); }
+.era-entries { margin: 0; padding: 0; list-style: none; }
+.time-block { position: relative; border-left: 1px solid #6c5a81; padding: 0 0 12px clamp(12px, 2vw, 24px); }
+.time-block:last-child { padding-bottom: 1px; }
+.time-block > h3 { margin-bottom: 6px; color: var(--accent); font-size: 15px; }
+.time-block::before { content: ""; position: absolute; left: -5px; top: 8px; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
+.timeline-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+.event { padding: 10px 12px; display: grid; gap: 5px; align-content: start; }
+.event .event-tags, .event-links { display: flex; flex-wrap: wrap; gap: 3px 7px; }
+.event .tag { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 5px; background: #302641; color: #e0ccfa; }
+.event .surface { background: #263349; color: #bbd4f6; }
+.event .cult { background: #452c39; color: #f5bdd0; }
+.event .other { background: #3b3025; color: #ecca95; }
+.event .date { border: 1px solid #615438; background: transparent; color: var(--accent); }
+.event p { font-size: 14px; overflow-wrap: anywhere; }
+.event-links { font-size: 12px; }
+.timeline-sheet .panel { padding: 0; }
+.timeline-sheet table { min-width: 1050px; }
+.timeline-sheet td, .timeline-sheet tbody th { white-space: pre-wrap; line-height: 1.6; border-right: 1px solid var(--line); }
+.timeline-sheet th, .timeline-sheet td { font-size: 13px; }
+.timeline-sheet thead th { background: #292238; color: var(--fg); }
+.timeline-sheet tbody th { min-width: 115px; color: var(--accent); background: var(--well); }
+.source-line div { margin-top: 4px; }
+@media(max-width: 810px) { .timeline-cards { grid-template-columns: 1fr; } }
+@media(max-width: 550px) {
+  .era { grid-template-columns: 1fr; gap: 5px; }
+  .era > h2 { position: static; }
+  .era-entries { padding-left: 5px; }
+  .timeline-views .download { margin-left: 0; }
+}

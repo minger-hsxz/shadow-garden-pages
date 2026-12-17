@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phantom Echoes 战斗档案</title>
+<link rel="stylesheet" href="../可视化/影实界面.css">
+<style>
+.page{max-width:1050px}.fighter-nav{display:flex;flex-wrap:wrap;gap:10px 20px;margin:24px 0}
+.fighter{display:grid;grid-template-columns:minmax(160px,.8fr) minmax(0,1fr);align-items:center;gap:20px;margin-bottom:16px;padding:16px 28px;border:1px solid var(--line);border-radius:15px;background:radial-gradient(ellipse at 12% 60%,#46345b,transparent 58%),var(--panel);scroll-margin-top:16px}
+.fighter:target{border-color:var(--accent)}.fighter img{width:100%;height:290px;object-fit:contain}.fighter h2{margin:0;font-size:clamp(22px,4vw,32px)}.fighter p{line-height:1.65}.style{color:var(--accent)}.story,.credits{color:var(--muted)}.back{font-size:.9rem}.credits{display:flex;flex-wrap:wrap;gap:8px 20px;margin:25px 0}
+@media(max-width:620px){.fighter{grid-template-columns:1fr;gap:6px;padding:14px 20px}.fighter img{height:200px}}
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="mast"><div><h1>Phantom Echoes 战斗档案</h1><p>《想要成为影之实力者！Phantom Echoes》</p></div>
+    <nav aria-label="影实资料"><a href="../index.html">首页</a><a href="影实角色档案.html">返回角色档案</a></nav>
+  </header>
+  <nav class="fighter-nav" aria-label="角色战斗档案"><a href="#alpha">阿尔法</a><a href="#delta">德尔塔</a><a href="#epsilon">伊普西龙</a><a href="#zeta">泽塔</a></nav>
+    <article class="fighter" id="alpha" aria-labelledby="name-alpha">
+      <img src="assets/pe/alpha.webp" alt="阿尔法的新游戏官网立绘">
+      <div><h2 id="name-alpha">阿尔法</h2><p class="style">均衡型 · 终结技</p>
+        <p>普通攻击与技能都能作为主要输出。技能命中会累积终结技槽，槽满后长按普攻键释放终结技。</p><p class="story">为查清暗影为何刀剑相向，她在伽马和希妲的支援下调查圣域。</p>
+        <a class="back" href="影实角色档案.html#%E8%A7%92%E8%89%B2=alpha">查看角色档案 →</a>
+      </div>
+    </article>
+    <article class="fighter" id="delta" aria-labelledby="name-delta">
+      <img src="assets/pe/delta.webp" alt="德尔塔的新游戏官网立绘">
+      <div><h2 id="name-delta">德尔塔</h2><p class="style">连续攻击 · 兽化</p>
+        <p>命中敌人可累积兽化槽，让普攻更快、更强。受伤会消耗兽化槽，可借技能的无敌时间和精准闪避维持连击。</p><p class="story">七影第四席。她很期待在圣域里使出全力，和暗影玩一场捉迷藏。</p>
+        <a class="back" href="影实角色档案.html#%E8%A7%92%E8%89%B2=delta">查看角色档案 →</a>
+      </div>
+    </article>
+    <article class="fighter" id="epsilon" aria-labelledby="name-epsilon">
+      <img src="assets/pe/epsilon.webp" alt="伊普西龙的新游戏官网立绘">
+      <div><h2 id="name-epsilon">伊普西龙</h2><p class="style">远程技能 · 节奏与音符</p>
+        <p>远程技能造成伤害时积累节奏。节奏满后长按普攻进入强化状态，此时用技能造成伤害可累积音符。音符满后，再次长按普攻就能打出更强的一击。</p><p class="story">擅长精细控制魔力。她先一步进入圣域，与阿尔法等人失散，发现魔力未受削弱后继续调查。</p>
+        <a class="back" href="影实角色档案.html#%E8%A7%92%E8%89%B2=epsilon">查看角色档案 →</a>
+      </div>
+    </article>
+    <article class="fighter" id="zeta" aria-labelledby="name-zeta">
+      <img src="assets/pe/zeta.webp" alt="泽塔的新游戏官网立绘">
+      <div><h2 id="name-zeta">泽塔</h2><p class="style">双武器 · 短剑与圆月轮</p>
+        <p>用技能在短剑与圆月轮之间切换。短剑可以投出，再通过技能收回并造成高伤害。掷出的圆月轮可借普攻或技能弹回，再次伤害敌人。</p><p class="story">擅长隐匿和谍报的兽人。她与阿尔法等人走散后，在圣域独自继续执行调查。</p>
+        <a class="back" href="影实角色档案.html#%E8%A7%92%E8%89%B2=zeta">查看角色档案 →</a>
+      </div>
+    </article>
+  <footer class="credits">
+    <a href="https://www.cloudedleopardent.com/game/shadow-garden-pe/zh-hans/system/index.html#tab-battle">游戏官网 · 战斗风格与实机演示 ↗</a>
+    <a href="https://www.cloudedleopardent.com/game/shadow-garden-pe/zh-hans/character/index.html">游戏官网 · 角色介绍与立绘 ↗</a>
+  </footer>
+</main>
+</body>
+</html>

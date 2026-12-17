@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>影实资料 · 可视化入口</title>
+  <link rel="stylesheet" href="可视化/影实界面.css">
+  <link rel="stylesheet" href="可视化/影实工具.css">
+  <style>
+    .hub-lead { max-width: 42em; color: var(--muted); margin-top: 10px; }
+    .hub-note {
+      margin-top: 18px;
+      padding: 12px 14px;
+      border: 1px dashed #8a735155;
+      border-radius: 12px;
+      background: #1a1724;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+    .hub-note strong { color: var(--accent); font-weight: 600; }
+    .hub-section { margin-top: 28px; }
+    .hub-section > h2 { margin-bottom: 12px; }
+    .hub-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .landing-card .tag {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 12px;
+      color: var(--purple);
+      letter-spacing: .04em;
+    }
+    @media (max-width: 850px) { .hub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .hub-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="mast">
+      <div>
+        <h1>影实资料</h1>
+        <p class="hub-lead">非官方可视化整理：角色档案、生日、关系与剧情时间线。本地打开本页即可浏览；也可挂在 GitHub Pages 上，不必另建网站。</p>
+      </div>
+      <nav aria-label="影实资料">
+        <a href="index.html" aria-current="page">首页</a>
+        <a href="角色设定卡/影实角色档案.html">档案</a>
+        <a href="可视化/影实生日表.html">生日表</a>
+        <a href="可视化/影实个人房间.html">个人房间</a>
+        <a href="可视化/影实人物关系.html">人物关系</a>
+        <a href="可视化/七卷阵营/影实七卷阵营.html">七卷阵营</a>
+        <a href="可视化/圆桌骑士/影实圆桌骑士.html">圆桌骑士</a>
+        <a href="时间线/影实时间线_可视化.html">剧情时间线</a>
+      </nav>
+    </header>
+
+    <p class="hub-note">
+      <strong>状态：极早期、不完善。</strong>
+      许多条目尚未逐条对照原作核查；妮娜声优仍缺；《七影列传》第三部与外典事件／人物尚未系统入库（缺立绘，也尚未尝试抓取游戏 3D 建模）。轻小说以文库版为准，未整理 Web 版；译名目前多版本混用，后续会统一调整。欢迎共建与纠错。
+    </p>
+
+    <section class="hub-section" aria-labelledby="viz-title">
+      <h2 id="viz-title">可视化工具</h2>
+      <div class="card-grid hub-grid">
+        <a class="panel landing-card" href="角色设定卡/影实角色档案.html">
+          <h2>角色档案</h2>
+          <p>按阵营检索角色，查看年龄出处、好恶、CV、立绘与关系跳转。</p>
+          <span class="tag">profiles.json</span>
+        </a>
+        <a class="panel landing-card" href="可视化/影实生日表.html">
+          <h2>生日表</h2>
+          <p>近期生日、七影速查与全年日历。</p>
+          <span class="tag">可视化</span>
+        </a>
+        <a class="panel landing-card" href="可视化/影实个人房间.html">
+          <h2>个人房间</h2>
+          <p>按角色浏览 24 小时日程，对照睡眠与训练。</p>
+          <span class="tag">可视化</span>
+        </a>
+        <a class="panel landing-card" href="可视化/影实人物关系.html">
+          <h2>人物关系</h2>
+          <p>部门架构与单人关系图；可查日文连线原文与中文释义。</p>
+          <span class="tag">手游官网整理</span>
+        </a>
+        <a class="panel landing-card" href="可视化/七卷阵营/影实七卷阵营.html">
+          <h2>七卷阵营</h2>
+          <p>精灵国王位继承战各派系关系图与译名。</p>
+          <span class="tag">文库第七卷</span>
+        </a>
+        <a class="panel landing-card" href="可视化/圆桌骑士/影实圆桌骑士.html">
+          <h2>圆桌骑士</h2>
+          <p>教团第 1～12 席判明一览、升席／替换变动；后续依《七影列传》补全。</p>
+          <span class="tag">Knights of Rounds</span>
+        </a>
+        <a class="panel landing-card" href="时间线/影实时间线_可视化.html">
+          <h2>剧情时间线</h2>
+          <p>按纪年／阵营筛选事件；另有原表与 Excel。</p>
+          <span class="tag">BC / CC</span>
+        </a>
+        <a class="panel landing-card" href="角色设定卡/Phantom Echoes 战斗档案.html">
+          <h2>Phantom Echoes</h2>
+          <p>新主机作战斗向角色简介与机制摘录。</p>
+          <span class="tag">战斗档案</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="hub-section" aria-labelledby="notes-title">
+      <h2 id="notes-title">数据与说明</h2>
+      <div class="card-grid hub-grid">
+        <a class="panel landing-card" href="手游官网关系图/关系整合.md">
+          <h2>关系图出处</h2>
+          <p>官网组织图整理、日文连线文字与人物对应。</p>
+          <span class="tag">考据</span>
+        </a>
+        <a class="panel landing-card" href="时间线/README.md">
+          <h2>时间线笔记</h2>
+          <p>专栏还原说明、纪年口径与第 6–7 卷续补说明。</p>
+          <span class="tag">笔记</span>
+        </a>
+        <a class="panel landing-card" href="README.md">
+          <h2>仓库说明</h2>
+          <p>如何本地打开、已知缺口、版权声明与共建方式。</p>
+          <span class="tag">README</span>
+        </a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
