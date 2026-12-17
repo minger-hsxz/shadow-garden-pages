@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>影实贝卡达七武剑</title>
+  <link rel="stylesheet" href="../影实界面.css">
+  <link rel="stylesheet" href="../影实工具.css">
+  <link rel="stylesheet" href="贝卡达七武剑.css">
+  <script defer src="贝卡达七武剑数据.js"></script>
+  <script defer src="贝卡达七武剑.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="mast">
+      <div>
+        <h1>贝卡达七武剑</h1>
+        <p>ベガルタ七武剣 · 判明成员一览（席次号未齐，与圆桌类似）</p>
+      </div>
+      <nav aria-label="影实资料">
+        <a href="../../index.html">首页</a>
+        <a href="../../角色设定卡/影实角色档案.html">档案</a>
+        <a href="../影实生日表.html">生日表</a>
+        <a href="../影实个人房间.html">个人房间</a>
+        <a href="../影实人物关系.html">人物关系</a>
+        <a href="../七卷阵营/影实七卷阵营.html">七卷阵营</a>
+        <a href="../圆桌骑士/影实圆桌骑士.html">圆桌骑士</a>
+        <a href="影实贝卡达七武剑.html" aria-current="page">贝卡达七武剑</a>
+        <a href="../../时间线/影实时间线_可视化.html">剧情时间线</a>
+      </nav>
+    </header>
+
+    <p class="banner" id="pending-note"></p>
+    <p class="banner" id="scope-note" style="margin-top:10px"></p>
+    <p class="banner" id="spoiler-note" style="margin-top:10px"></p>
+
+    <div class="layout" id="round-wrap">
+      <section class="panel round-panel">
+        <header>
+          <h2>七人席位（展示排布）</h2>
+        </header>
+        <p class="era-blurb">圆上位置仅为展示，不代表七武剑官方席次。希卡埃与谢尔盖的「第10席」更替是教团圆桌席次（见下方时间线），不是七武剑内部位次。</p>
+        <div class="round-stage" id="round-stage">
+          <svg viewBox="0 0 100 100" aria-hidden="true"></svg>
+          <div class="center-label">
+            <b>贝卡达七武剑</b>
+            <span>ベガルタ七武剣<br>点击席位查看详情</span>
+          </div>
+          <div id="seat-nodes"></div>
+        </div>
+      </section>
+      <aside class="panel aside" id="aside-body" aria-live="polite"></aside>
+    </div>
+
+    <section class="section" aria-labelledby="succ-title">
+      <h2 id="succ-title" class="panel-title">教团圆桌第10席 · 继任时间线</h2>
+      <p class="section-lead">「第10席」属教团圆桌，不是七武剑席次。按时间先后：先前希卡埃 → 其后谢尔盖继任。</p>
+      <div id="succession-timeline"></div>
+    </section>
+
+    <section class="section" aria-labelledby="roster-title">
+      <h2 id="roster-title" class="panel-title">已判明 · 独立成员</h2>
+      <div class="roster" id="roster"></div>
+    </section>
+
+    <section class="gaps" aria-labelledby="gaps-title">
+      <h2 id="gaps-title" class="panel-title">待补</h2>
+      <ul id="gaps-list"></ul>
+    </section>
+
+    <p class="page-note">
+      译名「贝卡达／贝加尔塔」混用；日文为ベガルタ。谢尔盖、希卡埃亦可对照
+      <a href="../圆桌骑士/影实圆桌骑士.html">圆桌骑士席次</a>。
+    </p>
+  </main>
+</body>
+</html>
