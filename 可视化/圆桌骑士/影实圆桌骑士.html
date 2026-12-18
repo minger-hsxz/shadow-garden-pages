@@ -2,6 +2,10 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
+  <link rel="icon" href="../../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="../../assets/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>影实圆桌骑士团席次</title>
   <link rel="stylesheet" href="../影实界面.css">
@@ -15,7 +19,7 @@
     <header class="mast">
       <div>
         <h1>圆桌骑士团席次</h1>
-        <p>迪亚波罗斯教团最高干部 · 第 1～12 席 · 含替换与位次变动</p>
+        <p>迪亚波罗斯教团最高干部 · 席位与成员 · 含剧透</p>
       </div>
       <nav aria-label="影实资料">
         <a href="../../index.html">首页</a>
@@ -30,51 +34,19 @@
       </nav>
     </header>
 
-    <p class="banner" id="pending-note"></p>
-    <p class="banner" id="scope-note" style="margin-top:10px"></p>
-    <p class="banner" id="spoiler-note" style="margin-top:10px"></p>
-
-    <div class="toolbar" aria-label="视图切换">
-      <button type="button" class="control" data-view="round" aria-pressed="true">席位圆桌</button>
-      <button type="button" class="control" data-view="succession">历代更替</button>
-    </div>
-    <div class="toolbar" id="era-tabs" aria-label="阶段快照"></div>
-
-    <div class="layout" id="round-wrap">
-      <section class="panel round-panel">
-        <header>
-          <h2 id="era-title">判明一览</h2>
-        </header>
-        <p class="era-blurb" id="era-blurb"></p>
-        <div class="round-stage" id="round-stage">
-          <svg viewBox="0 0 100 100" aria-hidden="true"></svg>
-          <div class="center-label">
-            <b>圆桌骑士团</b>
-            <span>Knights of Rounds<br>点击席位查看历代</span>
-          </div>
-          <div id="seat-nodes"></div>
-        </div>
-      </section>
-      <aside class="panel aside" id="aside-body" aria-live="polite"></aside>
-    </div>
-
-    <div class="succession-grid" id="succession-grid" aria-label="历代更替"></div>
+    <section class="section" aria-labelledby="seats-title">
+      <h2 id="seats-title">各席已知成员</h2>
+      <p class="intro">箭头从前任指向继任者。并列姓名只表示都曾任职。不同席位的变动时间无法一一对照。</p>
+      <div id="seats" class="panel"></div>
+      <p id="unknown" class="unknown"></p>
+    </section>
 
     <section class="section" aria-labelledby="name-only-title">
-      <h2 id="name-only-title" class="panel-title">仅有名字、席次不明</h2>
+      <h2 id="name-only-title" class="panel-title">席次未明的成员</h2>
       <div class="name-only" id="name-only"></div>
     </section>
 
-    <section class="section" aria-labelledby="candidates-title">
-      <h2 id="candidates-title" class="panel-title">第 12 席次席候补</h2>
-      <p class="era-blurb">非正式就座。第 12 席本身仍记为空席。</p>
-      <div class="name-only" id="candidates"></div>
-    </section>
-
-    <p class="page-note" id="naming-note"></p>
     <p class="page-note">
-      非原作官方设定表。其余人名暂与时间线习惯对齐（如谢尔盖、尼尔森）。
-      「升席／替换」标签用于标示位次变动类型，便于对照后续《七影列传》补全。
       信息来源：
       <a href="https://shadowgardenews.com/knights-of-rounds/" target="_blank" rel="noopener">非官方情报站</a>
       ·

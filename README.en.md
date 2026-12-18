@@ -59,7 +59,7 @@ python _build_html.py
 | Path | Contents |
 |------|----------|
 | [index.html](index.html) | **Visualization hub** |
-| `角色设定卡/` | Character dossiers (`profiles.json`); no-art stubs listed under “其他” at the bottom of the archive page (`profiles_no_art.json`); art assets |
+| `角色设定卡/` | Character dossiers (`profiles.json`); searchable text profiles (`profiles_no_art.json`); art assets |
 | `可视化/` | Birthdays, personal rooms, relationships, Vol. 7 factions, Knights of Rounds seats, Begarta Seven Swords |
 | `时间线/` | Story timeline / table (incl. bunko Vol. 6–7 supplements) |
 | `手游官网关系图/` | Mobile-game org chart notes (source for the relationship page) |

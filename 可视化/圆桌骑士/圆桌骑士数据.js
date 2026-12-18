@@ -14,7 +14,7 @@ window.knightsOfRounds = {
       "本稿先据非官方情报站已公开内容制作，并补入卢斯兰（前第 6 席／瘦骑士）与第 12 席候补等。席位会有替换新人、位次升降等变动；后续将依据《七影列传》补全与校正，不以本页为最终定稿。",
     spoiler_note: "含原作小说／漫画／动画／《七影列传》相关剧透。",
     scope_note:
-      "情报站在 2024 年 10 月起稿时，判明席次者主要为第 5／9／10／11 席；第 12 席为空席。本页另记卢斯兰·巴奈特为前第 6 席，杰诺／多艾姆／月丹为第 12 席候补。芬里尔、莫德雷德、尼尔森、卢斯兰在本篇中已死亡——表中「判明就任者」指故事里曾确认就座该席之人，不表示仍在任。",
+      "情报站在 2024 年 10 月起稿时，判明席次者主要为第 5／9／10／11 席；第 12 席为空席。本页另记卢斯兰·巴奈特为前第 6 席，杰诺／多艾姆／月丹为第 12 席候补。芬里尔、莫德雷德、尼尔森、卢斯兰在本篇中已死亡——表中「任职者」指故事里曾确认就座该席之人，不表示仍在任。",
     naming_note:
       "圆桌里取自北欧神话的名字，中文用：芬里尔（Fenrir）、洛基（Loki）、耶梦加得（Jörmungandr）、赫尔（Hel，又译海拉）。勿将 Hel 写成希腊神话的「赫拉」。其他神话／传说系名（如印度教希瓦、亚瑟王传说莫德雷德）各自按通行译名。",
     wiki_label: "中文维基",
@@ -33,7 +33,7 @@ window.knightsOfRounds = {
       id: "fenrir",
       name: "芬里尔",
       name_jp: "フェンリル",
-      tags: ["第5席判明就任者", "前第6席"],
+      tags: ["第5席任职者", "前第6席"],
       status: "本篇中死亡",
       myth: "北欧 · Fenrir",
       profile_id: "fenrir",
@@ -48,13 +48,13 @@ window.knightsOfRounds = {
       status: "已退席／自杀",
       profile_id: "shiva",
       summary:
-        "曾就任第 5 席。统一吉祥族兽人社会，影响力极大。本应由当时第 6 席芬里尔顺位继承空出的第 5 席，却临时改授希瓦。女儿罹患恶魔凭依后由其亲手「处理」，旋即返上第 5 席、拒饮精华并自杀。情报站注明：小说侧「芬里尔久任第5席」与《七影列传》希瓦就任说并存，是否笔误／设定差尚待更多原作对照。"
+        "曾就任第 5 席。统一吉祥族兽人社会，影响力极大。本应由当时第 6 席芬里尔顺位继承空出的第 5 席，却临时改授希瓦。女儿罹患恶魔凭依后由其亲手「处理」，随后交还第 5 席、拒饮精华并自杀。"
     },
     mordred: {
       id: "mordred",
       name: "莫德雷德",
       name_jp: "モードレッド",
-      tags: ["第9席判明就任者"],
+      tags: ["第9席任职者"],
       status: "本篇中死亡",
       profile_id: "mordred",
       icon: "../../角色设定卡/assets/anime/mordred-icon.png",
@@ -65,7 +65,7 @@ window.knightsOfRounds = {
       id: "petos",
       name: "佩托斯",
       name_jp: "ペトス",
-      tags: ["第10席判明就任者", "新参"],
+      tags: ["第10席任职者", "新参"],
       status: "本篇时点在任约 2 年",
       profile_id: "petos",
       summary:
@@ -94,7 +94,7 @@ window.knightsOfRounds = {
       id: "nelson",
       name: "尼尔森",
       name_jp: "ネルソン",
-      tags: ["第11席判明就任者"],
+      tags: ["第11席任职者"],
       status: "本篇中死亡",
       profile_id: "nelson",
       icon: "../../角色设定卡/assets/anime/nelson-icon.png",
@@ -124,251 +124,36 @@ window.knightsOfRounds = {
     }
   },
 
-  /** 圆桌上「本篇已判明」一览（对应情报站汇总表） */
-  known_seats: [
-    { seat: 1, state: "unknown" },
-    { seat: 2, state: "unknown" },
-    { seat: 3, state: "unknown" },
-    { seat: 4, state: "unknown" },
+  // 只记录各席有依据的关系。数组按席号排列，不表示事件先后。
+  seats: [
     {
-      seat: 5,
-      state: "known",
-      holder: "fenrir",
-      former: ["shiva"],
-      change_hint: "位次：芬里尔自第6席升任"
+      seat: 5, members: ["shiva", "fenrir"],
+      transitions: ["希瓦退席"],
+      note: "《七影列传》中，希瓦退席后，芬里尔从第六席升任第五席。",
+      detail: "小说提到芬里尔长期担任第五席，具体任期与《七影列传》的对应关系尚不明确。"
     },
     {
-      seat: 6,
-      state: "vacated_by_known",
-      holder: null,
-      former: ["fenrir", "ruslan"],
-      change_hint: "原主芬里尔 → 卢斯兰（因病退席）；现任不明"
-    },
-    { seat: 7, state: "unknown" },
-    { seat: 8, state: "unknown" },
-    { seat: 9, state: "known", holder: "mordred" },
-    {
-      seat: 10,
-      state: "known",
-      holder: "petos",
-      former: ["sergei", "hikaye"],
-      change_hint: "替换：希卡埃 → 谢尔盖 → 佩托斯"
+      seat: 6, members: ["fenrir", "ruslan"],
+      note: "芬里尔升任第五席，卢斯兰因病退席。两人是否直接交接尚不明确。"
     },
     {
-      seat: 11,
-      state: "known",
-      holder: "nelson",
-      former: ["rawagas"],
-      change_hint: "替换：拉瓦加斯失踪后尼尔森继任"
-    },
-    { seat: 12, state: "vacant" }
-  ],
-
-  /** 可切换的「阶段快照」——突出席位变动（替换／升席），非完整编年史 */
-  eras: [
-    {
-      id: "known",
-      name: "判明一览",
-      blurb: "情报站汇总表：本篇已确认就座／空席／不明的席次。",
-      seats: {
-        5: "fenrir",
-        6: null,
-        9: "mordred",
-        10: "petos",
-        11: "nelson",
-        12: "__vacant__"
-      },
-      seat_notes: {
-        6: "原主芬里尔 → 卢斯兰；现任不明",
-        12: "空席（有候补：杰诺／多艾姆／月丹）"
-      }
+      seat: 9, members: ["mordred"],
+      note: "莫德雷德负责奥里亚纳王国的事务，前后任尚不明确。"
     },
     {
-      id: "shiva5",
-      name: "希瓦任第5席时",
-      blurb: "第5席一度授给希瓦；芬里尔当时仍为第6席（本应由其顺位继承空出的第5席）。",
-      seats: {
-        5: "shiva",
-        6: "fenrir"
-      },
-      seat_notes: {
-        5: "临时改授希瓦",
-        6: "芬里尔（尚未升席）"
-      },
-      highlight: [5, 6]
+      seat: 10, members: ["hikaye", "sergei", "petos"],
+      transitions: ["谢尔盖夺席", "谢尔盖身亡"],
+      note: "谢尔盖在比武中击杀希卡埃。约在本篇两年前，谢尔盖被暗影击杀。"
     },
     {
-      id: "after-shiva",
-      name: "希瓦退席后",
-      blurb: "希瓦返上第5席后，芬里尔自第6席升任第5席；第6席此后现任不明。",
-      seats: {
-        5: "fenrir",
-        6: null
-      },
-      seat_notes: {
-        5: "芬里尔升任",
-        6: "空出后现任不明"
-      },
-      highlight: [5, 6]
+      seat: 11, members: ["rawagas", "nelson"],
+      transitions: ["拉瓦加斯失踪"],
+      note: "拉瓦加斯失踪后生死不明。"
     },
     {
-      id: "seat10-chain",
-      name: "第10席三代",
-      blurb: "希卡埃被谢尔盖击杀、谢尔盖继任 → 约本篇两年前谢尔盖被暗影击杀 → 佩托斯继任。",
-      seats: {
-        10: "petos"
-      },
-      chain_focus: 10,
-      highlight: [10]
-    },
-    {
-      id: "seat11-chain",
-      name: "第11席更替",
-      blurb: "拉瓦加斯失踪 → 尼尔森继任第11席。",
-      seats: {
-        11: "nelson"
-      },
-      chain_focus: 11,
-      highlight: [11]
+      seat: 12, vacant: true,
+      note: "杰诺、多艾姆和月丹都是候补，均未正式就任。"
     }
-  ],
-
-  successions: [
-    {
-      seat: 5,
-      title: "第5席 · 位次变动与替换",
-      steps: [
-        {
-          person: "fenrir",
-          role: "当时第6席",
-          kind: "from",
-          note: "空出的第5席本应由其顺位继承。"
-        },
-        {
-          person: "shiva",
-          role: "前第5席",
-          kind: "holder",
-          note: "席位临时改授希瓦；后退席自杀。"
-        },
-        {
-          person: "fenrir",
-          role: "第5席判明就任者",
-          kind: "promotion",
-          note: "自第6席升任。小说侧亦有「久任第5席」表述，与列传希瓦说并存，待《七影列传》等再核。"
-        }
-      ]
-    },
-    {
-      seat: 6,
-      title: "第6席 · 原主已知",
-      steps: [
-        {
-          person: "fenrir",
-          role: "原第6席",
-          kind: "holder",
-          note: "希瓦任第5席期间为第6席；其后升任第5席。"
-        },
-        {
-          person: "ruslan",
-          role: "前第6席 · 瘦骑士",
-          kind: "replace",
-          note: "前第6席；因病退出圆桌。以瘦骑士身份行动后被暗影击杀。"
-        },
-        {
-          person: null,
-          role: "现任不明",
-          kind: "unknown",
-          note: "卢斯兰退席后现任未公开。"
-        }
-      ]
-    },
-    {
-      seat: 12,
-      title: "第12席 · 空席与候补",
-      steps: [
-        {
-          person: null,
-          role: "空席",
-          kind: "vacant",
-          note: "第12席本身为空席。"
-        },
-        {
-          name: "杰诺·古利菲",
-          role: "第12席候补",
-          kind: "candidate",
-          profile_id: "zenon",
-          note: "魔剑士学园剑术教师；非正式就座。"
-        },
-        {
-          name: "多艾姆·凯兹哈特",
-          role: "第12席候补",
-          kind: "candidate",
-          profile_id: "doem",
-          note: "莫德雷德手下；非正式就座。"
-        },
-        {
-          name: "月丹",
-          role: "第12席候补",
-          kind: "candidate",
-          profile_id: "gettan",
-          note: "大狼族「剑鬼」；非正式就座。"
-        }
-      ]
-    },
-    {
-      seat: 10,
-      title: "第10席 · 连续替换",
-      steps: [
-        {
-          person: "hikaye",
-          role: "前前第10席",
-          kind: "holder",
-          note: "ベガルタ七武剣；被谢尔盖击杀。"
-        },
-        {
-          person: "sergei",
-          role: "前第10席 · 继任",
-          kind: "replace",
-          note: "击杀希卡埃后继任；约本篇两年前被暗影击杀。"
-        },
-        {
-          person: "petos",
-          role: "第10席判明就任者",
-          kind: "replace",
-          note: "新参约两年；金豹族事件后升格。"
-        }
-      ]
-    },
-    {
-      seat: 11,
-      title: "第11席 · 替换",
-      steps: [
-        {
-          person: "rawagas",
-          role: "前第11席",
-          kind: "holder",
-          note: "精华开发者；对教团归属淡薄，失踪。"
-        },
-        {
-          person: "nelson",
-          role: "第11席判明就任者",
-          kind: "replace",
-          note: "继任后无力进一步改良精华；本篇中死亡。"
-        }
-      ]
-    },
-    {
-      seat: 9,
-      title: "第9席",
-      steps: [
-        {
-          person: "mordred",
-          role: "第9席判明就任者",
-          kind: "holder",
-          note: "情报站未记前任；本篇中死亡。"
-        }
-      ]
-    },
   ],
 
   name_only: [
@@ -392,7 +177,7 @@ window.knightsOfRounds = {
       name_jp: "ロキ",
       myth: "北欧 · Loki",
       profile_id: "loki",
-      note: "席次不明。取自北欧神话 Loki。部下有表职骑士团搜查课课长格雷。暗影评价「看起来相当强」；情报站推测或为上位圆桌。芬里尔失势后，时间线侧有洛基派牵头「狩影」等动向（待与《七影列传》对照补全）。"
+      note: "席次不明。取自北欧神话 Loki。部下有表职骑士团搜查课课长格雷。暗影评价「看起来相当强」；情报站推测或为上位圆桌。芬里尔失势后，洛基派可能牵头「狩影」等行动。"
     }
   ],
 
