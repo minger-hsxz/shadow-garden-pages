@@ -1,0 +1,393 @@
+{
+  "source_note": "暂无可用官方立绘；据公开维基／作品提及整理，一两句介绍，仅供检索，细节待原作核对。列于本页「其他」，不与有立绘档案混排。",
+  "profiles": [
+    {
+      "group": "其他",
+      "alias": [
+        "Mu",
+        "ミュー"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "mu",
+      "name_zh": "缪",
+      "name_jp": "ミュー",
+      "affiliation": "暗影花园 · 编号者 12 号",
+      "number_label": "编号者 12 号",
+      "bio_zh": "黑暗精灵编号者，推测隶属泽塔侧；在米德加学园医务室任职，教团事件后曾担任克莱尔的主治相关人员。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Millia",
+        "711"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "millia",
+      "name_zh": "米莉亚",
+      "name_jp": "ミリア",
+      "affiliation": "暗影花园 · 711 号",
+      "number_label": "711 号",
+      "true_name": "米莉亚（奥尔巴之女）",
+      "bio_zh": "奥尔巴之女，曾被改造成失控实验体；后被暗影净化，成为暗影亲自治愈直授魔力的成员之一（711 号）。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Loki"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "loki",
+      "name_zh": "洛基",
+      "name_jp": "ロキ",
+      "affiliation": "迪亚波罗斯教团 · 圆桌骑士（席次不明）",
+      "bio_zh": "圆桌骑士，席次未判明；与芬里尔派长期敌对。芬里尔失势后，有说法指其牵头「狩影」相关动向。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Hel",
+        "海拉"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "hel",
+      "name_zh": "赫尔",
+      "name_jp": "ヘル",
+      "affiliation": "迪亚波罗斯教团 · 圆桌骑士（席次不明）",
+      "bio_zh": "圆桌骑士，席次未判明。取名来自北欧神话死亡女神 Hel；勿与希腊神话「赫拉」混淆。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Jormungandr",
+        "耶梦加德"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "jormungandr",
+      "name_zh": "耶梦加得",
+      "name_jp": "ヨルムンガンド",
+      "affiliation": "迪亚波罗斯教团 · 圆桌骑士（席次不明）",
+      "bio_zh": "圆桌骑士，席次未判明。取名来自北欧神话巨蛇 Jörmungandr。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Shiva",
+        "大英雄希瓦",
+        "席瓦"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "shiva",
+      "name_zh": "希瓦",
+      "name_jp": "シヴァ",
+      "affiliation": "迪亚波罗斯教团 · 圆桌前第 5 席",
+      "number_label": "圆桌前第 5 席",
+      "bio_zh": "四臂兽人，曾统一吉祥族兽人社会、就任圆桌第 5 席；女儿出现恶魔凭依后返上席位、拒服精华并自杀。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Fenrir"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "fenrir",
+      "name_zh": "芬里尔",
+      "name_jp": "フェンリル",
+      "affiliation": "迪亚波罗斯教团 · 圆桌第 5 席",
+      "number_label": "圆桌第 5 席（前第 6 席）",
+      "bio_zh": "教团古参、传说「米德加尔恶鬼」，长期掌控米德加暗面与学园侧封印；项圈事件中败于暗影，其后派系遭重创。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Petos",
+        "佩特斯"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "petos",
+      "name_zh": "佩托斯",
+      "name_jp": "ペトス",
+      "affiliation": "迪亚波罗斯教团 · 圆桌第 10 席",
+      "number_label": "圆桌第 10 席",
+      "bio_zh": "约本篇两年前继任第 10 席；与金豹族灭族、泽塔身世相关，教团内政治力较强。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Sergei Gorman",
+        "谢盖尔"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "sergei",
+      "name_zh": "谢尔盖·戈曼",
+      "name_jp": "セルゲイ・ゴーマン",
+      "affiliation": "迪亚波罗斯教团 · 前圆桌第 10 席／原贝卡达七武剑",
+      "number_label": "圆桌前第 10 席",
+      "bio_zh": "击杀希卡埃后就任第 10 席与七武剑；拒服精华、无派系。主要活跃于《七影列传》，后被暗影击杀。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Hikaye Oro",
+        "希卡叶・奥罗",
+        "奥罗"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "hikaye",
+      "name_zh": "希卡埃·奥罗",
+      "name_jp": "ヒカエ・オロー",
+      "affiliation": "迪亚波罗斯教团 · 前前圆桌第 10 席／原贝卡达七武剑",
+      "number_label": "圆桌前前第 10 席",
+      "bio_zh": "曾任圆桌第 10 席与七武剑；在正式比武中被谢尔盖击杀，席位由其继任。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Lord Rawagas",
+        "罗德‧拉瓦卡司",
+        "拉瓦加斯"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "rawagas",
+      "name_zh": "洛德·拉瓦加斯",
+      "name_jp": "ロード・ラワガス",
+      "affiliation": "迪亚波罗斯教团 · 前圆桌第 11 席",
+      "number_label": "圆桌前第 11 席",
+      "bio_zh": "学术都市初代学园长、「迪亚波罗斯精华」开发者；对教团归属淡薄，弃研失踪，后与魔界研究／尼德霍格相关。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Ragitta Gaerius",
+        "拉吉塔"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "ragitta",
+      "name_zh": "拉吉塔·加埃利乌斯",
+      "name_jp": "ラギッタ・ガエリウス",
+      "affiliation": "迪亚波罗斯教团 · 莫德雷德派",
+      "bio_zh": "莫德雷德手下，重视科技；以古文物与盖密尔实验闻名，奥里亚纳线中被阿尔法击杀。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Maximilian",
+        "冷酷"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "maximilian",
+      "name_zh": "马克西米利安",
+      "name_jp": "マクシミリアン",
+      "affiliation": "迪亚波罗斯教团 · 莫德雷德派（奥里亚纳残党）",
+      "bio_zh": "外号「冷酷」。莫德与多艾姆败亡后的奥里亚纳教团残党；化妆舞会线中与纽、克莱尔冲突后败死。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Kouadoi",
+        "疾风"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "kouadoi",
+      "name_zh": "关德伊",
+      "name_jp": "クアドイ",
+      "affiliation": "迪亚波罗斯教团 · 具名之子",
+      "title": "疾风",
+      "bio_zh": "具名之子，外号「疾风」。教团夺取契约戒指相关行动中与 559 号交战并败死。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Jean",
+        "黑暗微笑"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "jean-named",
+      "name_zh": "约翰（具名之子）",
+      "name_jp": "ジャン",
+      "affiliation": "迪亚波罗斯教团 · 具名之子",
+      "title": "黑暗微笑",
+      "bio_zh": "具名之子，外号「黑暗微笑」；米德加子爵、骑士团干部。学园右臂复活线中企图绑架克莱尔，被泽塔击杀。勿与希德伪装「约翰·史密斯」混淆。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "The Black Spider",
+        "闇蜘蛛"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "black-spider",
+      "name_zh": "暗蜘蛛",
+      "name_jp": "闇蜘蛛",
+      "affiliation": "迪亚波罗斯教团 · 具名之子",
+      "bio_zh": "具名之子中战力靠前者之一；企图灭口目击者时被暗影当作「小偷」斩杀，尸体引发学园轰动。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Venom",
+        "行刑者"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "venom",
+      "name_zh": "维诺姆",
+      "name_jp": "ヴェノム",
+      "affiliation": "迪亚波罗斯教团 · 迪亚波罗斯之子",
+      "title": "行刑者",
+      "bio_zh": "外号「行刑者」。女神的考验前后听命尼尔森行动；会场偷袭伊普西龙失败后被分尸。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Willow",
+        "司书长"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "willow",
+      "name_zh": "细柳",
+      "name_jp": "細柳",
+      "affiliation": "迪亚波罗斯教团 · 芬里尔派／学园司书长",
+      "bio_zh": "米德加学园司书长，杰诺之师；本欲反教团，被芬里尔胁迫入团。项圈线绑架克莱尔与阿蕾克西娅，败于暗影。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Isaac"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "isaac",
+      "name_zh": "艾萨克",
+      "name_jp": "アイザック",
+      "affiliation": "迪亚波罗斯教团／米德加学园",
+      "bio_zh": "希德同班、成绩靠前的学生；教堂线中参与以高魔力学生为祭品的计划，被暗影斩杀。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Hubb"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "hubb",
+      "name_zh": "赫布",
+      "name_jp": "ハブ",
+      "affiliation": "迪亚波罗斯教团信徒 · 赤红骑士团",
+      "bio_zh": "赤红骑士团新副团长，教团信徒；试图引导爱丽丝认定王国骚乱皆为暗影庭院预谋。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Gray"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "gray",
+      "name_zh": "格雷",
+      "name_jp": "グレイ",
+      "affiliation": "迪亚波罗斯教团 · 洛基派",
+      "bio_zh": "骑士团调查课长，洛基派；负责开膛手杰克案调查，多次抹去与暗影相关的记录。"
+    }
+  ]
+}

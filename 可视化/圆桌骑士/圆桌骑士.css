@@ -156,14 +156,16 @@
 }
 .chain .role { color: var(--fg); font-weight: 600; }
 .chain .note { display: block; margin-top: 4px; color: var(--muted); line-height: 1.55; }
-.chain button.linkish {
+.chain button.linkish,
+.chain a.linkish {
   all: unset;
   cursor: pointer;
   color: var(--purple);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-.chain button.linkish:hover { color: var(--accent); }
+.chain button.linkish:hover,
+.chain a.linkish:hover { color: var(--accent); }
 
 .succession-grid {
   display: none;

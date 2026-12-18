@@ -18,7 +18,8 @@
     promotion: "升席",
     replace: "替换",
     unknown: "不明",
-    vacant: "空席"
+    vacant: "空席",
+    candidate: "候补"
   };
 
   function person(id) {
@@ -239,6 +240,10 @@
     });
   }
 
+  function profileHref(profileId) {
+    return "../../角色设定卡/影实角色档案.html#" + new URLSearchParams({ 角色: profileId });
+  }
+
   function buildChain(succ) {
     var ul = document.createElement("ul");
     ul.className = "chain";
@@ -251,20 +256,43 @@
 
       var role = document.createElement("span");
       role.className = "role";
-      if (step.person) {
-        var p = person(step.person);
-        var btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "linkish";
-        btn.textContent = p ? p.name : step.person;
-        btn.addEventListener("click", function (ev) {
-          ev.stopPropagation();
-          state.selectedPerson = step.person;
-          state.selectedSeat = succ.seat;
-          renderAside();
-        });
-        role.appendChild(btn);
-        role.appendChild(document.createTextNode(" · " + step.role));
+      var p = step.person ? person(step.person) : null;
+      var displayName = (p && p.name) || step.name || step.person || null;
+      var profileId = (p && p.profile_id) || step.profile_id || null;
+
+      if (displayName) {
+        if (profileId) {
+          var a = document.createElement("a");
+          a.className = "linkish";
+          a.href = profileHref(profileId);
+          a.textContent = displayName;
+          a.addEventListener("click", function (ev) {
+            ev.stopPropagation();
+          });
+          role.appendChild(a);
+        } else if (step.person) {
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "linkish";
+          btn.textContent = displayName;
+          btn.addEventListener("click", function (ev) {
+            ev.stopPropagation();
+            state.selectedPerson = step.person;
+            state.selectedSeat = succ.seat;
+            if (state.view === "succession") {
+              state.view = "round";
+              render();
+            } else {
+              renderAside();
+            }
+          });
+          role.appendChild(btn);
+        } else {
+          role.appendChild(document.createTextNode(displayName));
+        }
+        if (step.role) {
+          role.appendChild(document.createTextNode(" · " + step.role));
+        }
       } else {
         role.textContent = step.role;
       }
@@ -335,7 +363,7 @@
 
       if (p.profile_id) {
         var link = document.createElement("a");
-        link.href = "../../角色设定卡/影实角色档案.html#" + new URLSearchParams({ 角色: p.profile_id });
+        link.href = profileHref(p.profile_id);
         link.textContent = "角色档案 ↗";
         link.style.display = "inline-block";
         link.style.marginTop = "10px";
@@ -346,9 +374,9 @@
       var empty = document.createElement("p");
       empty.className = "empty-hint";
       if (ks && ks.state === "vacant") {
-        empty.textContent = "情报站记第 12 席为空席。";
+        empty.textContent = "空席；另有第 12 席候补（杰诺／多艾姆／月丹）。";
       } else if (ks && ks.state === "vacated_by_known") {
-        empty.textContent = "原主已知（芬里尔），现任未公开。";
+        empty.textContent = "原主已知（芬里尔 → 卢斯兰），现任未公开。";
       } else {
         empty.textContent = "该席就任者尚未在情报站汇总中公开。后续将依据《七影列传》等补全。";
       }
@@ -375,22 +403,74 @@
       art.appendChild(h);
       var jp = document.createElement("div");
       jp.className = "jp";
-      jp.textContent = item.name_jp;
+      var jpBits = [item.name_jp];
+      if (item.alias && item.alias.length) jpBits.push("又称 " + item.alias.join("／"));
+      if (item.myth) jpBits.push(item.myth);
+      jp.textContent = jpBits.join(" · ");
       art.appendChild(jp);
       var p = document.createElement("p");
       p.textContent = item.note;
       art.appendChild(p);
+      if (item.profile_id) {
+        var nameLink = document.createElement("a");
+        nameLink.href = profileHref(item.profile_id);
+        nameLink.textContent = "角色档案 ↗";
+        nameLink.style.display = "inline-block";
+        nameLink.style.marginTop = "8px";
+        nameLink.style.fontSize = "13px";
+        art.appendChild(nameLink);
+      }
+      host.appendChild(art);
+    });
+  }
+
+  function renderCandidates() {
+    var host = $("candidates");
+    if (!host || !data.candidates) return;
+    host.replaceChildren();
+    data.candidates.forEach(function (item) {
+      var art = document.createElement("article");
+      art.className = "panel";
+      var h = document.createElement("h3");
+      h.textContent = item.name;
+      art.appendChild(h);
+      var jp = document.createElement("div");
+      jp.className = "jp";
+      jp.textContent = item.name_jp + (item.seat_hint ? " · " + item.seat_hint : "");
+      art.appendChild(jp);
+      var p = document.createElement("p");
+      p.textContent = item.note;
+      art.appendChild(p);
+      if (item.profile_id) {
+        var link = document.createElement("a");
+        link.href = profileHref(item.profile_id);
+        link.textContent = "角色档案 ↗";
+        link.style.display = "inline-block";
+        link.style.marginTop = "8px";
+        link.style.fontSize = "13px";
+        art.appendChild(link);
+      }
       host.appendChild(art);
     });
   }
 
   function renderMeta() {
+    var sources =
+      '来源：<a href="' + data.meta.source_url + '" target="_blank" rel="noopener">' +
+      data.meta.source_label + "</a>（站方更新 " + data.meta.source_updated + "）";
+    if (data.meta.wiki_url) {
+      sources +=
+        ' · <a href="' + data.meta.wiki_url + '" target="_blank" rel="noopener">' +
+        (data.meta.wiki_label || "中文维基") + "</a>";
+    }
     $("pending-note").innerHTML =
-      "<strong>待补全：</strong>" + data.meta.pending_note +
-      ' 来源：<a href="' + data.meta.source_url + '" target="_blank" rel="noopener">' +
-      data.meta.source_label + "</a>（站方更新 " + data.meta.source_updated + "）。";
+      "<strong>待补全：</strong>" + data.meta.pending_note + " " + sources + "。";
     $("scope-note").textContent = data.meta.scope_note;
     $("spoiler-note").textContent = data.meta.spoiler_note;
+    var naming = $("naming-note");
+    if (naming && data.meta.naming_note) {
+      naming.textContent = data.meta.naming_note;
+    }
   }
 
   function render() {
@@ -419,5 +499,6 @@
 
   renderMeta();
   renderNameOnly();
+  renderCandidates();
   render();
 })();

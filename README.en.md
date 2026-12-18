@@ -10,7 +10,11 @@
   <img src="assets/readme/demon-dafeiyu.png" alt="Decorative art · demonized Dafeiyu variant" width="300">
 </p>
 
-<p align="center"><em>Header art: widely circulated “Dafeiyu” variants (slime / demonized)—unofficial, not official key art. Character designs reference <a href="https://space.bilibili.com/4168597">ZipZipPipe</a> and related community AI-mascot designs; see credit at the end.</em></p>
+<p align="center"><em>Header mascots: because AI took a deep part in organizing this repo, we made a few “Shadow Garden–styled” AI-girl variants (slime / demonized · Dafeiyu &amp; GPT-chan) and use them as unofficial mascots. Not official key art; designs reference <a href="https://space.bilibili.com/4168597">ZipZipPipe</a> and related community AI-mascot designs—see credit at the end.</em></p>
+
+### Aim of this collection
+
+The goal is a **single unified dump** of notes and visualizations—not a second wiki-style guide split by story arc or medium. The plot timeline especially keeps the light-novel main line and *Seven Shadows Chronicles* (and similar) **mixed on one chronological axis**; finer splits appear only where one in-world year got too dense to browse. Missing events should be added to that same timeline.
 
 Part of the material is already organized, so it is going public. **This release is still very incomplete.** Many entries were recorded over time by one person; careful cross-checks against the source take a lot of time, so errors, outdated notes, and unmarked speculation are likely. Fixes, sources, and new entries are welcome.
 
@@ -20,7 +24,7 @@ The pages are also meant for **lookup**: character dossiers, birthday calendar, 
 
 ### How this was put together
 
-The base mixes long-term personal collecting/checking with **sites and public materials found via AI search**. **AI also took a deep role in organizing** that base—page structure, data merging, drafting, cross-links, and packaging for open source. Canon remains the original work / official sites; AI search results, generated text, and unchecked items may be wrong—please verify yourself.
+The base mixes long-term personal collecting/checking with **sites and public materials found via AI search**. **AI also took a deep role in organizing** that base—page structure, data merging, drafting, cross-links, and packaging for open source. Canon remains the original work / official sites; AI search results, generated text, and unchecked items may be wrong—please verify yourself. And because AI really did help, the Shadow Garden–styled AI-girl images at the top double as this repo’s unofficial mascots (see header caption and credit below).
 
 The maintainer **has not installed or played the mobile game**. Much in-game character info and card data comes from official sites, wiki/guide sites, and other third parties, and **may be inaccurate or out of date**.
 
@@ -55,11 +59,11 @@ python _build_html.py
 | Path | Contents |
 |------|----------|
 | [index.html](index.html) | **Visualization hub** |
-| `角色设定卡/` | Character dossiers, `profiles.json`, art assets |
+| `角色设定卡/` | Character dossiers (`profiles.json`); no-art stubs listed under “其他” at the bottom of the archive page (`profiles_no_art.json`); art assets |
 | `可视化/` | Birthdays, personal rooms, relationships, Vol. 7 factions, Knights of Rounds seats, Begarta Seven Swords |
 | `时间线/` | Story timeline / table (incl. bunko Vol. 6–7 supplements) |
 | `手游官网关系图/` | Mobile-game org chart notes (source for the relationship page) |
-| `assets/readme/` | README decorative images |
+| `assets/readme/` | README mascot / decorative images (Shadow Garden–styled AI girls) |
 
 Only **visualization-related** material is open-sourced here—not the longer analysis essays or unofficial news translations, and not birthday tables for other works.
 
@@ -81,4 +85,4 @@ More contribution notes: [CONTRIBUTING.md](CONTRIBUTING.md) (Chinese). Native sp
 
 - Original prose, page markup, and scripts in this repo: see `LICENSE` (reuse with credit).
 - Official art, screenshots, third-party column images: remain with their rights holders; non-commercial reference only; will remove on request.
-- Images under `assets/readme/` are **fan decorative variants** (Dafeiyu, GPT-chan, etc.), not official art, non-commercial README use only. Designs reference **ZipZipPipe** AI mascots ([Bilibili](https://space.bilibili.com/4168597) · [Pixiv](https://www.pixiv.net/users/18604994)). The creator allows sharing and re-creation ([BV1bARXBYEZz](https://www.bilibili.com/video/BV1bARXBYEZz/)); that is **not** CC0/MIT. Credit required; non-commercial; commercial use needs written permission. DeepSeek-chan fan designs are often labeled CC BY-NC-SA 4.0. See also [lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets), [shuaizenge/ai-girls](https://github.com/shuaizenge/ai-girls).
+- Images under `assets/readme/` are **Shadow Garden–styled AI-girl variants** (Dafeiyu, GPT-chan, etc.): made that way because AI helped organize this repo, and used as unofficial mascots; not official art; non-commercial README use only. Designs reference **ZipZipPipe** AI mascots ([Bilibili](https://space.bilibili.com/4168597) · [Pixiv](https://www.pixiv.net/users/18604994)). The creator allows sharing and re-creation ([BV1bARXBYEZz](https://www.bilibili.com/video/BV1bARXBYEZz/)); that is **not** CC0/MIT. Credit required; non-commercial; commercial use needs written permission. DeepSeek-chan fan designs are often labeled CC BY-NC-SA 4.0. See also [lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets), [shuaizenge/ai-girls](https://github.com/shuaizenge/ai-girls).

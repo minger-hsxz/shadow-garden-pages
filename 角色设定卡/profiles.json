@@ -1,5 +1,5 @@
 {
-  "source_note": "卡牌资料以对应版本为单位。年龄字段 age_records 可包含多个时点。生日多取自项目本地生日表，伊奥塔生日有游戏内截图。时间线推算有单独标记。 Numbers 的希腊字母序号标为资料栏明示或按代号推定。部门、隶属和人物关系出自手游官网关系图。 动画官网角色简介为中文转述，好恶按来源保留。立绘优先使用手游官网素材。 轻小说人物设定卡介绍与年龄单独收录于 ln_bios。 能力／技能／技术（abilities）为粉丝整理条目，剑法名等多属个人起名；待逐条对照原作。",
+  "source_note": "卡牌资料以对应版本为单位。年龄字段 age_records 可包含多个时点。生日多取自项目本地生日表，伊奥塔生日有游戏内截图。时间线推算有单独标记。 Numbers 编号沿用希腊字母从 Α = 1 起的顺序；资料栏直接写出的可标明示。部门、隶属和人物关系出自手游官网关系图。 动画官网角色简介为中文转述，好恶按来源保留。立绘优先使用手游官网素材。 轻小说人物设定卡介绍与年龄单独收录于 ln_bios。 能力／技能／技术（abilities）为粉丝整理条目，剑法名等多属个人起名；待逐条对照原作。",
   "profiles": [
     {
       "id": "shadow",
@@ -100,9 +100,9 @@
       "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-shadow-adult-image.png?1748855469",
       "early_art": "assets/mog/shadow-early_art.webp",
       "early_art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-shadow-kids-image.png?1748855469",
-      "field_note": "苹果汁为用户补充的喜好。；化名按伪装身份收录；让·皮埃尔为漫画原创。",
+      "field_note": "苹果汁为用户补充的喜好。；化名按伪装身份收录；让·皮埃尔为漫画原创。；化名／身份可点进已有档案；无单独档案者仅列文字。",
       "department": "暗影花园盟主",
-      "public_name": "时髦暴汉杀手（前世）、时髦盗贼杀手（幼时）、吉米那·塞南、约翰·史密斯、铃木·霍普、开膛手杰克、纳佐诺・塞涅（第七卷）、让·皮埃尔（漫画原创）",
+      "public_name": "时髦暴汉杀手（前世）、时髦盗贼杀手（幼时）、吉米那・塞涅、约翰·史密斯、铃木·霍普、开膛手杰克、纳佐诺・塞涅（第七卷）、让·皮埃尔（漫画原创）",
       "relationships": [
         {
           "label": "总指挥",
@@ -117,7 +117,8 @@
             "mundane",
             "john-smith",
             "nazono"
-          ]
+          ],
+          "note": "伪装身份；本尊吉米那见吉米那档案说明。铃木·霍普／开膛手杰克等暂无单独档案。"
         },
         {
           "label": "前世",
@@ -148,6 +149,7 @@
         "纳佐诺",
         "开膛手",
         "铃木霍普",
+        "路人式奥义四十八式",
         "平凡之剑",
         "吉米那之剑",
         "自然而然之剑",
@@ -155,7 +157,7 @@
         "传承了九千年的一脉单传的暗杀剑",
         "I AM ATOMIC·仿版",
         "RISING ATOMIC",
-        "I AM prototype ATOMIC",
+        "ARCHETYPE ATOMIC",
         "I AM ATOMIC",
         "I AM THE ALL RANGE ATOMIC",
         "I AM RECOVERY ATOMIC",
@@ -263,8 +265,8 @@
               "desc": "对战谢尔盖时使用。朝单一方向（多为上方）释放；反作用力巨大，常会打出一个大坑。"
             },
             {
-              "name": "I AM prototype ATOMIC",
-              "desc": "拯救 559 时使用，可视为 ATOMIC 的原型版本。"
+              "name": "ARCHETYPE ATOMIC",
+              "desc": "拯救 559 时使用，可视为 ATOMIC 的原型版本。明确的具有敌我识别能力。"
             },
             {
               "name": "I AM ATOMIC",
@@ -296,6 +298,10 @@
           "category": "其他",
           "items": [
             {
+              "name": "路人式奥义四十八式",
+              "desc": "希德为扮演路人而创造的四十八式招式，刻意让人觉得实力平凡；学园祭对战萝兹等场合曾用。"
+            },
+            {
               "name": "暗之鸟笼",
               "desc": "对战第四魔王时使用。以细微魔力丝线（动画中为附着魔力的钢丝）切割对手。"
             },
@@ -322,7 +328,37 @@
           ]
         }
       ],
-      "abilities_note": "剑法系列多为个人起名；ATOMIC 系列与其他技能据原作出场整理，描述可后续再核。"
+      "abilities_note": "剑法系列多为个人起名；ATOMIC 系列与其他技能据原作出场整理，描述可后续再核。",
+      "identity_links": [
+        {
+          "label": "时髦暴汉杀手（前世）",
+          "profile_id": "minoru"
+        },
+        {
+          "label": "时髦盗贼杀手（幼时）"
+        },
+        {
+          "label": "吉米那・塞涅",
+          "profile_id": "mundane"
+        },
+        {
+          "label": "约翰·史密斯",
+          "profile_id": "john-smith"
+        },
+        {
+          "label": "铃木·霍普"
+        },
+        {
+          "label": "开膛手杰克"
+        },
+        {
+          "label": "纳佐诺・塞涅（第七卷）",
+          "profile_id": "nazono"
+        },
+        {
+          "label": "让·皮埃尔（漫画原创）"
+        }
+      ]
     },
     {
       "id": "alpha",
@@ -357,7 +393,7 @@
         },
         {
           "value": "15 岁",
-          "label": "［七陰第一席］",
+          "label": "［七阴第一席］",
           "type": "手游资料栏 · 转录",
           "note": "对应卡牌资料栏年龄。",
           "url": "https://ads.altema.jp/kagemasu/chara/39#profile",
@@ -389,7 +425,7 @@
           "url": "https://shadowgardenews.com/shadow-gardenmember/"
         },
         {
-          "label": "Aiming · 手游［最優／暴君／悪夢］卡名",
+          "label": "Aiming · 手游［最优／暴君／恶梦］卡名",
           "url": "https://aiming-inc.com/wp-content/uploads/kaegmasu_261104.pdf#page=5"
         },
         {
@@ -564,7 +600,7 @@
         },
         {
           "value": "15 岁",
-          "label": "［七陰第二席］",
+          "label": "［七阴第二席］",
           "type": "手游资料栏 · 转录",
           "note": "对应卡牌资料栏年龄。",
           "url": "https://ads.altema.jp/kagemasu/chara/43#profile",
@@ -764,7 +800,7 @@
       "age_records": [
         {
           "value": "13 岁",
-          "label": "［鋭意、特訓中！］",
+          "label": "［锐意、特训中！］",
           "type": "手游资料栏 · 转录",
           "note": "三张早期伽马卡的资料栏都写 13 岁。",
           "url": "https://ads.altema.jp/kagemasu/chara/11#profile",
@@ -950,7 +986,7 @@
         },
         {
           "value": "15 岁",
-          "label": "［七陰第四席］",
+          "label": "［七阴第四席］",
           "type": "手游资料栏 · 转录",
           "note": "对应卡牌资料栏年龄。",
           "url": "https://ads.altema.jp/kagemasu/chara/51#profile",
@@ -982,7 +1018,7 @@
           "url": "https://shadowgardenews.com/shadow-gardenmember/"
         },
         {
-          "label": "Aiming · 手游［最優／暴君／悪夢］卡名",
+          "label": "Aiming · 手游［最优／暴君／恶梦］卡名",
           "url": "https://aiming-inc.com/wp-content/uploads/kaegmasu_261104.pdf#page=5"
         },
         {
@@ -1132,7 +1168,7 @@
         },
         {
           "value": "17 岁",
-          "label": "［七陰第五席］",
+          "label": "［七阴第五席］",
           "type": "手游资料栏 · 转录",
           "note": "对应卡牌资料栏年龄。",
           "url": "https://ads.altema.jp/kagemasu/chara/55#profile",
@@ -1164,7 +1200,7 @@
           "url": "https://shadowgardenews.com/shadow-gardenmember/"
         },
         {
-          "label": "Altema · ［緻密］",
+          "label": "Altema · ［致密］",
           "url": "https://ads.altema.jp/kagemasu/chara/212#profile"
         },
         {
@@ -1373,7 +1409,7 @@
         },
         {
           "value": "17 岁",
-          "label": "［七陰第六席］",
+          "label": "［七阴第六席］",
           "type": "手游资料栏 · 转录",
           "note": "对应卡牌资料栏年龄。",
           "url": "https://ads.altema.jp/kagemasu/chara/64#profile",
@@ -1405,7 +1441,7 @@
           "url": "https://shadowgardenews.com/shadow-gardenmember/"
         },
         {
-          "label": "Altema · 「天賦」与人物资料",
+          "label": "Altema · 「天赋」与人物资料",
           "url": "https://ads.altema.jp/kagemasu/chara/190#profile"
         },
         {
@@ -1551,7 +1587,7 @@
         },
         {
           "value": "17 岁",
-          "label": "［七陰第七席］",
+          "label": "［七阴第七席］",
           "type": "手游资料栏 · 转录",
           "note": "对应卡牌资料栏年龄。",
           "url": "https://ads.altema.jp/kagemasu/chara/67#profile",
@@ -1583,7 +1619,7 @@
           "url": "https://shadowgardenews.com/shadow-gardenmember/"
         },
         {
-          "label": "Aiming · 手游［最優／暴君／悪夢］卡名",
+          "label": "Aiming · 手游［最优／暴君／恶梦］卡名",
           "url": "https://aiming-inc.com/wp-content/uploads/kaegmasu_261104.pdf#page=5"
         },
         {
@@ -1811,7 +1847,7 @@
       "bio_extra_zh": "在三越商会以诺维姆·西尔瓦的身份活动，收集经济情报和流行趋势。",
       "timeline_birth": "BC 5",
       "updated": "2026-12-13",
-      "number_label": "9（Numbers 编号，Ι · Iota，资料栏明示）",
+      "number_label": "9（Numbers 编号，Ι · Iota，资料栏明示）；待查（早期剧情编号，升入 Numbers 前）",
       "department": "经营部",
       "member_numbers": [
         9
@@ -2076,10 +2112,11 @@
       "icon": "assets/mog/nu-icon.webp",
       "art": "assets/mog/nu-art.webp",
       "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-nu-image.png?1748855469",
-      "number_label": "13（Numbers 编号，Ν · Nu，资料栏明示）",
+      "number_label": "13（Numbers 编号，Ν · Nu，资料栏明示）；93（早期剧情编号）",
       "department": "经营部",
       "member_numbers": [
-        13
+        13,
+        93
       ],
       "true_name": "妮可莱塔·马尔克斯（ニコレッタ・マルケス）",
       "relationships": [
@@ -2199,10 +2236,11 @@
       "icon": "assets/mog/pai-icon.webp",
       "art": "assets/mog/pai-art.webp",
       "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-pai-image.png?1776154579",
-      "number_label": "16（Numbers 编号，Π · Pi，按代号推定）",
+      "number_label": "16（Numbers 编号，Π · Pi）；81（早期剧情编号）",
       "department": "军令部",
       "member_numbers": [
-        16
+        16,
+        81
       ],
       "relationships": [
         {
@@ -2275,7 +2313,7 @@
       "icon": "assets/mog/sigma-icon.webp",
       "art": "assets/mog/sigma-art.webp",
       "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-sigma-image.png?1776154579",
-      "number_label": "18（Numbers 编号，Σ · Sigma，按代号推定）",
+      "number_label": "18（Numbers 编号，Σ · Sigma）",
       "department": "情报部 · 城市调查",
       "member_numbers": [
         18
@@ -2379,7 +2417,7 @@
       "icon": "assets/mog/kai-icon.webp",
       "art": "assets/mog/kai-art.webp",
       "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-kai-image.png?1779694373",
-      "number_label": "22（Numbers 编号，Χ · Chi，按代号推定）；111（早期剧情编号）",
+      "number_label": "22（Numbers 编号，Χ · Chi）；111（早期剧情编号）",
       "department": "游击部",
       "member_numbers": [
         22,
@@ -2539,7 +2577,7 @@
       "icon": "assets/mog/omega-icon.webp",
       "art": "assets/mog/omega-art.webp",
       "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-omega-image.png?1779694373",
-      "number_label": "24（Numbers 编号，Ω · Omega，按代号推定）；122（早期剧情编号）",
+      "number_label": "24（Numbers 编号，Ω · Omega）；122（早期剧情编号）",
       "department": "游击部",
       "member_numbers": [
         24,
@@ -4211,7 +4249,7 @@
       ],
       "ln_bios": [
         {
-          "text": "贝加尔塔帝国女骑士，曾位列贝卡达七武剑，却放弃地位踏上修行。为试刀参加武神祭并一路晋级，却被吉米那·塞南一击打飞，为其深不可测的实力所折服，再次踏上修行，誓有朝一日追上他。",
+          "text": "贝加尔塔帝国女骑士，曾位列贝卡达七武剑，却放弃地位踏上修行。为试刀参加武神祭并一路晋级，却被吉米那・塞涅一击打飞，为其深不可测的实力所折服，再次踏上修行，誓有朝一日追上他。",
           "quote": "「我承认。你很强」",
           "age": "21 岁",
           "sources": [
@@ -4365,7 +4403,7 @@
         "阳光"
       ],
       "alias": [
-        "伊莉莎白",
+        "伊丽莎白",
         "Elisabeth",
         "Elizabeth"
       ],
@@ -4547,7 +4585,7 @@
       "age_records": [
         {
           "value": "未公开",
-          "label": "［魔人化聖女］",
+          "label": "［魔人化圣女］",
           "type": "手游资料栏 · 转录",
           "note": "外典登场时年龄未公开。",
           "url": "https://ads.altema.jp/kagemasu/chara/187#profile",
@@ -4789,10 +4827,10 @@
       "group": "王国与学园",
       "name_zh": "杰诺·古利菲",
       "name_jp": "ゼノン・グリフィ",
-      "affiliation": "米德加尔王国剑术指南",
+      "affiliation": "米德加尔王国剑术指南 · 圆桌第 12 席候补",
       "birthday": null,
       "race": null,
-      "cv": "松風雅也",
+      "cv": "松风雅也",
       "likes": null,
       "dislikes": null,
       "alias": [
@@ -4800,10 +4838,15 @@
         "泽农·格里菲"
       ],
       "age_records": [],
+      "number_label": "圆桌骑士第 12 席候补",
       "sources": [
         {
           "label": "动画第 1 季官网",
           "url": "https://shadow-garden.jp/1st/character/chara16.php"
+        },
+        {
+          "label": "中文维基",
+          "url": "https://zh.wikipedia.org/wiki/%E6%88%91%E6%83%B3%E6%88%90%E7%82%BA%E5%BD%B1%E4%B9%8B%E5%BC%B7%E8%80%85%EF%BC%81"
         }
       ],
       "art": "assets/anime/zenon-art.png",
@@ -4865,7 +4908,7 @@
       "affiliation": "红之骑士团",
       "birthday": null,
       "race": null,
-      "cv": "安田陸矢",
+      "cv": "安田陆矢",
       "likes": null,
       "dislikes": null,
       "alias": [],
@@ -4897,24 +4940,33 @@
       "group": "王国与学园",
       "name_zh": "卢斯兰·巴奈特",
       "name_jp": "ルスラン・バーネット",
-      "affiliation": "米德加尔学术学园",
+      "affiliation": "米德加尔学术学园 · 圆桌骑士前第 6 席",
       "birthday": null,
       "race": null,
-      "cv": "大塚芳忠",
+      "cv": "大冢芳忠",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "瘦骑士",
+        "Lutheran Barnett"
+      ],
       "age_records": [],
+      "number_label": "圆桌骑士前第 6 席",
       "sources": [
         {
           "label": "动画第 1 季官网",
           "url": "https://shadow-garden.jp/1st/character/chara21.php"
+        },
+        {
+          "label": "中文维基",
+          "url": "https://zh.wikipedia.org/wiki/%E6%88%91%E6%83%B3%E6%88%90%E7%82%BA%E5%BD%B1%E4%B9%8B%E5%BC%B7%E8%80%85%EF%BC%81"
         }
       ],
       "art": "assets/anime/ruslan-art.png",
       "icon": "assets/anime/ruslan-icon.png",
       "art_url": "https://shadow-garden.jp/1st/assets/img/character/chara21_main1.png",
       "art_source": "https://shadow-garden.jp/1st/character/chara21.php",
+      "bio_zh": "圆桌骑士前第 6 席。学术学园副校长、雪莉的养父；因病退出圆桌后仍研究古文物求治，并以「瘦骑士」身份策动学园恐怖袭击，后被暗影所杀。",
       "anime_bios": [
         {
           "text": "学术学园副校长，曾在武神祭夺冠，近年身体欠佳。他收养了雪莉，期待她成为享誉世界的研究者。",
@@ -4925,6 +4977,20 @@
             }
           ]
         }
+      ],
+      "relationships": [
+        {
+          "label": "伪装身份",
+          "people": [
+            "thin-knight"
+          ]
+        },
+        {
+          "label": "养女",
+          "people": [
+            "shelly"
+          ]
+        }
       ]
     },
     {
@@ -4932,32 +4998,53 @@
       "group": "迪亚波罗斯教团",
       "name_zh": "瘦骑士",
       "name_jp": "痩騎士",
-      "affiliation": "迪亚波罗斯教团",
+      "affiliation": "迪亚波罗斯教团 · 卢斯兰·巴奈特伪装",
       "birthday": null,
       "race": null,
-      "cv": null,
+      "cv": "大冢芳忠",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "卢斯兰·巴奈特"
+      ],
       "age_records": [],
+      "true_name": "卢斯兰·巴奈特（ルスラン・バーネット）",
+      "number_label": "本体为圆桌骑士前第 6 席卢斯兰·巴奈特",
       "sources": [
         {
           "label": "动画第 1 季官网",
           "url": "https://shadow-garden.jp/1st/character/chara23.php"
+        },
+        {
+          "label": "中文维基",
+          "url": "https://zh.wikipedia.org/wiki/%E6%88%91%E6%83%B3%E6%88%90%E7%82%BA%E5%BD%B1%E4%B9%8B%E5%BC%B7%E8%80%85%EF%BC%81"
         }
       ],
       "art": "assets/anime/thin-knight-art.png",
       "icon": "assets/anime/thin-knight-icon.png",
       "art_url": "https://shadow-garden.jp/1st/assets/img/character/chara23_main1.png",
       "art_source": "https://shadow-garden.jp/1st/character/chara23.php",
+      "bio_zh": "卢斯兰·巴奈特的教团行动伪装。借助「强欲之瞳」限制周围魔力，主导学园恐怖袭击并嫁祸暗影庭院；被暗影所杀时，死前意识到对方是暗影。",
       "anime_bios": [
         {
-          "text": "借助神器「强欲之瞳」限制周围魔力的教团人员。他带人占领魔剑士学园，命令雷克斯等手下搜寻目标。",
+          "text": "借助神器「强欲之瞳」限制周围魔力的教团人员。他带人占领魔剑士学园，命令雷克斯等手下搜寻目标。正体是卢斯兰·巴奈特。",
           "sources": [
             {
               "label": "动画第 1 季官网",
               "url": "https://shadow-garden.jp/1st/character/chara23.php"
+            },
+            {
+              "label": "中文维基",
+              "url": "https://zh.wikipedia.org/wiki/%E6%88%91%E6%83%B3%E6%88%90%E7%82%BA%E5%BD%B1%E4%B9%8B%E5%BC%B7%E8%80%85%EF%BC%81"
             }
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "label": "本体",
+          "people": [
+            "ruslan"
           ]
         }
       ]
@@ -4970,7 +5057,7 @@
       "affiliation": "迪亚波罗斯之子",
       "birthday": null,
       "race": null,
-      "cv": "岡本信彦",
+      "cv": "冈本信彦",
       "likes": null,
       "dislikes": null,
       "alias": [],
@@ -5035,7 +5122,7 @@
     {
       "id": "mundane",
       "group": "七影与暗影",
-      "name_zh": "吉米那·塞南",
+      "name_zh": "吉米那・塞涅",
       "name_jp": "ジミナ・セーネン",
       "affiliation": "希德参加武神祭时的身份",
       "birthday": {
@@ -5043,10 +5130,11 @@
         "day": 4
       },
       "race": null,
-      "cv": "緑川 光",
+      "cv": "绿川 光",
       "likes": null,
       "dislikes": null,
       "alias": [
+        "吉米那·塞南",
         "吉米纳·塞宁",
         "路人青年",
         "吉米纳·塞涅",
@@ -5069,7 +5157,7 @@
       "art_source": "https://www.shadow-garden-mog.jp/#character",
       "anime_bios": [
         {
-          "text": "希德为隐瞒身份参加武神祭而使用的伪装。他参考了五年前去世的一名落魄魔剑士，用定制史莱姆装改变外貌。",
+          "text": "希德为隐瞒身份参加武神祭而使用的伪装，外貌参考五年前已死的落魄魔剑士本尊吉米那・塞涅（《七影列传》中该本尊被德尔塔击杀）。他用定制史莱姆装改变外貌出演武神祭。",
           "sources": [
             {
               "label": "动画第 1 季官网",
@@ -5101,7 +5189,9 @@
             "shadow"
           ]
         }
-      ]
+      ],
+      "bio_zh": "本条同时指两层：①《七影列传》中的本尊吉米那・塞涅——落魄魔剑士，遭德尔塔击杀；②希德／暗影参加武神祭时，模仿其外貌的伪装身份。页面立绘与动画角色页主要对应后者。",
+      "field_note": "「吉米那・塞涅」一名兼指列传本尊与暗影化身；本尊无独立官方立绘条目时，资料合在本页说明。"
     },
     {
       "id": "quinton",
@@ -5188,7 +5278,7 @@
         "day": 24
       },
       "race": null,
-      "cv": "興津和幸",
+      "cv": "兴津和幸",
       "likes": null,
       "dislikes": null,
       "alias": [
@@ -5258,14 +5348,15 @@
       "group": "迪亚波罗斯教团",
       "name_zh": "多艾姆·凯兹哈特",
       "name_jp": "ドエム・ケツハット",
-      "affiliation": "奥里亚纳王国宰相",
+      "affiliation": "奥里亚纳王国宰相 · 圆桌第 12 席候补",
       "birthday": null,
       "race": null,
-      "cv": "速水 奨",
+      "cv": "速水 奖",
       "likes": null,
       "dislikes": null,
       "alias": [],
       "age_records": [],
+      "number_label": "圆桌骑士第 12 席候补",
       "sources": [
         {
           "label": "动画第 1 季官网",
@@ -5274,6 +5365,10 @@
         {
           "label": "动画第 2 季官网",
           "url": "https://shadow-garden.jp/2nd/character/data/chara36.php"
+        },
+        {
+          "label": "中文维基",
+          "url": "https://zh.wikipedia.org/wiki/%E6%88%91%E6%83%B3%E6%88%90%E7%82%BA%E5%BD%B1%E4%B9%8B%E5%BC%B7%E8%80%85%EF%BC%81"
         }
       ],
       "art": "assets/anime/doem-art.png",
@@ -5309,7 +5404,7 @@
       "affiliation": "奥里亚纳王室",
       "birthday": null,
       "race": null,
-      "cv": "青山 穣",
+      "cv": "青山 穰",
       "likes": null,
       "dislikes": null,
       "alias": [
@@ -5362,7 +5457,7 @@
         "day": 10
       },
       "race": null,
-      "cv": "加隈亜衣",
+      "cv": "加隈亚衣",
       "likes": null,
       "dislikes": null,
       "alias": [
@@ -5415,7 +5510,7 @@
       "affiliation": "无序都市 · 黑塔",
       "birthday": null,
       "race": null,
-      "cv": "小山剛志",
+      "cv": "小山刚志",
       "likes": null,
       "dislikes": null,
       "alias": [
@@ -5487,7 +5582,7 @@
       "affiliation": "与雪姬合作的特工",
       "birthday": null,
       "race": null,
-      "cv": "福山 潤",
+      "cv": "福山 润",
       "likes": null,
       "dislikes": null,
       "alias": [],
@@ -5531,20 +5626,25 @@
       "group": "无国与其他势力",
       "name_zh": "月丹",
       "name_jp": "月丹",
-      "affiliation": "大商会联盟",
+      "affiliation": "大商会联盟 · 圆桌第 12 席候补",
       "birthday": null,
       "race": null,
-      "cv": "浪川大輔",
+      "cv": "浪川大辅",
       "likes": null,
       "dislikes": null,
       "alias": [
         "剑鬼"
       ],
       "age_records": [],
+      "number_label": "圆桌骑士第 12 席候补",
       "sources": [
         {
           "label": "动画第 2 季官网",
           "url": "https://shadow-garden.jp/2nd/character/data/chara29.php"
+        },
+        {
+          "label": "中文维基",
+          "url": "https://zh.wikipedia.org/wiki/%E6%88%91%E6%83%B3%E6%88%90%E7%82%BA%E5%BD%B1%E4%B9%8B%E5%BC%B7%E8%80%85%EF%BC%81"
         }
       ],
       "art": "assets/anime/gettan-art.png",
@@ -5571,7 +5671,7 @@
       "affiliation": "加塔商会",
       "birthday": null,
       "race": null,
-      "cv": "茶風林",
+      "cv": "茶风林",
       "likes": null,
       "dislikes": null,
       "alias": [],
@@ -5678,7 +5778,7 @@
       "affiliation": "无序都市 · 红塔",
       "birthday": null,
       "race": null,
-      "cv": "福島 潤",
+      "cv": "福岛 润",
       "likes": null,
       "dislikes": null,
       "alias": [
@@ -5753,7 +5853,7 @@
         "day": 18
       },
       "race": null,
-      "cv": "市ノ瀬加那",
+      "cv": "市之濑加那",
       "likes": null,
       "dislikes": null,
       "alias": [
@@ -5923,7 +6023,7 @@
         "day": 21
       },
       "race": null,
-      "cv": "上田麗奈",
+      "cv": "上田丽奈",
       "likes": null,
       "dislikes": null,
       "alias": [],
@@ -5974,7 +6074,7 @@
       "affiliation": "奥里亚纳王城卫兵",
       "birthday": null,
       "race": null,
-      "cv": "川田紳司",
+      "cv": "川田绅司",
       "likes": null,
       "dislikes": null,
       "alias": [],
