@@ -1,5 +1,7 @@
 # Shadow Garden Notes (Unofficial)
 
+**Version:** [0.0.0](VERSION) · [Changelog](CHANGELOG.md) (Chinese)
+
 **Languages:** [中文](README.md) · **English** · [日本語](README.ja.md)
 
 > **Language note:** This English file is only a guide to the repository. **Almost all pages, notes, and data inside are written in Chinese.** Some fields keep English or Japanese originals (names, quotes, official lines). Native English or Japanese speakers who can help check, translate, or unify terms are very welcome—see [CONTRIBUTING.md](CONTRIBUTING.md) (Chinese).

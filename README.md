@@ -1,5 +1,7 @@
 # 影实资料（非官方整理）
 
+**版本:** [0.0.0](VERSION) · [更新日志](CHANGELOG.md)
+
 **语言 / Languages:** **中文** · [English](README.en.md) · [日本語](README.ja.md)
 
 <p align="center">
@@ -59,6 +61,7 @@ python _build_html.py
 | 路径 | 内容 |
 |------|------|
 | [index.html](index.html) | **可视化总入口** |
+| [VERSION](VERSION) / [CHANGELOG.md](CHANGELOG.md) | 当前版本号与更新日志 |
 | `角色设定卡/` | 角色档案页、`profiles.json`；可检索的文字简档（`profiles_no_art.json`）；立绘素材 |
 | `可视化/` | 生日表、个人房间、人物关系、七卷阵营、圆桌骑士席次、贝卡达七武剑 |
 | `时间线/` | 剧情时间轴 / 原表（主线与列传等按纪年统一汇总；含文库第 6–7 卷续补） |

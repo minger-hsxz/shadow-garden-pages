@@ -33,6 +33,14 @@
       color: var(--purple);
       letter-spacing: .04em;
     }
+    .hub-version {
+      margin-top: 36px;
+      padding-top: 14px;
+      border-top: 1px solid #2e293b;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .hub-version a { color: var(--accent); }
     @media (max-width: 850px) { .hub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 520px) { .hub-grid { grid-template-columns: 1fr; } }
   </style>
@@ -129,8 +137,15 @@
           <p>如何本地打开、已知缺口、版权声明与共建方式。</p>
           <span class="tag">README</span>
         </a>
+        <a class="panel landing-card" href="CHANGELOG.md">
+          <h2>更新日志</h2>
+          <p>版本号与变更记录；当前为首次公开快照 0.0.0。</p>
+          <span class="tag">CHANGELOG</span>
+        </a>
       </div>
     </section>
+
+    <p class="hub-version">版本 <a href="VERSION">0.0.0</a> · <a href="CHANGELOG.md">更新日志</a></p>
   </main>
 </body>
 </html>
