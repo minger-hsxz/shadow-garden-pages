@@ -1,5 +1,7 @@
 # 影实资料（非官方整理）
 
+**「影实」是《想要成为影之实力者》（陰の実力者になりたくて！ / The Eminence in Shadow）的缩写。**
+
 **版本:** [0.0.1](VERSION) · [更新日志](CHANGELOG.md)
 
 **语言 / Languages:** **中文** · [English](README.en.md) · [日本語](README.ja.md)

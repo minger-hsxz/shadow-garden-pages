@@ -6,6 +6,7 @@
 
 ## [未发布]
 
+- README 写明「影实」是《想要成为影之实力者》的缩写。
 - README 与首页补上 DeepSeek Harness 影实主题插件仓库：[dsh-eminence](https://github.com/minger-hsxz/dsh-eminence)。
 
 ## [0.0.1] — 2026-12-19
