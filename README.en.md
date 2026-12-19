@@ -1,6 +1,6 @@
 # Shadow Garden Notes (Unofficial)
 
-**Version:** [0.0.0](VERSION) · [Changelog](CHANGELOG.md) (Chinese)
+**Version:** [0.0.1](VERSION) · [Changelog](CHANGELOG.md) (Chinese)
 
 **Languages:** [中文](README.md) · **English** · [日本語](README.ja.md)
 

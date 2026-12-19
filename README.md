@@ -1,6 +1,6 @@
 # 影实资料（非官方整理）
 
-**版本:** [0.0.0](VERSION) · [更新日志](CHANGELOG.md)
+**版本:** [0.0.1](VERSION) · [更新日志](CHANGELOG.md)
 
 **语言 / Languages:** **中文** · [English](README.en.md) · [日本語](README.ja.md)
 
