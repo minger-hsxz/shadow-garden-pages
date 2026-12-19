@@ -76,7 +76,7 @@ Only **visualization-related** material is open-sourced here—not the longer an
 ## Known gaps / TODO
 
 1. **Nina’s voice actress:** still no reliably verifiable source; field left empty (see `field_note` on Nina in `profiles.json`).
-2. ***Seven Shadows Chronicles* Part 3** and **side stories (Gaiden)** events are not systematically in the timeline; many related characters lack dossiers—mainly missing art; no attempt yet to pull game 3D models.
+2. ***Seven Shadows Chronicles* Parts 1–2** and **side stories (Gaiden)** events are not systematically in the timeline; Parts 3–5 have been added as major events. Many related characters lack dossiers—mainly missing art; no attempt yet to pull game 3D models.
 3. **Much content is unverified.** Speculation, secondary sources, and canon may be mixed; check the original / official sites before citing.
 4. **Name translations not unified**—column notes, 天禅子 fan TL, official/community habits, etc.
 5. **Mobile-game data is often third-party**—the maintainer does not play the game; card/profile fields may be wrong or stale.

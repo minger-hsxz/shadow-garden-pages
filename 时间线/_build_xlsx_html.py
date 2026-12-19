@@ -301,7 +301,7 @@ ROWS = [
         "person": "\n".join([
             "萝兹前往米德加尔留学",
         ]),
-        "garden": "维多利亚加入暗影庭院",
+        "garden": "暗影治愈维多利亚，维多利亚加入暗影庭院",
         "cult": "",
         "other": "朱红骑士团覆灭",
     },
@@ -525,6 +525,12 @@ ROWS = [
 ]
 
 EXTRACT_DIR = ROOT / "sources" / "event_extracts"
+QIYIN_EXTRACT_DIR = ROOT / "七影列传" / "event_extracts"
+QIYIN_SKIP_TEXTS = {
+    "暗影治愈维多利亚的恶魔附体症状，并接纳她进入暗影庭院。",
+    "暗影击杀自称下任圆桌第十二席的杰诺·古力菲，庭院随后压制并回收据点。",
+}
+SANCTUARY_MARK = "暗影炸毁圣域，击杀尼尔森；解放迪亚波罗斯左臂"
 
 # volume, chapter_id, time label (表头「时间」列)
 VOL67_CHAPTERS = [
@@ -579,6 +585,81 @@ def load_vol67_rows():
 
 
 ROWS.extend(load_vol67_rows())
+
+
+def load_qiyin_row(arc, time_label, era):
+    """Build one timeline row from 七影列传 chapter extracts."""
+    buckets = {k: [] for k in ("nation", "person", "garden", "cult", "other")}
+    seen = set()
+    paths = sorted(
+        QIYIN_EXTRACT_DIR.glob("%s-*.json" % arc),
+        key=lambda p: int(p.stem.split("-")[1]),
+    )
+    for path in paths:
+        obj = json.loads(path.read_text(encoding="utf-8"))
+        for ev in obj.get("events") or []:
+            text = (ev.get("text") or "").strip()
+            if not text or text in QIYIN_SKIP_TEXTS:
+                continue
+            col = BUCKET_TO_COL.get(ev.get("bucket") or "", "other")
+            key = (col, text)
+            if key in seen:
+                continue
+            seen.add(key)
+            buckets[col].append(text)
+    return {
+        "time": time_label,
+        "era": era,
+        "nation": "\n".join(buckets["nation"]),
+        "person": "\n".join(buckets["person"]),
+        "garden": "\n".join(buckets["garden"]),
+        "cult": "\n".join(buckets["cult"]),
+        "other": "\n".join(buckets["other"]),
+    }
+
+
+def split_cc15_before_sanctuary(row):
+    """Keep sanctuary destruction and later garden events after 七影列传第五部."""
+    garden_lines = [ln.strip() for ln in (row.get("garden") or "").split("\n") if ln.strip()]
+    before, after = [], []
+    hit = False
+    for line in garden_lines:
+        if SANCTUARY_MARK in line:
+            hit = True
+        (after if hit else before).append(line)
+    head = dict(row)
+    head["garden"] = "\n".join(before)
+    tail = {
+        "time": "CC 15 · 圣域",
+        "era": row.get("era") or "学园前期",
+        "nation": "",
+        "person": "",
+        "garden": "\n".join(after),
+        "cult": "",
+        "other": "",
+    }
+    return head, tail
+
+
+def insert_qiyin_rows(rows):
+    """Place 七影列传 arcs at the agreed anchors."""
+    out = []
+    for row in rows:
+        time_label = row.get("time")
+        if time_label == "CC 14":
+            out.append(load_qiyin_row("3", "CC 13–CC 14 · 七影列传", "七影列传"))
+        if time_label == "CC 15":
+            out.append(load_qiyin_row("4", "CC 15 · 七影列传第四部", "学园前期"))
+            head, tail = split_cc15_before_sanctuary(row)
+            out.append(head)
+            out.append(load_qiyin_row("5", "CC 15 · 七影列传第五部", "学园前期"))
+            out.append(tail)
+            continue
+        out.append(row)
+    return out
+
+
+ROWS = insert_qiyin_rows(ROWS)
 
 COLS = [
     ("nation", "国家/社会事件", "surface"),
@@ -759,8 +840,9 @@ def build_xlsx(annotated_rows, birthdays, events):
         "来源动态：https://www.bilibili.com/opus/810726736990830658",
         "来源专栏：https://www.bilibili.com/read/cv24554479（作者 DrZhou1996）",
         "生日来源：影实时间整理.json（由近期时间整理.xlsx 导入）",
-        "整理范围：文库版、动画版、手游剧情（专栏至 2023.06.24）；文库第 6–7 卷按章节续补",
+        "整理范围：文库版、动画版、手游剧情（专栏至 2023.06.24）；文库第 6–7 卷按章节续补；手游七影列传按部续补",
         "第 6–7 卷来源：天禅子图文汉化；事件摘要 sources/event_extracts/（195 Qwen3.8-27B）",
+        "七影列传：第三部在维多利亚加入前，第四部在阿蕾克西娅绑架案前，第五部在炸毁圣域、击杀尼尔森前",
         "纪年：BC = Before Cid；CC = Cid Century",
         "本表按原专栏长图表头结构还原；单元格内多事件以换行分隔。",
         "已将能对应上的出生/转生事件标注「生日 M/D」；具体年份仍用原表 BC/CC。",

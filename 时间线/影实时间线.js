@@ -6,16 +6,21 @@ const searchAliases = {
   epsilon: ["伊普西隆"], zeta: ["莉莉姆"], alexiamid: ["阿蕾克西雅", "阿蕾克西亞"],
   clare: ["克莱尔", "克蕾娅"],
   irismid: ["爱丽丝"], shelly: ["雪莉"], rose: ["萝兹", "666"],
-  victoria: ["559"], iota: ["诺维姆"], nu: ["妮可莱塔", "纽出生", "纽（", "妞"],
+  victoria: ["559"], iota: ["诺维姆"], nu: ["妮可莱塔", "纽出生", "纽（", "妞", "93号"],
   lambda: ["吉奈伊达"], kai: ["111番", "111号"], omega: ["122番", "122号"],
+  pai: ["派伊", "81号", "帕伊"],
   hyoro: ["尤洛"], jagga: ["贾卡"], eta: ["伊塔·诺伊德·莱特"],
 };
-const profiles = Object.entries(data.characters).filter(([, person]) => person.name_zh.length > 1);
+const profiles = Object.entries(data.characters).filter(([id, person]) =>
+  person.name_zh.length > 1 || (searchAliases[id] || []).length);
 const namedReferences = timeline.events.map(event => {
   const text = normalize(event.text);
-  const matches = profiles.filter(([id, person]) => [person.name_zh, ...(searchAliases[id] || [])]
-    .some(alias => /^\d+$/.test(alias) ?
-      new RegExp("(^|[^\\d])" + alias + "(?!\\d)").test(text) : text.includes(normalize(alias))));
+  const matches = profiles.filter(([id, person]) => {
+    const names = person.name_zh.length > 1 ? [person.name_zh] : [];
+    names.push(...(searchAliases[id] || []));
+    return names.some(alias => /^\d+$/.test(alias) ?
+      new RegExp("(^|[^\\d])" + alias + "(?!\\d)").test(text) : text.includes(normalize(alias)));
+  });
   return {...event, people: matches.map(([id]) => id)};
 });
 
