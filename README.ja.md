@@ -12,7 +12,7 @@
   <img src="assets/readme/demon-dafeiyu.png" alt="装飾イラスト · 魔人化大肥魚" width="300">
 </p>
 
-<p align="center"><em>冒頭のマスコット：整理に AI が深く関わったので、「陰実化」した AI 娘の変種（スライム／魔人化 · 大肥魚と GPT 娘）を作り、ついでにリポジトリの非公式マスコットにしています。原作公式イラストではありません。デザインは <a href="https://space.bilibili.com/4168597">ZipZipPipe（胖次狐）</a> などの有名な AI 擬人設定を参考。クレジットは文末。</em></p>
+<p align="center"><em>冒頭のマスコット：整理に AI が深く関わったので、「陰実化」した AI 娘の変種（スライム／魔人化 · 大肥魚と GPT 娘）を作り、ついでにリポジトリの非公式マスコットにしています。原作公式イラストではありません。デザインは <a href="https://space.bilibili.com/23315338">这个刀子真甜</a> の Q 版大肥魚と GPT 小龍娘を参考。上流設定は ZipZipPipe（胖次狐）と上善无形。クレジットは文末。</em></p>
 
 ### このまとめの趣旨
 
@@ -90,4 +90,4 @@ python _build_html.py
 
 - 本リポジトリ固有の整理文・ページ構造・スクリプト：`LICENSE` を参照（出典明示のうえ再利用可）。
 - 公式美術・スクショ・第三者コラム図版等：権利は各権利者。非商用の資料対照のみ。削除要請には対応します。
-- `assets/readme/` の画像は「雑項」由来の **陰実化 AI 娘変種**（大肥魚、GPT 娘など）：整理に AI が関わったのでスライム／魔人化など陰実テーマに寄せて作り、**ついでにリポジトリのマスコット**にしています。公式立ち絵ではなく、非商用展示のみ。イメージは **ZipZipPipe（胖次狐）** の有名な AI 擬人（「大肥魚／DeepSeek 娘」「GPT 娘／白龍娘」など；[Bilibili](https://space.bilibili.com/4168597) · [Pixiv](https://www.pixiv.net/users/18604994)）を参考。作者は共有・再創作を許容（[BV1bARXBYEZz](https://www.bilibili.com/video/BV1bARXBYEZz/)）と述べていますが、**CC0／MIT 等の標準 OSS ライセンスではありません**。クレジット必須・非商用。商用は書面許諾が必要。DeepSeek 娘の二次デザインはコミュニティで CC BY-NC-SA 4.0 とされることが多いです。参考：[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets)、[shuaizenge/ai-girls](https://github.com/shuaizenge/ai-girls)。
+- `assets/readme/` とタブアイコンの画像は「雑項」由来の **陰実化 AI 娘変種**（大肥魚、GPT 娘など）：整理に AI が関わったのでスライム／魔人化など陰実テーマに寄せて作り、**ついでにリポジトリのマスコット**にしています。公式立ち絵ではなく、非商用展示のみ。これらの図は **Q 版** で、**这个刀子真甜** の Q 版大肥魚と Q 版 GPT 小龍娘を直接参考にしています（[Bilibili](https://space.bilibili.com/23315338)；本人は「Q版角色为本人二创」と記載、[BV1v4k4zZE2U](https://www.bilibili.com/video/BV1v4k4zZE2U/)）。上流は **上善无形** のオリジナル鯨娘「溟月」（[Bilibili](https://space.bilibili.com/4456176)；作者は [CC BY-NC-SA 4.0](https://www.bilibili.com/opus/1231977657712771073) を表明）と **ZipZipPipe（胖次狐）** のメイド鯨娘、GPT 娘／白龍娘設定（[Bilibili](https://space.bilibili.com/4168597) · [Pixiv](https://www.pixiv.net/users/18604994)）。ZipZipPipe は共有・再創作を許容（[BV1bARXBYEZz](https://www.bilibili.com/video/BV1bARXBYEZz/)）と述べていますが、**CC0／MIT 等の標準 OSS ライセンスではありません**。クレジット必須・非商用。商用は書面許諾が必要。这个刀子真甜について確認した投稿には、別途の CC／MIT 表記はありません。詳細は [NOTICE.md](NOTICE.md)。参考：[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets)、[shuaizenge/ai-girls](https://github.com/shuaizenge/ai-girls)。

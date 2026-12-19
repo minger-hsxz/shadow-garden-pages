@@ -10,7 +10,7 @@
   <img src="assets/readme/demon-dafeiyu.png" alt="影实相关装饰图 · 魔人化大肥鱼" width="300">
 </p>
 
-<p align="center"><em>页首吉祥物：因为整理过程里有 AI 深度参与，我们做了几张「影实化」的 AI 娘变体（史莱姆／魔人化 · 大肥鱼与 GPT 娘），顺便当仓库吉祥物。非官方、非原作立绘；形象参考 <a href="https://space.bilibili.com/4168597">ZipZipPipe（胖次狐）</a> 等社区著名 AI 拟人设定，详见文末署名。</em></p>
+<p align="center"><em>页首吉祥物：因为整理过程里有 AI 深度参与，我们做了几张「影实化」的 AI 娘变体（史莱姆／魔人化 · 大肥鱼与 GPT 娘），顺便当仓库吉祥物。非官方、非原作立绘；形象参考 <a href="https://space.bilibili.com/23315338">这个刀子真甜</a> 的 Q 版大肥鱼与 GPT 小龙娘；上游设定来自 ZipZipPipe（胖次狐）与上善无形，详见文末署名。</em></p>
 
 ### 本次汇总的主旨
 
@@ -88,4 +88,4 @@ python _build_html.py
 
 - 仓库内**自行撰写的整理文稿、页面结构与脚本**：欢迎在注明来源的前提下复用与改进；具体见 `LICENSE`。
 - **官方美术、游戏截图、专栏原图等素材**：版权归原权利方，本仓库仅作资料对照与非商业展示；若权利方要求移除，将配合删除。
-- `assets/readme/` 中的图为维护者本地「杂项」里的 **影实化 AI 娘变体**（大肥鱼、GPT 娘等）：因 AI 参与了本仓库整理，故做成史莱姆／魔人化等影实主题造型，**顺便当仓库吉祥物**；非正式立绘，仅作非商业展示用。角色形象参考 **ZipZipPipe（胖次狐）** 的著名 AI 拟人设定（含「大肥鱼／DeepSeek 娘」与「GPT 娘／白龙娘」等；[B 站](https://space.bilibili.com/4168597) · [Pixiv](https://www.pixiv.net/users/18604994)）。作者声明图片开放分享、允许再创作（参见 [BV1bARXBYEZz](https://www.bilibili.com/video/BV1bARXBYEZz/)），**这不是** CC0／MIT 一类标准开源许可；须署名、仅限非商业，商用需作者书面授权。DeepSeek 娘二次设计在社区常见标注为 CC BY-NC-SA 4.0，引用时请一并署名。社区侧整理可参考 [lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets)、[shuaizenge/ai-girls](https://github.com/shuaizenge/ai-girls)。
+- `assets/readme/` 与页签图标中的图为维护者本地「杂项」里的 **影实化 AI 娘变体**（大肥鱼、GPT 娘等）：因 AI 参与了本仓库整理，故做成史莱姆／魔人化等影实主题造型，**顺便当仓库吉祥物**；非正式立绘，仅作非商业展示用。这些图是 **Q 版二头身**，直接参考 **这个刀子真甜** 的 Q 版大肥鱼与 Q 版 GPT 小龙娘（[B 站](https://space.bilibili.com/23315338)；该 UP 自述「Q版角色为本人二创」，见 [BV1v4k4zZE2U](https://www.bilibili.com/video/BV1v4k4zZE2U/)）。上游为 **上善无形** 的原始鲸鱼娘「溟月」（[B 站](https://space.bilibili.com/4456176)；作者声明 [CC BY-NC-SA 4.0](https://www.bilibili.com/opus/1231977657712771073)）与 **ZipZipPipe（胖次狐）** 的女仆鲸鱼娘、GPT 娘／白龙娘设定（[B 站](https://space.bilibili.com/4168597) · [Pixiv](https://www.pixiv.net/users/18604994)）。ZipZipPipe 声明图片开放分享、允许再创作（参见 [BV1bARXBYEZz](https://www.bilibili.com/video/BV1bARXBYEZz/)），**这不是** CC0／MIT 一类标准开源许可；须署名、仅限非商业，商用需作者书面授权。这个刀子真甜已核对的视频页未见单独的 CC／MIT 声明。完整链条见 [NOTICE.md](NOTICE.md)。社区侧整理可参考 [lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets)、[shuaizenge/ai-girls](https://github.com/shuaizenge/ai-girls)。
