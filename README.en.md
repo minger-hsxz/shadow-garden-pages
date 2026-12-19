@@ -63,7 +63,7 @@ python _build_html.py
 | [index.html](index.html) | **Visualization hub** |
 | `角色设定卡/` | Character dossiers (`profiles.json`); searchable text profiles (`profiles_no_art.json`); art assets |
 | `可视化/` | Birthdays, personal rooms, relationships, Vol. 7 factions, Knights of Rounds seats, Begarta Seven Swords |
-| `时间线/` | Story timeline / table (incl. bunko Vol. 6–7 supplements) |
+| `时间线/` | Story timeline / table (incl. bunko Vol. 6–7 supplements; *Seven Shadows Chronicles* Parts 1–2 from the source column, Parts 3–5 added later) |
 | `手游官网关系图/` | Mobile-game org chart notes (source for the relationship page) |
 | `assets/readme/` | README mascot / decorative images (Shadow Garden–styled AI girls) |
 
@@ -80,7 +80,7 @@ The DeepSeek Harness theme plugin lives in a separate repo: [dsh-eminence](https
 ## Known gaps / TODO
 
 1. **Nina’s voice actress:** still no reliably verifiable source; field left empty (see `field_note` on Nina in `profiles.json`).
-2. ***Seven Shadows Chronicles* Parts 1–2** and **side stories (Gaiden)** events are not systematically in the timeline; Parts 3–5 have been added as major events. Many related characters lack dossiers—mainly missing art; no attempt yet to pull game 3D models.
+2. Many ***Seven Shadows Chronicles*** characters lack dossiers—mainly missing art; no attempt yet to pull game 3D models.
 3. **Much content is unverified.** Speculation, secondary sources, and canon may be mixed; check the original / official sites before citing.
 4. **Name translations not unified**—column notes, 天禅子 fan TL, official/community habits, etc.
 5. **Mobile-game data is often third-party**—the maintainer does not play the game; card/profile fields may be wrong or stale.

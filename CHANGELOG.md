@@ -6,6 +6,7 @@
 
 ## [未发布]
 
+- README／首页写明：《七影列传》第一、二部事件随专栏底本收入时间线；外典不列入当前待办。
 - README 在「影实」后用括号补上原名《想要成为影之实力者》。
 - README 与首页补上 DeepSeek Harness 影实主题插件仓库：[dsh-eminence](https://github.com/minger-hsxz/dsh-eminence)。
 
