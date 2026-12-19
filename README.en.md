@@ -1,6 +1,4 @@
-# Shadow Garden Notes (Unofficial)
-
-Unofficial notes for *The Eminence in Shadow* (陰の実力者になりたくて！). Chinese pages in this repo shorten the title to **影实**.
+# Shadow Garden Notes (*The Eminence in Shadow*) (Unofficial)
 
 **Version:** [0.0.1](VERSION) · [Changelog](CHANGELOG.md) (Chinese)
 
