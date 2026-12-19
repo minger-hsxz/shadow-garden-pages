@@ -69,6 +69,10 @@ python _build_html.py
 
 Only **visualization-related** material is open-sourced here—not the longer analysis essays or unofficial news translations, and not birthday tables for other works.
 
+## Related project
+
+The DeepSeek Harness theme plugin lives in a separate repo: [dsh-eminence](https://github.com/minger-hsxz/dsh-eminence). It currently covers personal-room schedules, birthdays, and all-ages one-on-one character chat; skins and other Shadow Garden visual elements may be added later.
+
 <p align="center">
   <img src="assets/readme/demon-gpt.png" alt="Decorative art · demonized GPT-chan variant" width="220">
 </p>

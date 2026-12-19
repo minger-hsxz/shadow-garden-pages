@@ -6,7 +6,7 @@
 
 ## [未发布]
 
-暂无。
+- README 与首页补上 DeepSeek Harness 影实主题插件仓库：[dsh-eminence](https://github.com/minger-hsxz/dsh-eminence)。
 
 ## [0.0.1] — 2026-12-19
 

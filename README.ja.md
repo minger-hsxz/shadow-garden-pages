@@ -71,6 +71,10 @@ python _build_html.py
 
 公開しているのは **可視化関連**のみです。長い分析ノートや非公式ニュース訳、他作品の誕生日表は含みません。
 
+## 関連プロジェクト
+
+DeepSeek Harness 向けの陰実テーマプラグインは別リポジトリです：[dsh-eminence](https://github.com/minger-hsxz/dsh-eminence)。現状は個人部屋の予定、誕生日、全年齢の一人称キャラ対話ができます。今後、スキンや陰実テーマの見た目要素を足す可能性があります。
+
 <p align="center">
   <img src="assets/readme/demon-gpt.png" alt="装飾イラスト · 魔人化 GPT 娘変種" width="220">
 </p>

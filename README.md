@@ -70,6 +70,10 @@ python _build_html.py
 
 本仓库只开源**可视化相关**部分；不含迪化报告、非官方情报译稿，也不含其他作品生日表。
 
+## 相关项目
+
+DeepSeek Harness 用的影实主题插件在另一个仓库：[dsh-eminence](https://github.com/minger-hsxz/dsh-eminence)。当前可查看个人房间作息、生日，并和角色做全年龄单人对话；之后可能增加皮肤和影实主题视觉元素。
+
 <p align="center">
   <img src="assets/readme/demon-gpt.png" alt="装饰图 · 魔人化 GPT 娘变体" width="220">
 </p>
