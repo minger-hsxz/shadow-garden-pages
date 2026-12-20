@@ -81,11 +81,12 @@ The DeepSeek Harness theme plugin lives in a separate repo: [dsh-eminence](https
 
 ## Known gaps / TODO
 
-1. **Nina’s voice actress:** still no reliably verifiable source; field left empty (see `field_note` on Nina in `profiles.json`).
+1. **Nina’s voice actress:** still no reliably verifiable source. A guess (Konomi Kohara) is filled in and marked “speculation, unconfirmed”—do not treat it as fact (see `cv` and `field_note` on Nina in `profiles.json`).
 2. Many ***Seven Shadows Chronicles*** characters lack dossiers—mainly missing art; no attempt yet to pull game 3D models.
 3. **Much content is unverified.** Speculation, secondary sources, and canon may be mixed; check the original / official sites before citing.
 4. **Name translations not unified**—column notes, 天禅子 fan TL, official/community habits, etc.
 5. **Mobile-game data is often third-party**—the maintainer does not play the game; card/profile fields may be wrong or stale.
+6. **Country maps and other geography:** country maps, political systems, etc. are planned but not here yet.
 
 More contribution notes: [CONTRIBUTING.md](CONTRIBUTING.md) (Chinese). Native speakers of Japanese or English are especially welcome to help with terminology and source checks.
 
