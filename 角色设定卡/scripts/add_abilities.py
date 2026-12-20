@@ -50,8 +50,8 @@ ABILITIES = {
                         "desc": "对战谢尔盖时使用。朝单一方向（多为上方）释放；反作用力巨大，常会打出一个大坑。",
                     },
                     {
-                        "name": "I AM prototype ATOMIC",
-                        "desc": "拯救 559 时使用，可视为 ATOMIC 的原型版本。",
+                        "name": "ARCHETYPE ATOMIC",
+                        "desc": "讨伐兽神尔瓦时使用，可视为 ATOMIC 的原型版本。明确具有敌我识别能力。",
                     },
                     {
                         "name": "I AM ATOMIC",

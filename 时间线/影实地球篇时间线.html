@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="../assets/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>影实地球篇时间线（文库版 · ECC）</title>
+  <link rel="stylesheet" href="../可视化/影实界面.css">
+  <link rel="stylesheet" href="影实时间线.css">
+  <style>
+    .earth-note { margin-top: 16px; padding: 12px 14px; border: 1px dashed #8a735155; border-radius: 12px; background: #1a1724; color: var(--muted); font-size: 13px; line-height: 1.7; }
+    .earth-note strong { color: var(--accent); font-weight: 600; }
+    .earth-summary { margin-top: 16px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .earth-summary .panel h2 { font-size: 17px; color: var(--accent); margin-bottom: 6px; }
+    .earth-summary .panel p { font-size: 13.5px; color: var(--muted); }
+    .earth-summary .panel b { color: var(--fg); }
+    code { background: #15141e; border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; font-size: .92em; }
+    @media (max-width: 850px) { .earth-summary { grid-template-columns: 1fr; } }
+  </style>
+  <script defer src="地球篇/地球篇时间线数据.js"></script>
+  <script defer src="地球篇/影实地球篇时间线.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="mast">
+      <div><h1>影实地球篇时间线</h1><p>文库版地球篇（剧场版《残响篇》对应）· ECC 纪年。</p></div>
+      <nav aria-label="影实资料"><a href="../index.html">首页</a><a href="../角色设定卡/影实角色档案.html">档案</a><a href="../可视化/影实生日表.html">生日表</a><a href="../可视化/影实个人房间.html">个人房间</a><a href="../可视化/影实人物关系.html">人物关系</a><a href="../可视化/七卷阵营/影实七卷阵营.html">七卷阵营</a><a href="../可视化/圆桌骑士/影实圆桌骑士.html">圆桌骑士</a><a href="../可视化/贝卡达七武剑/影实贝卡达七武剑.html">贝卡达七武剑</a><a href="影实时间线_可视化.html" aria-current="page">剧情时间线</a></nav>
+    </header>
+    <nav class="section toolbar timeline-views" aria-label="时间线视图">
+      <a class="control" href="影实时间线_可视化.html">异世界时间线</a>
+      <a class="control" href="影实地球篇时间线.html" aria-current="page">地球时间线</a>
+      <a class="download" href="影实地球篇时间线_原表.html">原表</a>
+      <a class="download" href="地球篇/影实地球篇时间线.xlsx">Excel 原表</a>
+    </nav>
+    <p class="earth-note"><strong>文库版时间线</strong>　剧场版《残响篇》（2027 年 5 月上映）已公布新角色米诺尔（失忆少年，很可能是希德假扮的，暂无官方实锤），动画版剧情与时间线<strong>可能改动较大</strong>，本页只记文库版，不可套用到剧场版。</p>
+    <section class="earth-summary" aria-label="纪年结论">
+      <div class="panel"><h2>ECC 是什么</h2><p><b>Earth CC</b>：按影野实出生年计的纪年，口径与 CC 相同（出生年 = 第 1 年）。转生前一律记 <code>ECC17 前</code>，死亡转生之年为 <code>ECC17</code>，年份不明的死后事件记 <code>ECC17 后</code>。</p></div>
+      <div class="panel"><h2>回地球是 ECC 几年</h2><p>茜称魔兽「三年前」出现、希德推测它与死前所见魔力光同时发生，茜现年 20 岁。推定抵达时间为 <b>ECC20 · 秋</b>；月日不明（影野实生日未公开）。逗留约 5 个昼夜（D0～D4）。</p></div>
+      <div class="panel"><h2>与异世界的流速</h2><p>希德在异世界约 14～15 年（CC1→CC15），地球约 3 年（ECC17→ECC20），异世界约快 <b>4～5 倍</b>。前提是影野实死后很快转生；若隔了一段时间才转生，地球侧对应的时间更短，倍率会更高，所以 4～5 倍应视为下限（流速不同的结论不变）。原文没写异世界侧过了多久；详见 <a href="地球篇/地球篇时间线.md">整理笔记</a>。</p></div>
+    </section>
+    <div class="toolbar section timeline-controls" aria-label="事件筛选">
+      <label>搜索 <input id="earth-search" type="search" placeholder="事件、人物或日期，如 茜、D2、兽潮"></label>
+      <label>阶段 <select id="earth-period"><option value="">全部阶段</option></select></label>
+      <button class="control" id="earth-reset" type="button" hidden>清除筛选</button>
+    </div>
+    <p class="muted timeline-count" id="earth-count" role="status"></p>
+    <div id="earth-events" aria-label="地球篇事件"></div>
+    <footer class="source-line">底本为天禅子汉化的文库地球篇（第四章至终章）；按分卷口径应为文库第 4 卷。ECC 年份与流速为推算，阿尔卡迪亚覆灭时间等处文库内部有出入，未核对日文原文。事件表由 <code>地球篇/地球篇时间线.md</code> 经 <code>_build_earth_timeline.py</code> 生成。
+      <div><a href="地球篇/地球篇时间线.md">整理笔记（含推算依据与疑点）</a><a href="README.md">时间线笔记</a></div>
+    </footer>
+  </main>
+</body>
+</html>

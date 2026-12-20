@@ -1,6 +1,14 @@
 .timeline-views a { display: inline-flex; align-items: center; text-decoration: none; }
 .timeline-views [aria-current="page"] { background: #32283f; color: var(--accent); border-color: #8a7351; }
 .timeline-views .download { margin-left: auto; text-decoration: underline; }
+.timeline-views .download + .download { margin-left: 0; }
+.timeline-views .download[aria-current="page"] { text-decoration: none; background: none; border-color: transparent; font-weight: 700; }
+.timeline-intro { margin-top: 16px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.timeline-intro .panel h2 { font-size: 17px; color: var(--accent); margin-bottom: 6px; }
+.timeline-intro .panel p { font-size: 13.5px; color: var(--muted); }
+.timeline-intro .panel b { color: var(--fg); }
+.timeline-intro code { background: #15141e; border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; font-size: .92em; }
+@media (max-width: 850px) { .timeline-intro { grid-template-columns: 1fr; } }
 .timeline-controls label:first-child { flex: 1 1 240px; }
 .timeline-controls input { width: 100%; }
 .timeline-controls #timeline-categories { gap: 5px; }

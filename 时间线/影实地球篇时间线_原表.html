@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="../assets/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>影实地球篇时间线原表（文库版 · ECC）</title>
+  <link rel="stylesheet" href="../可视化/影实界面.css">
+  <link rel="stylesheet" href="影实时间线.css">
+  <style>
+    .timeline-sheet table { min-width: 860px; }
+    .timeline-sheet .earth-day, .timeline-sheet .earth-time { white-space: nowrap; color: var(--accent); background: var(--well); }
+    .timeline-sheet td { vertical-align: top; }
+    code { background: #15141e; border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; font-size: .92em; }
+  </style>
+  <script defer src="地球篇/地球篇时间线数据.js"></script>
+  <script defer src="地球篇/影实地球篇时间线_原表.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="mast">
+      <div><h1>影实地球篇时间线原表</h1><p>按阶段、日期与出处查阅文库版地球篇事件（ECC 纪年）。</p></div>
+      <nav aria-label="影实资料"><a href="../index.html">首页</a><a href="../角色设定卡/影实角色档案.html">档案</a><a href="../可视化/影实生日表.html">生日表</a><a href="../可视化/影实个人房间.html">个人房间</a><a href="../可视化/影实人物关系.html">人物关系</a><a href="../可视化/七卷阵营/影实七卷阵营.html">七卷阵营</a><a href="../可视化/圆桌骑士/影实圆桌骑士.html">圆桌骑士</a><a href="../可视化/贝卡达七武剑/影实贝卡达七武剑.html">贝卡达七武剑</a><a href="影实时间线_可视化.html" aria-current="page">剧情时间线</a></nav>
+    </header>
+    <nav class="section toolbar timeline-views" aria-label="时间线视图">
+      <a class="control" href="影实时间线_可视化.html">异世界时间线</a>
+      <a class="control" href="影实地球篇时间线.html">地球时间线</a>
+      <a class="download" href="影实地球篇时间线_原表.html" aria-current="page">原表</a>
+      <a class="download" href="地球篇/影实地球篇时间线.xlsx">Excel 原表</a>
+    </nav>
+    <section class="section timeline-sheet">
+      <div class="table-scroll panel" tabindex="0" aria-label="可横向滚动的地球篇时间线原表"><table id="earth-sheet"></table></div>
+    </section>
+    <footer class="source-line">文库版时间线；剧场版《残响篇》可能改动较大，不可套用。底本为天禅子汉化的文库地球篇（第四章至终章）；出处：篇1～篇4 = 第四章～终章，外 = 动画官网 / 设定卡。ECC 年份与流速为推算，详见整理笔记。
+      <div><a href="影实地球篇时间线.html">地球时间线</a><a href="地球篇/地球篇时间线.md">整理笔记</a><a href="README.md">时间线笔记</a></div>
+    </footer>
+  </main>
+</body>
+</html>

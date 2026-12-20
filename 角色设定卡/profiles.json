@@ -266,7 +266,7 @@
             },
             {
               "name": "ARCHETYPE ATOMIC",
-              "desc": "拯救 559 时使用，可视为 ATOMIC 的原型版本。明确的具有敌我识别能力。"
+              "desc": "讨伐兽神尔瓦时使用，可视为 ATOMIC 的原型版本。明确具有敌我识别能力。"
             },
             {
               "name": "I AM ATOMIC",
@@ -2197,7 +2197,8 @@
       "alias": [
         "Pi",
         "Pai",
-        "帕伊"
+        "帕伊",
+        "派伊"
       ],
       "age_records": [
         {
@@ -2822,7 +2823,10 @@
       "cv": "富田美忧",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "娜美",
+        "ナミ"
+      ],
       "age_records": [
         {
           "value": "待查",
@@ -2981,7 +2985,11 @@
       "cv": "羊宫妃那",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "玛奇",
+        "マギ",
+        "Magi"
+      ],
       "age_records": [
         {
           "value": "待查",
@@ -5449,7 +5457,7 @@
     {
       "id": "mary",
       "group": "无国与其他势力",
-      "name_zh": "玛丽（吸血鬼猎人）",
+      "name_zh": "梅莉",
       "name_jp": "メアリー",
       "affiliation": "无序都市 · 吸血鬼猎人",
       "birthday": {
@@ -5461,7 +5469,8 @@
       "likes": null,
       "dislikes": null,
       "alias": [
-        "梅尔丽"
+        "梅尔丽",
+        "玛丽（吸血鬼猎人）"
       ],
       "age_records": [],
       "sources": [
@@ -5550,7 +5559,11 @@
       "cv": "杉田智和",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "红之塔",
+        "深红高塔",
+        "红色高塔"
+      ],
       "age_records": [],
       "sources": [
         {

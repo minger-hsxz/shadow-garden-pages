@@ -1,6 +1,6 @@
 # Shadow Garden Notes (*The Eminence in Shadow*) (Unofficial)
 
-**Version:** [0.0.1](VERSION) · [Changelog](CHANGELOG.md) (Chinese)
+**Version:** [0.0.2](VERSION) · [Changelog](CHANGELOG.md) (Chinese)
 
 **Languages:** [中文](README.md) · **English** · [日本語](README.ja.md)
 
@@ -63,7 +63,7 @@ python _build_html.py
 | [index.html](index.html) | **Visualization hub** |
 | `角色设定卡/` | Character dossiers (`profiles.json`); searchable text profiles (`profiles_no_art.json`); art assets |
 | `可视化/` | Birthdays, personal rooms, relationships, Vol. 7 factions, Knights of Rounds seats, Begarta Seven Swords |
-| `时间线/` | Story timeline / table (incl. bunko Vol. 6–7 supplements; *Seven Shadows Chronicles* Parts 1–2 from the source column, Parts 3–5 added later) |
+| `时间线/` | Story timeline / table (incl. bunko Vol. 6–7 supplements; *Seven Shadows Chronicles* Parts 1–2 from the source column, Parts 3–5 added later); plus a separate **Earth arc timeline** (bunko edition, "ECC" Earth-calendar, kept on its own page because it runs on a different world's calendar) |
 | `手游官网关系图/` | Mobile-game org chart notes (source for the relationship page) |
 | `assets/readme/` | README mascot / decorative images (Shadow Garden–styled AI girls) |
 

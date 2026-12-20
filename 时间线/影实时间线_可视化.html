@@ -22,10 +22,16 @@
       <nav aria-label="影实资料"><a href="../index.html">首页</a><a href="../角色设定卡/影实角色档案.html">档案</a><a href="../可视化/影实生日表.html">生日表</a><a href="../可视化/影实个人房间.html">个人房间</a><a href="../可视化/影实人物关系.html">人物关系</a><a href="../可视化/七卷阵营/影实七卷阵营.html">七卷阵营</a><a href="../可视化/圆桌骑士/影实圆桌骑士.html">圆桌骑士</a><a href="../可视化/贝卡达七武剑/影实贝卡达七武剑.html">贝卡达七武剑</a><a href="影实时间线_可视化.html" aria-current="page">剧情时间线</a></nav>
     </header>
     <nav class="section toolbar timeline-views" aria-label="时间线视图">
-      <a class="control" href="影实时间线_可视化.html" aria-current="page">剧情时间轴</a>
-      <a class="control" href="影实时间线_原表.html">原表</a>
+      <a class="control" href="影实时间线_可视化.html" aria-current="page">异世界时间线</a>
+      <a class="control" href="影实地球篇时间线.html">地球时间线</a>
+      <a class="download" href="影实时间线_原表.html">原表</a>
       <a class="download" href="影实时间线_还原.xlsx">Excel 原表</a>
     </nav>
+    <section class="timeline-intro" aria-label="纪年说明">
+      <div class="panel"><h2>CC 是什么</h2><p><b>Cid Century</b>：以希德出生那一年为第 1 年的纪年，<code>CC 1</code> 即希德出生年，之后依次为 <code>CC 2</code>、<code>CC 3</code>……本时间线正篇写到 <code>CC 16</code>（文库婚闹篇末为 CC 15 冬）。</p></div>
+      <div class="panel"><h2>BC 是什么</h2><p><b>Before Cid</b>：希德出生之前的年份，<code>BC 1</code> 是出生前一年，<code>BC 2</code>、<code>BC 3</code>……往前倒数（如伊奥塔 BC 5、拉姆达 BC 8）。更早的远古事件只能粗记为「约 1000～10 BC」。<b>没有 0 年</b>：BC 1 之后直接是 CC 1。</p></div>
+      <div class="panel"><h2>读表须知</h2><p>年龄按出生当年算 1 岁：BC n 出生的人，在 CC m 年是 n + m 岁（伊奥塔 BC 5 → CC 15 为 20 岁；希德 CC 1 出生 → CC 15 为 15 岁）。部分事件的年份就是据此<b>反推</b>的；七影列传到 CC 14、15 之后顺序较粗。地球侧另有 <code>ECC</code> 纪年，见<a href="影实地球篇时间线.html">地球时间线</a>，不并入本表。</p></div>
+    </section>
     <div class="toolbar section timeline-controls" aria-label="事件筛选">
       <label>搜索 <input id="timeline-search" type="search" placeholder="事件、人物或日期"></label>
       <label>纪年 <select id="timeline-period"><option value="">全部纪年</option></select></label>
@@ -34,7 +40,7 @@
     </div>
     <p class="muted timeline-count" id="timeline-count" role="status"></p>
     <div id="timeline-events" aria-label="剧情事件"></div>
-    <footer class="source-line">以 DrZhou1996 专栏为底本（至 2023-06-24），本地有调整，并非完全照搬；文库第 6–7 卷主要参考天禅子汉化版本与译名续补，七影列传第三至五部按部续补。部分事件归类仍可能有误。译名多来源混用，后续会统一。BC 为希德出生前，CC 为希德纪年。部分日期为推算。
+    <footer class="source-line">以 DrZhou1996 专栏为底本（至 2023-06-24），本地有调整，并非完全照搬；文库第 6–7 卷主要参考天禅子汉化版本与译名续补，七影列传第三至五部按部续补。部分事件归类仍可能有误。译名多来源混用，后续会统一。BC 为希德出生前，CC 为希德纪年。部分日期为推算。《七影列传》与正篇主要通过大事件粗对齐；到 CC 14、15 之后，具体事件顺序难以细排，带有推测成分。
       <div><a href="https://www.bilibili.com/read/cv24554479">原专栏</a><a href="assets/timeline_main.png">专栏时间线原图</a><a href="README.md">本地整理笔记</a></div>
     </footer>
   </main>

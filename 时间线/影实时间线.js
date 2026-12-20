@@ -8,8 +8,12 @@ const searchAliases = {
   irismid: ["爱丽丝"], shelly: ["雪莉"], rose: ["萝兹", "666"],
   victoria: ["559", "559号"], iota: ["诺维姆"], nu: ["妮可莱塔", "纽出生", "纽（", "妞", "93号"],
   lambda: ["吉奈伊达"], kai: ["111番", "111号"], omega: ["122番", "122号"],
-  pai: ["派伊", "81号", "帕伊"],
+  pai: ["派", "派伊", "81号", "帕伊", "编号派"],
   hyoro: ["尤洛"], jagga: ["贾卡"], eta: ["伊塔·诺伊德·莱特"],
+  mary: ["梅莉", "梅尔丽", "玛丽（吸血鬼猎人）"],
+  annerose: ["安妮罗洁", "安妮萝洁"],
+  "664": ["娜美"], "665": ["玛奇", "Magi"],
+  crimson: ["红之塔", "深红高塔", "红色高塔"],
 };
 const profiles = Object.entries(data.characters).filter(([id, person]) =>
   person.name_zh.length > 1 || (searchAliases[id] || []).length);
