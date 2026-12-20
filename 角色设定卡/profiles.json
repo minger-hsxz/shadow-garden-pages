@@ -1,5 +1,5 @@
 {
-  "source_note": "卡牌资料以对应版本为单位。年龄字段 age_records 可包含多个时点。生日多取自项目本地生日表，伊奥塔生日有游戏内截图。时间线推算有单独标记。 Numbers 编号沿用希腊字母从 Α = 1 起的顺序；资料栏直接写出的可标明示。部门、隶属和人物关系出自手游官网关系图。 动画官网角色简介为中文转述，好恶按来源保留。立绘优先使用手游官网素材。 轻小说人物设定卡介绍与年龄单独收录于 ln_bios。 能力／技能／技术（abilities）为粉丝整理条目，剑法名等多属个人起名；待逐条对照原作。",
+  "source_note": "卡牌资料以对应版本为单位。年龄字段 age_records 可包含多个时点；手游每套造型算一张卡，已收集的 Altema 卡页单独放在 cards 字段（年龄抄自卡页资料栏，空栏记 age_state=empty，未取到卡页资料记 unfetched）。生日多取自项目本地生日表，伊奥塔生日有游戏内截图。时间线推算有单独标记。 Numbers 编号沿用希腊字母从 Α = 1 起的顺序；资料栏直接写出的可标明示。部门、隶属和人物关系出自手游官网关系图。 动画官网角色简介为中文转述，好恶按来源保留。立绘优先使用手游官网素材。 轻小说人物设定卡介绍与年龄单独收录于 ln_bios。 能力／技能／技术（abilities）为粉丝整理条目，剑法名等多属个人起名；待逐条对照原作。",
   "profiles": [
     {
       "id": "shadow",
@@ -21,30 +21,14 @@
         "被有名有姓的人物缠上"
       ],
       "alias": [
-        "暗影",
-        "影野实",
         "席德",
         "Cid Kagenou",
         "Shadow",
-        "Mundane Mann"
+        "Mundane Mann",
+        "漆黑之骑士",
+        "Black Knight"
       ],
       "age_records": [
-        {
-          "value": "13 岁",
-          "label": "［開闢を告げし陰］",
-          "type": "手游资料栏 · 转录",
-          "note": "与《七影列传》第三部的新招式相关，Aiming 公告有明确对应。",
-          "url": "https://ads.altema.jp/kagemasu/chara/151#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
-        {
-          "value": "15 岁",
-          "label": "［狐面の実力者］",
-          "type": "手游资料栏 · 转录",
-          "note": "另一张明确填写年龄的暗影卡。部分希德卡页的年龄栏为空。",
-          "url": "https://ads.altema.jp/kagemasu/chara/180#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
         {
           "value": "15 岁",
           "label": "轻小说人物设定卡",
@@ -125,9 +109,49 @@
           "people": [
             "minoru"
           ]
+        },
+        {
+          "label": "姐姐",
+          "people": [
+            "clare"
+          ]
+        },
+        {
+          "label": "父亲",
+          "people": [
+            "kagenou-baron"
+          ]
+        },
+        {
+          "label": "母亲",
+          "people": [
+            "kagenou-baroness"
+          ]
+        },
+        {
+          "label": "击败并结盟的龙",
+          "people": [
+            "mist-dragon"
+          ],
+          "note": "手游《七影列传》"
+        },
+        {
+          "label": "击杀的魔王",
+          "people": [
+            "nidhogg",
+            "ragnarok"
+          ]
+        },
+        {
+          "label": "地球篇：击杀的魔兽",
+          "people": [
+            "brutor"
+          ]
         }
       ],
       "search_terms": [
+        "暗影",
+        "影野实",
         "ジミナ・セーネン",
         "ジョン・スミス",
         "スズキ・ホープ",
@@ -358,6 +382,52 @@
         {
           "label": "让·皮埃尔（漫画原创）"
         }
+      ],
+      "cards": [
+        {
+          "role": "蓝·攻击",
+          "id": 135,
+          "name": "月夜を統べる陰",
+          "age": 13,
+          "url": "https://altema.jp/kagemasu/chara/135"
+        },
+        {
+          "note": "与《七影列传》第三部的新招式相关，Aiming 公告有明确对应。",
+          "id": 151,
+          "name": "開闢を告げし陰",
+          "age": 13,
+          "url": "https://altema.jp/kagemasu/chara/151"
+        },
+        {
+          "note": "另一张明确填写年龄的暗影卡。部分希德卡页的年龄栏为空。",
+          "id": 180,
+          "name": "狐面の実力者",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/180"
+        },
+        {
+          "role": "绿·攻击",
+          "id": 217,
+          "name": "魔人化実力者",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/217"
+        },
+        {
+          "age_state": "unfetched",
+          "role": "绿·坦克",
+          "id": 1,
+          "name": "モブ式奥義",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/1"
+        },
+        {
+          "age_state": "empty",
+          "role": "蓝·攻击",
+          "id": 60,
+          "name": "陰に潜み、陰を狩る者",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/60"
+        }
       ]
     },
     {
@@ -383,22 +453,6 @@
         "Alpha"
       ],
       "age_records": [
-        {
-          "value": "13 岁",
-          "label": "［始まりの園］",
-          "type": "手游资料栏 · 转录",
-          "note": "早期造型对应卡。数字按卡面资料记录。",
-          "url": "https://ads.altema.jp/kagemasu/chara/6#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
-        {
-          "value": "15 岁",
-          "label": "［七阴第一席］",
-          "type": "手游资料栏 · 转录",
-          "note": "对应卡牌资料栏年龄。",
-          "url": "https://ads.altema.jp/kagemasu/chara/39#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
         {
           "value": "15 岁",
           "label": "轻小说人物设定卡",
@@ -489,6 +543,30 @@
           "people": [
             "alfred"
           ]
+        },
+        {
+          "label": "祖先（基本可确定）",
+          "people": [
+            "ollivier"
+          ]
+        },
+        {
+          "label": "姑母／姨母",
+          "people": [
+            "beatrix"
+          ]
+        },
+        {
+          "label": "堂／表姐妹",
+          "people": [
+            "lalanoa"
+          ]
+        },
+        {
+          "label": "叔父／舅父",
+          "people": [
+            "anorion"
+          ]
         }
       ],
       "public_name": "阿尔弗雷德（第七卷·樱之骑士）",
@@ -562,7 +640,93 @@
           ]
         }
       ],
-      "abilities_note": "七影核弹多各自复现暗影核弹的部分特点。"
+      "abilities_note": "七影核弹多各自复现暗影核弹的部分特点。",
+      "cards": [
+        {
+          "role": "蓝·坦克",
+          "id": 5,
+          "name": "最初の七陰",
+          "age": 13,
+          "url": "https://altema.jp/kagemasu/chara/5"
+        },
+        {
+          "role": "绿·攻击",
+          "id": 6,
+          "name": "始まりの園",
+          "age": 13,
+          "url": "https://altema.jp/kagemasu/chara/6"
+        },
+        {
+          "role": "红·坦克",
+          "id": 7,
+          "name": "陰との邂逅",
+          "age": 13,
+          "url": "https://altema.jp/kagemasu/chara/7"
+        },
+        {
+          "role": "黄·攻击",
+          "id": 39,
+          "name": "七陰第一席",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/39"
+        },
+        {
+          "role": "绿·坦克",
+          "id": 41,
+          "name": "新春剣舞",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/41"
+        },
+        {
+          "role": "蓝·攻击",
+          "id": 52,
+          "name": "放課後の優等生",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/52"
+        },
+        {
+          "role": "绿·辅助",
+          "id": 58,
+          "name": "感謝を込めて",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/58"
+        },
+        {
+          "role": "绿·攻击",
+          "id": 70,
+          "name": "日向に咲く陰",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/70"
+        },
+        {
+          "role": "黄·坦克",
+          "id": 94,
+          "name": "完璧に渡したくて",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/94"
+        },
+        {
+          "role": "黄·攻击",
+          "id": 103,
+          "name": "白き陰の第一席",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/103"
+        },
+        {
+          "role": "蓝·攻击",
+          "id": 112,
+          "name": "夏に身を任せ",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/112"
+        },
+        {
+          "role": "蓝·辅助",
+          "id": 219,
+          "name": "聖夜の秘め事",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/219"
+        }
+      ]
     },
     {
       "id": "beta",
@@ -586,26 +750,10 @@
       "alias": [
         "贝德",
         "Beta",
-        "夏目",
-        "娜兹梅"
+        "娜兹梅",
+        "贝塔奥"
       ],
       "age_records": [
-        {
-          "value": "13 岁",
-          "label": "［陰より見通す者］",
-          "type": "手游资料栏 · 转录",
-          "note": "早期造型对应卡。数字按卡面资料记录。",
-          "url": "https://ads.altema.jp/kagemasu/chara/8#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
-        {
-          "value": "15 岁",
-          "label": "［七阴第二席］",
-          "type": "手游资料栏 · 转录",
-          "note": "对应卡牌资料栏年龄。",
-          "url": "https://ads.altema.jp/kagemasu/chara/43#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
         {
           "value": "15 岁",
           "label": "轻小说人物设定卡",
@@ -671,7 +819,7 @@
       "member_numbers": [
         2
       ],
-      "public_name": "夏目·卡夫卡（ナツメ・カフカ）；贝塔奥（第七卷继承战）",
+      "public_name": "夏目·卡夫卡（ナツメ・カフカ，表世界作家）；贝塔奥（第七卷继承战）",
       "relationships": [
         {
           "label": "部下",
@@ -699,6 +847,19 @@
           "people": [
             "epsilon"
           ]
+        },
+        {
+          "label": "交战的魔王",
+          "people": [
+            "ragnarok"
+          ]
+        },
+        {
+          "label": "地球篇：套取情报的对象",
+          "people": [
+            "nishino-akira"
+          ],
+          "note": "以「夏目」身份潜入"
         }
       ],
       "search_terms": [
@@ -773,6 +934,94 @@
             }
           ]
         }
+      ],
+      "cards": [
+        {
+          "role": "黄·攻击",
+          "id": 8,
+          "name": "陰より見通す者",
+          "age": 13,
+          "url": "https://altema.jp/kagemasu/chara/8"
+        },
+        {
+          "role": "绿·攻击",
+          "id": 10,
+          "name": "素敵な物語たち",
+          "age": 13,
+          "url": "https://altema.jp/kagemasu/chara/10"
+        },
+        {
+          "role": "黄·辅助",
+          "id": 38,
+          "name": "人気作家",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/38"
+        },
+        {
+          "role": "红·攻击",
+          "id": 43,
+          "name": "七陰第二席",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/43"
+        },
+        {
+          "role": "黄·坦克",
+          "id": 45,
+          "name": "甘美のアーティスト",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/45"
+        },
+        {
+          "role": "红·攻击",
+          "id": 65,
+          "name": "波打ち際の誘惑",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/65"
+        },
+        {
+          "role": "蓝·辅助",
+          "id": 176,
+          "name": "聖夜もお側に",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/176"
+        },
+        {
+          "role": "蓝·攻击",
+          "id": 188,
+          "name": "夢見る文学少女",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/188"
+        },
+        {
+          "role": "绿·攻击",
+          "id": 195,
+          "name": "清純エンジェルスマイル",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/195"
+        },
+        {
+          "age_state": "unfetched",
+          "role": "蓝·辅助",
+          "id": 9,
+          "name": "明るい世界",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/9"
+        },
+        {
+          "age_state": "unfetched",
+          "id": 106,
+          "name": "阿吽の好敵手（联动同框）",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/106"
+        },
+        {
+          "age_state": "unfetched",
+          "role": "黄·攻击",
+          "id": 147,
+          "name": "白き陰の第二席",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/147"
+        }
       ]
     },
     {
@@ -798,22 +1047,6 @@
         "卢娜"
       ],
       "age_records": [
-        {
-          "value": "13 岁",
-          "label": "［锐意、特训中！］",
-          "type": "手游资料栏 · 转录",
-          "note": "三张早期伽马卡的资料栏都写 13 岁。",
-          "url": "https://ads.altema.jp/kagemasu/chara/11#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
-        {
-          "value": "17 岁",
-          "label": "［踏み出す一歩］",
-          "type": "手游资料栏 · 转录",
-          "note": "资料栏写 17 岁，介绍已提及三越商会会长身份。",
-          "url": "https://ads.altema.jp/kagemasu/chara/140#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
         {
           "value": "17 岁",
           "label": "轻小说人物设定卡",
@@ -951,7 +1184,60 @@
         }
       ],
       "quote_zh": "「让您久等了，主上」",
-      "ln_card": "轻小说人物档案图/伽玛.png"
+      "ln_card": "轻小说人物档案图/伽玛.png",
+      "cards": [
+        {
+          "role": "黄·辅助",
+          "note": "三张早期伽马卡的资料栏都写 13 岁。",
+          "id": 11,
+          "name": "鋭意、特訓中！",
+          "age": 13,
+          "url": "https://altema.jp/kagemasu/chara/11"
+        },
+        {
+          "role": "红·攻击",
+          "id": 12,
+          "name": "恵まれたもの",
+          "age": 13,
+          "url": "https://altema.jp/kagemasu/chara/12"
+        },
+        {
+          "role": "蓝·辅助",
+          "id": 47,
+          "name": "七陰第三席",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/47"
+        },
+        {
+          "role": "红·攻击",
+          "id": 54,
+          "name": "ミツゴシ商会会長",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/54"
+        },
+        {
+          "role": "绿·坦克",
+          "id": 59,
+          "name": "極上のおもてなし",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/59"
+        },
+        {
+          "role": "红·攻击",
+          "note": "资料栏写 17 岁，介绍已提及三越商会会长身份。",
+          "id": 140,
+          "name": "踏み出す一歩",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/140"
+        },
+        {
+          "role": "蓝·辅助",
+          "id": 161,
+          "name": "夕凪のサービスショット",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/161"
+        }
+      ]
     },
     {
       "id": "delta",
@@ -976,22 +1262,6 @@
         "莎拉"
       ],
       "age_records": [
-        {
-          "value": "13 岁",
-          "label": "［獲ったのです！］",
-          "type": "手游资料栏 · 转录",
-          "note": "早期造型对应卡。数字按卡面资料记录。",
-          "url": "https://ads.altema.jp/kagemasu/chara/16#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
-        {
-          "value": "15 岁",
-          "label": "［七阴第四席］",
-          "type": "手游资料栏 · 转录",
-          "note": "对应卡牌资料栏年龄。",
-          "url": "https://ads.altema.jp/kagemasu/chara/51#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
         {
           "value": "15 岁",
           "label": "轻小说人物设定卡",
@@ -1067,6 +1337,26 @@
           "people": [
             "zeta"
           ]
+        },
+        {
+          "label": "哥哥（同父异母）",
+          "people": [
+            "zabra"
+          ],
+          "note": "文库第 3 卷"
+        },
+        {
+          "label": "陪练龙",
+          "people": [
+            "mist-dragon"
+          ],
+          "note": "手游《七影列传》"
+        },
+        {
+          "label": "猎杀对象",
+          "people": [
+            "malak"
+          ]
         }
       ],
       "anime_bios": [
@@ -1132,6 +1422,79 @@
       ],
       "search_terms": [
         "德尔塔版 I AM ATOMIC"
+      ],
+      "cards": [
+        {
+          "role": "蓝·攻击",
+          "id": 14,
+          "name": "小さな猛獣",
+          "age": 13,
+          "url": "https://altema.jp/kagemasu/chara/14"
+        },
+        {
+          "role": "绿·坦克",
+          "id": 15,
+          "name": "ボス待ってた！",
+          "age": 13,
+          "url": "https://altema.jp/kagemasu/chara/15"
+        },
+        {
+          "role": "红·攻击",
+          "id": 16,
+          "name": "獲ったのです！",
+          "age": 13,
+          "url": "https://altema.jp/kagemasu/chara/16"
+        },
+        {
+          "role": "绿·攻击",
+          "id": 40,
+          "name": "これが獣人二板流！",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/40"
+        },
+        {
+          "role": "绿·攻击",
+          "id": 51,
+          "name": "七陰第四席",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/51"
+        },
+        {
+          "role": "黄·攻击",
+          "id": 74,
+          "name": "わんぱくウィッチ",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/74"
+        },
+        {
+          "role": "蓝·攻击",
+          "id": 128,
+          "name": "アグレッシブメイド",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/128"
+        },
+        {
+          "role": "蓝·攻击",
+          "id": 160,
+          "name": "夏、大満喫なのです！",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/160"
+        },
+        {
+          "role": "红·攻击",
+          "id": 178,
+          "name": "暴君",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/178"
+        },
+        {
+          "age_state": "unfetched",
+          "role": "蓝·攻击",
+          "id": 100,
+          "name": "やんちゃ女子高生",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/100"
+        }
       ]
     },
     {
@@ -1155,25 +1518,10 @@
       ],
       "alias": [
         "Epsilon",
-        "艾普西隆"
+        "艾普西隆",
+        "伊普西洛"
       ],
       "age_records": [
-        {
-          "value": "15 岁",
-          "label": "［理想の私！］",
-          "type": "手游资料栏 · 转录",
-          "note": "早期造型对应卡。数字按卡面资料记录。",
-          "url": "https://ads.altema.jp/kagemasu/chara/17#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
-        {
-          "value": "17 岁",
-          "label": "［七阴第五席］",
-          "type": "手游资料栏 · 转录",
-          "note": "对应卡牌资料栏年龄。",
-          "url": "https://ads.altema.jp/kagemasu/chara/55#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
         {
           "value": "17 岁",
           "label": "轻小说人物设定卡",
@@ -1239,7 +1587,7 @@
       "member_numbers": [
         5
       ],
-      "public_name": "西龙；伊普西洛（第七卷继承战）",
+      "public_name": "西龙（表世界音乐家）；伊普西洛（第七卷继承战）",
       "relationships": [
         {
           "label": "部下",
@@ -1283,6 +1631,18 @@
           "label": "竞争关系",
           "people": [
             "beta"
+          ]
+        },
+        {
+          "label": "关照（外典）",
+          "people": [
+            "ollivier"
+          ]
+        },
+        {
+          "label": "交战的魔王",
+          "people": [
+            "ragnarok"
           ]
         }
       ],
@@ -1373,6 +1733,71 @@
             }
           ]
         }
+      ],
+      "cards": [
+        {
+          "role": "蓝·攻击",
+          "id": 17,
+          "name": "理想の私！",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/17"
+        },
+        {
+          "role": "红·辅助",
+          "id": 19,
+          "name": "今は可憐に",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/19"
+        },
+        {
+          "role": "黄·攻击",
+          "id": 44,
+          "name": "魅惑のショコラティエ",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/44"
+        },
+        {
+          "role": "红·攻击",
+          "id": 55,
+          "name": "七陰第五席",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/55"
+        },
+        {
+          "role": "红·坦克",
+          "id": 66,
+          "name": "角度はバッチリ！",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/66"
+        },
+        {
+          "role": "蓝·攻击",
+          "id": 145,
+          "name": "ワケあり女子高生",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/145"
+        },
+        {
+          "role": "绿·攻击",
+          "id": 170,
+          "name": "つながる星河一天",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/170"
+        },
+        {
+          "role": "蓝·攻击",
+          "id": 212,
+          "name": "緻密",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/212"
+        },
+        {
+          "age_state": "unfetched",
+          "id": 106,
+          "name": "阿吽の好敵手（联动同框）",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/106"
+        }
       ]
     },
     {
@@ -1399,22 +1824,6 @@
         "Zeta"
       ],
       "age_records": [
-        {
-          "value": "15 岁",
-          "label": "［常に任を忘れず］",
-          "type": "手游资料栏 · 转录",
-          "note": "早期造型对应卡。数字按卡面资料记录。",
-          "url": "https://ads.altema.jp/kagemasu/chara/21#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
-        {
-          "value": "17 岁",
-          "label": "［七阴第六席］",
-          "type": "手游资料栏 · 转录",
-          "note": "对应卡牌资料栏年龄。",
-          "url": "https://ads.altema.jp/kagemasu/chara/64#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
         {
           "value": "17 岁",
           "label": "轻小说人物设定卡",
@@ -1501,6 +1910,12 @@
             "nina"
           ],
           "note": "监视克莱尔"
+        },
+        {
+          "label": "唤醒并交战的魔王",
+          "people": [
+            "nidhogg"
+          ]
         }
       ],
       "anime_bios": [
@@ -1552,7 +1967,75 @@
         }
       ],
       "quote_zh": "「一切罪孽，由我来背负」",
-      "ln_card": "轻小说人物档案图/泽塔.jpg"
+      "ln_card": "轻小说人物档案图/泽塔.jpg",
+      "cards": [
+        {
+          "role": "红·攻击",
+          "id": 20,
+          "name": "月光が照らす陰",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/20"
+        },
+        {
+          "role": "黄·攻击",
+          "id": 21,
+          "name": "常に任を忘れず",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/21"
+        },
+        {
+          "role": "蓝·坦克",
+          "id": 53,
+          "name": "気まぐれ女子高生",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/53"
+        },
+        {
+          "role": "绿·攻击",
+          "id": 64,
+          "name": "七陰第六席",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/64"
+        },
+        {
+          "role": "蓝·辅助",
+          "id": 113,
+          "name": "浮いて浮かれて海の上",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/113"
+        },
+        {
+          "role": "黄·坦克",
+          "id": 166,
+          "name": "太古に駆ける旋風",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/166"
+        },
+        {
+          "age_state": "unfetched",
+          "role": "黄·攻击",
+          "id": 61,
+          "name": "スパイの日常",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/61"
+        },
+        {
+          "age_state": "unfetched",
+          "role": "蓝·攻击",
+          "id": 175,
+          "name": "煌夜の待ち合わせ",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/175"
+        },
+        {
+          "age_state": "unfetched",
+          "role": "黄·攻击",
+          "id": 190,
+          "name": "白き陰の第六席",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/190"
+        }
+      ]
     },
     {
       "id": "eta",
@@ -1574,25 +2057,10 @@
       ],
       "alias": [
         "Eta",
+        "希坦",
         "艾塔"
       ],
       "age_records": [
-        {
-          "value": "16 岁",
-          "label": "［奔れ、スライム］",
-          "type": "手游资料栏 · 转录",
-          "note": "早期造型对应卡。数字按卡面资料记录。",
-          "url": "https://ads.altema.jp/kagemasu/chara/22#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
-        {
-          "value": "17 岁",
-          "label": "［七阴第七席］",
-          "type": "手游资料栏 · 转录",
-          "note": "对应卡牌资料栏年龄。",
-          "url": "https://ads.altema.jp/kagemasu/chara/67#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
         {
           "value": "17 岁",
           "label": "轻小说人物设定卡",
@@ -1658,7 +2126,7 @@
       "member_numbers": [
         7
       ],
-      "public_name": "伊塔·诺伊德·莱特（イータ・ロイド・ライト）",
+      "public_name": "伊塔·诺伊德·莱特（イータ・ロイド・ライト，表世界建筑家；目前主要见于个人对话等场合，未必是长期使用的化名）",
       "search_terms": [
         "Eta Lloyd Wright",
         "伊塔·洛伊德·莱特",
@@ -1687,6 +2155,12 @@
             "sigma"
           ],
           "note": "图上标为常做实验"
+        },
+        {
+          "label": "唤醒并交战的魔王",
+          "people": [
+            "nidhogg"
+          ]
         }
       ],
       "anime_bios": [
@@ -1748,6 +2222,42 @@
               "desc": "复现暗影核弹的大规模破坏能力。"
             }
           ]
+        }
+      ],
+      "cards": [
+        {
+          "id": 22,
+          "name": "奔れ、スライム",
+          "age": 16,
+          "url": "https://altema.jp/kagemasu/chara/22"
+        },
+        {
+          "role": "黄·攻击",
+          "id": 67,
+          "name": "七陰第七席",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/67"
+        },
+        {
+          "role": "黄·辅助",
+          "id": 75,
+          "name": "気だるげ吸血鬼",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/75"
+        },
+        {
+          "role": "黄·攻击",
+          "id": 134,
+          "name": "賢者、聖夜にくつろぎて",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/134"
+        },
+        {
+          "role": "绿·辅助",
+          "id": 179,
+          "name": "うたた寝正月ロジック",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/179"
         }
       ]
     },
@@ -1880,6 +2390,18 @@
             "epsilon"
           ]
         }
+      ],
+      "cards": [
+        {
+          "role": "蓝·攻击",
+          "id": 220,
+          "name": "陰に舞う双刃",
+          "age": 20,
+          "url": "https://altema.jp/kagemasu/chara/220"
+        }
+      ],
+      "alias": [
+        "Iota"
       ]
     },
     {
@@ -1907,16 +2429,7 @@
         "Lambda",
         "吉娜伊达"
       ],
-      "age_records": [
-        {
-          "value": "23 岁",
-          "label": "［エキゾチック・サマー］",
-          "type": "手游资料栏 · 转录",
-          "note": "对应卡牌资料栏年龄。",
-          "url": "https://ads.altema.jp/kagemasu/chara/204#profile",
-          "link_label": "Altema 卡页 ↗"
-        }
-      ],
+      "age_records": [],
       "bio_zh": "贝加尔塔帝国前军人，负责新人训练与后勤支援。",
       "age_summary": "23",
       "art_source": "https://www.shadow-garden-mog.jp/#character",
@@ -1993,6 +2506,13 @@
             "omega"
           ],
           "note": "两人曾在贝加尔塔军中共事"
+        },
+        {
+          "label": "协助猎杀",
+          "people": [
+            "malak"
+          ],
+          "note": "协助德尔塔"
         }
       ],
       "anime_bios": [
@@ -2032,6 +2552,29 @@
             }
           ]
         }
+      ],
+      "cards": [
+        {
+          "role": "红·辅助",
+          "id": 48,
+          "name": "黒衣の教官",
+          "age": 23,
+          "url": "https://altema.jp/kagemasu/chara/48"
+        },
+        {
+          "role": "黄·辅助",
+          "id": 93,
+          "name": "ビターなパティシエ",
+          "age": 23,
+          "url": "https://altema.jp/kagemasu/chara/93"
+        },
+        {
+          "role": "蓝·坦克",
+          "id": 204,
+          "name": "エキゾチック・サマー",
+          "age": 23,
+          "url": "https://altema.jp/kagemasu/chara/204"
+        }
       ]
     },
     {
@@ -2055,18 +2598,10 @@
       ],
       "alias": [
         "妞",
-        "Nu"
+        "Nu",
+        "Nicoletta Marquez"
       ],
-      "age_records": [
-        {
-          "value": "18 岁",
-          "label": "［全ては陰の手に］",
-          "type": "手游资料栏 · 转录",
-          "note": "对应卡牌资料栏年龄。",
-          "url": "https://ads.altema.jp/kagemasu/chara/24#profile",
-          "link_label": "Altema 卡页 ↗"
-        }
-      ],
+      "age_records": [],
       "bio_zh": "伽马麾下的变装与潜入人员，曾是侯爵家的千金。",
       "age_summary": "18",
       "art_source": "https://www.shadow-garden-mog.jp/#character",
@@ -2144,6 +2679,13 @@
           "people": [
             "lambda"
           ]
+        },
+        {
+          "label": "前未婚夫",
+          "people": [
+            "marco"
+          ],
+          "note": "纽旧身份妮可莱塔·马尔克斯时的婚约"
         }
       ],
       "anime_bios": [
@@ -2180,6 +2722,22 @@
               "url": "https://shadow-garden.jp/2nd/character/data/chara16_nu.php"
             }
           ]
+        }
+      ],
+      "cards": [
+        {
+          "role": "黄·攻击",
+          "id": 24,
+          "name": "全ては陰の手に",
+          "age": 18,
+          "url": "https://altema.jp/kagemasu/chara/24"
+        },
+        {
+          "role": "蓝·攻击",
+          "id": 25,
+          "name": "変装の達人",
+          "age": 18,
+          "url": "https://altema.jp/kagemasu/chara/25"
         }
       ]
     },
@@ -2350,7 +2908,9 @@
       "dislikes": null,
       "alias": [
         "Kai",
-        "Chi",
+        "Chi"
+      ],
+      "search_terms": [
         "前贝卡达七武剑"
       ],
       "age_records": [
@@ -2686,22 +3246,6 @@
       ],
       "age_records": [
         {
-          "value": "16 岁",
-          "label": "［陰を歩む者］",
-          "type": "手游资料栏 · 转录",
-          "note": "Aiming 的实装公告将这张卡标为幼少期。",
-          "url": "https://ads.altema.jp/kagemasu/chara/177#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
-        {
-          "value": "18 岁",
-          "label": "［無慈悲なる刃］",
-          "type": "手游资料栏 · 转录",
-          "note": "对应卡牌资料栏年龄。",
-          "url": "https://ads.altema.jp/kagemasu/chara/83#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
-        {
           "value": "18 岁",
           "label": "轻小说人物设定卡",
           "type": "轻小说设定卡 · 转录",
@@ -2807,7 +3351,45 @@
         }
       ],
       "quote_zh": "「不配追随那一位的人，一律排除」",
-      "ln_card": "轻小说人物档案图/维多利亚（559）.jpg"
+      "ln_card": "轻小说人物档案图/维多利亚（559）.jpg",
+      "cards": [
+        {
+          "role": "蓝·攻击",
+          "note": "Aiming 的实装公告将这张卡标为幼少期。",
+          "id": 177,
+          "name": "陰を歩む者",
+          "age": 16,
+          "url": "https://altema.jp/kagemasu/chara/177"
+        },
+        {
+          "role": "黄·攻击",
+          "id": 83,
+          "name": "無慈悲なる刃",
+          "age": 18,
+          "url": "https://altema.jp/kagemasu/chara/83"
+        },
+        {
+          "role": "红·坦克",
+          "id": 164,
+          "name": "恥じらいマッドネスサマー",
+          "age": 18,
+          "url": "https://altema.jp/kagemasu/chara/164"
+        },
+        {
+          "role": "红·辅助",
+          "id": 200,
+          "name": "慈悲たる裁き手",
+          "age": 18,
+          "url": "https://altema.jp/kagemasu/chara/200"
+        },
+        {
+          "role": "绿·坦克",
+          "id": 208,
+          "name": "至高のデリシャスBBQ",
+          "age": 18,
+          "url": "https://altema.jp/kagemasu/chara/208"
+        }
+      ]
     },
     {
       "id": "664",
@@ -2825,7 +3407,8 @@
       "dislikes": null,
       "alias": [
         "娜美",
-        "ナミ"
+        "ナミ",
+        "Nami"
       ],
       "age_records": [
         {
@@ -2988,7 +3571,8 @@
       "alias": [
         "玛奇",
         "マギ",
-        "Magi"
+        "Magi",
+        "Maggie"
       ],
       "age_records": [
         {
@@ -3161,17 +3745,10 @@
       "alias": [
         "萝丝",
         "萝丝·奥里亚纳",
-        "Rose"
+        "Rose",
+        "Rose Oriana"
       ],
       "age_records": [
-        {
-          "value": "17 岁",
-          "label": "［魔人化王女］",
-          "type": "手游资料栏 · 转录",
-          "note": "对应卡牌资料栏年龄。",
-          "url": "https://ads.altema.jp/kagemasu/chara/202#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
         {
           "value": "17 岁",
           "label": "轻小说人物设定卡",
@@ -3247,6 +3824,25 @@
             "victoria"
           ],
           "note": "这是 559 对 666 的看法"
+        },
+        {
+          "label": "前未婚夫",
+          "people": [
+            "doem"
+          ],
+          "note": "婚约由奥里亚纳国王定下"
+        },
+        {
+          "label": "父亲",
+          "people": [
+            "oriana-king"
+          ]
+        },
+        {
+          "label": "母亲",
+          "people": [
+            "reina"
+          ]
         }
       ],
       "anime_bios": [
@@ -3303,7 +3899,64 @@
         }
       ],
       "quote_zh": "「为了幸福的未来，一起加油吧」",
-      "ln_card": "轻小说人物档案图/萝兹.png"
+      "ln_card": "轻小说人物档案图/萝兹.png",
+      "cards": [
+        {
+          "role": "黄·坦克",
+          "id": 33,
+          "name": "反撃の生徒会長",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/33"
+        },
+        {
+          "role": "绿·攻击",
+          "id": 34,
+          "name": "人知れぬ恋慕",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/34"
+        },
+        {
+          "role": "红·坦克",
+          "id": 49,
+          "name": "決意の先へ",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/49"
+        },
+        {
+          "role": "黄·攻击",
+          "id": 84,
+          "name": "月光の示す先",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/84"
+        },
+        {
+          "role": "红·辅助",
+          "id": 104,
+          "name": "響く、輝く",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/104"
+        },
+        {
+          "role": "绿·攻击",
+          "id": 136,
+          "name": "初春の麗人",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/136"
+        },
+        {
+          "role": "黄·攻击",
+          "id": 167,
+          "name": "闇照らす剣光",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/167"
+        },
+        {
+          "id": 202,
+          "name": "魔人化王女",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/202"
+        }
+      ]
     },
     {
       "id": "alexiamid",
@@ -3329,17 +3982,10 @@
         "阿列克西娅",
         "亚蕾克西雅",
         "Alexia",
-        "二公主"
+        "二公主",
+        "Alexia Midgar"
       ],
       "age_records": [
-        {
-          "value": "15 岁",
-          "label": "［幸運の王女様］",
-          "type": "手游资料栏 · 转录",
-          "note": "对应卡牌资料栏年龄。",
-          "url": "https://ads.altema.jp/kagemasu/chara/57#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
         {
           "value": "15 岁",
           "label": "轻小说人物设定卡",
@@ -3426,7 +4072,59 @@
         }
       ],
       "quote_zh": "「真乖呢，波奇。来，去捡回来！」",
-      "ln_card": "轻小说人物档案图/阿雷克西亚.png"
+      "ln_card": "轻小说人物档案图/阿雷克西亚.png",
+      "cards": [
+        {
+          "role": "绿·攻击",
+          "id": 28,
+          "name": "憧れた剣筋",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/28"
+        },
+        {
+          "role": "蓝·攻击",
+          "id": 30,
+          "name": "クリスマス衣装",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/30"
+        },
+        {
+          "role": "黄·辅助",
+          "id": 57,
+          "name": "幸運の王女様",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/57"
+        },
+        {
+          "role": "蓝·攻击",
+          "id": 69,
+          "name": "自慢の曲線美",
+          "age": 15,
+          "url": "https://altema.jp/kagemasu/chara/69"
+        }
+      ],
+      "relationships": [
+        {
+          "label": "祖先（基本可确定）",
+          "people": [
+            "freya"
+          ],
+          "note": "米德加尔王国建国之祖"
+        },
+        {
+          "label": "姐姐",
+          "people": [
+            "irismid"
+          ],
+          "note": "阿蕾克西娅是二公主"
+        },
+        {
+          "label": "父亲",
+          "people": [
+            "klaus"
+          ]
+        }
+      ]
     },
     {
       "id": "irismid",
@@ -3448,18 +4146,10 @@
       ],
       "alias": [
         "Iris",
-        "大公主"
+        "大公主",
+        "Iris Midgar"
       ],
-      "age_records": [
-        {
-          "value": "20 岁",
-          "label": "［恥じらいサンタ］",
-          "type": "手游资料栏 · 转录",
-          "note": "对应卡牌资料栏年龄。",
-          "url": "https://ads.altema.jp/kagemasu/chara/82#profile",
-          "link_label": "Altema 卡页 ↗"
-        }
-      ],
+      "age_records": [],
       "bio_zh": "米德加尔王国的知名魔剑士，组建了红之骑士团。",
       "age_summary": "20",
       "art_source": "https://www.shadow-garden-mog.jp/#character",
@@ -3519,6 +4209,43 @@
             }
           ]
         }
+      ],
+      "cards": [
+        {
+          "role": "红·攻击",
+          "id": 31,
+          "name": "天賦の剣",
+          "age": 20,
+          "url": "https://altema.jp/kagemasu/chara/31"
+        },
+        {
+          "id": 82,
+          "name": "恥じらいサンタ",
+          "age": 20,
+          "url": "https://altema.jp/kagemasu/chara/82"
+        }
+      ],
+      "relationships": [
+        {
+          "label": "祖先（基本可确定）",
+          "people": [
+            "freya"
+          ],
+          "note": "米德加尔王国建国之祖"
+        },
+        {
+          "label": "妹妹",
+          "people": [
+            "alexiamid"
+          ],
+          "note": "爱丽丝是大公主（姐姐）"
+        },
+        {
+          "label": "父亲",
+          "people": [
+            "klaus"
+          ]
+        }
       ]
     },
     {
@@ -3542,17 +4269,10 @@
       "alias": [
         "克蕾娅",
         "Claire",
-        "姐姐"
+        "姐姐",
+        "Claire Kagenou"
       ],
       "age_records": [
-        {
-          "value": "17 岁",
-          "label": "［揺るがぬ決意］",
-          "type": "手游资料栏 · 转录",
-          "note": "对应卡牌资料栏年龄。",
-          "url": "https://ads.altema.jp/kagemasu/chara/121#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
         {
           "value": "17 岁",
           "label": "轻小说人物设定卡",
@@ -3651,6 +4371,68 @@
           "people": [
             "nina"
           ]
+        },
+        {
+          "label": "弟弟",
+          "people": [
+            "shadow"
+          ]
+        },
+        {
+          "label": "父亲",
+          "people": [
+            "kagenou-baron"
+          ]
+        },
+        {
+          "label": "母亲",
+          "people": [
+            "kagenou-baroness"
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "role": "红·坦克",
+          "id": 26,
+          "name": "弟は無実です！",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/26"
+        },
+        {
+          "role": "黄·攻击",
+          "id": 27,
+          "name": "たまには姉弟で",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/27"
+        },
+        {
+          "role": "蓝·攻击",
+          "id": 68,
+          "name": "サマーデイ・シスター",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/68"
+        },
+        {
+          "role": "蓝·攻击",
+          "id": 89,
+          "name": "舞い踊る剣",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/89"
+        },
+        {
+          "role": "黄·辅助",
+          "id": 102,
+          "name": "お姉ちゃんだもの",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/102"
+        },
+        {
+          "role": "黄·攻击",
+          "id": 121,
+          "name": "揺るがぬ決意",
+          "age": 17,
+          "url": "https://altema.jp/kagemasu/chara/121"
         }
       ]
     },
@@ -3674,17 +4456,10 @@
       ],
       "alias": [
         "Sherry",
-        "Shelly"
+        "Shelly",
+        "Sherry Barnett"
       ],
       "age_records": [
-        {
-          "value": "16 岁",
-          "label": "［クリスマス衣装］",
-          "type": "手游资料栏 · 转录",
-          "note": "对应卡牌资料栏年龄。",
-          "url": "https://ads.altema.jp/kagemasu/chara/37#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
         {
           "value": "16 岁",
           "label": "轻小说人物设定卡",
@@ -3759,7 +4534,51 @@
         }
       ],
       "quote_zh": "「如果一切都结束了，你会听我说吗？」",
-      "ln_card": "轻小说人物档案图/雪莉.png"
+      "ln_card": "轻小说人物档案图/雪莉.png",
+      "cards": [
+        {
+          "role": "绿·辅助",
+          "id": 35,
+          "name": "若き研究者",
+          "age": 16,
+          "url": "https://altema.jp/kagemasu/chara/35"
+        },
+        {
+          "role": "黄·辅助",
+          "id": 36,
+          "name": "ほのかな恋心",
+          "age": 16,
+          "url": "https://altema.jp/kagemasu/chara/36"
+        },
+        {
+          "role": "蓝·辅助",
+          "id": 37,
+          "name": "クリスマス衣装",
+          "age": 16,
+          "url": "https://altema.jp/kagemasu/chara/37"
+        },
+        {
+          "role": "蓝·攻击",
+          "id": 95,
+          "name": "探求心は眠らない",
+          "age": 16,
+          "url": "https://altema.jp/kagemasu/chara/95"
+        }
+      ],
+      "relationships": [
+        {
+          "label": "养父",
+          "people": [
+            "ruslan"
+          ]
+        },
+        {
+          "label": "生母",
+          "people": [
+            "lukreia"
+          ]
+        }
+      ]
     },
     {
       "id": "hyoro",
@@ -3974,18 +4793,11 @@
       "alias": [
         "碧翠丝",
         "姨妈",
-        "Beatrix"
+        "Beatrix",
+        "贝阿朵莉丝",
+        "贝雅托丽克丝"
       ],
-      "age_records": [
-        {
-          "value": "100 岁",
-          "label": "［エルフの剣聖］",
-          "type": "手游资料栏 · 转录",
-          "note": "对应卡牌资料栏年龄。",
-          "url": "https://ads.altema.jp/kagemasu/chara/46#profile",
-          "link_label": "Altema 卡页 ↗"
-        }
-      ],
+      "age_records": [],
       "bio_zh": "有武神之称的剑圣，曾在武神祭上与暗影交手。",
       "age_summary": "100",
       "art_source": "https://www.shadow-garden-mog.jp/#character",
@@ -4030,6 +4842,48 @@
               "label": "动画第 1 季官网",
               "url": "https://shadow-garden.jp/1st/character/chara36.php"
             }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "role": "蓝·攻击",
+          "id": 46,
+          "name": "エルフの剣聖",
+          "age": 100,
+          "url": "https://altema.jp/kagemasu/chara/46"
+        }
+      ],
+      "relationships": [
+        {
+          "label": "外甥女／侄女",
+          "people": [
+            "alpha"
+          ]
+        },
+        {
+          "label": "外甥女／侄女",
+          "people": [
+            "lalanoa"
+          ]
+        },
+        {
+          "label": "祖先",
+          "people": [
+            "ollivier"
+          ]
+        },
+        {
+          "label": "兄弟（同父异母）",
+          "people": [
+            "anorion"
+          ],
+          "note": "Fandom 记为同父异母兄长"
+        },
+        {
+          "label": "主君（改革派候选人）",
+          "people": [
+            "shinji"
           ]
         }
       ]
@@ -4088,7 +4942,7 @@
         }
       ],
       "bio_zh": "白塔的掌权者，另经营雪狐商会。",
-      "age_summary": "14／17（回忆）",
+      "age_summary": "14／17",
       "art_source": "https://www.shadow-garden-mog.jp/#character",
       "sources": [
         {
@@ -4160,7 +5014,49 @@
         }
       ],
       "quote_zh": "「会赢的，是妾身与暗影大人」",
-      "ln_card": "轻小说人物档案图/雪姬.png"
+      "ln_card": "轻小说人物档案图/雪姬.png",
+      "cards": [
+        {
+          "age_state": "empty",
+          "role": "蓝·攻击",
+          "id": 78,
+          "name": "白銀の妖狐",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/78"
+        },
+        {
+          "age_state": "empty",
+          "role": "红·攻击",
+          "id": 99,
+          "name": "伝説の金毛九尾",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/99"
+        },
+        {
+          "age_state": "empty",
+          "role": "绿·辅助",
+          "id": 110,
+          "name": "色街の白き華",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/110"
+        },
+        {
+          "age_state": "empty",
+          "role": "蓝·攻击",
+          "id": 171,
+          "name": "魔人化妖狐",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/171"
+        }
+      ],
+      "relationships": [
+        {
+          "label": "前未婚夫",
+          "people": [
+            "gettan"
+          ]
+        }
+      ]
     },
     {
       "id": "annerose",
@@ -4184,17 +5080,12 @@
         "安妮罗洁",
         "安妮萝洁",
         "Annerose",
+        "Annerose Nichtsehen"
+      ],
+      "search_terms": [
         "前贝卡达七武剑"
       ],
       "age_records": [
-        {
-          "value": "21 岁",
-          "label": "［放浪の魔剣士］",
-          "type": "手游资料栏 · 转录",
-          "note": "对应卡牌资料栏年龄。",
-          "url": "https://ads.altema.jp/kagemasu/chara/87#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
         {
           "value": "21 岁",
           "label": "轻小说人物设定卡",
@@ -4269,7 +5160,16 @@
         }
       ],
       "quote_zh": "「我承认。你很强」",
-      "ln_card": "轻小说人物档案图/安妮罗洁.png"
+      "ln_card": "轻小说人物档案图/安妮罗洁.png",
+      "cards": [
+        {
+          "role": "红·攻击",
+          "id": 87,
+          "name": "放浪の魔剣士",
+          "age": 21,
+          "url": "https://altema.jp/kagemasu/chara/87"
+        }
+      ]
     },
     {
       "id": "aurora",
@@ -4294,14 +5194,6 @@
         "Aurora"
       ],
       "age_records": [
-        {
-          "value": "未公开",
-          "label": "［真夏のトロピカルウィッチ］",
-          "type": "手游资料栏 · 转录",
-          "note": "当前资料栏年龄为空。",
-          "url": "https://ads.altema.jp/kagemasu/chara/203#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
         {
           "value": "未公开",
           "label": "轻小说人物设定卡",
@@ -4390,6 +5282,24 @@
       ],
       "search_terms": [
         "血枪"
+      ],
+      "cards": [
+        {
+          "age_state": "empty",
+          "role": "红·攻击",
+          "id": 42,
+          "name": "災厄の魔女",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/42"
+        },
+        {
+          "age_state": "empty",
+          "note": "当前资料栏年龄为空。",
+          "id": 203,
+          "name": "真夏のトロピカルウィッチ",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/203"
+        }
       ]
     },
     {
@@ -4415,23 +5325,7 @@
         "Elisabeth",
         "Elizabeth"
       ],
-      "age_records": [
-        {
-          "value": "未公开",
-          "label": "［鎮魂の吸血鬼］",
-          "type": "手游资料栏 · 转录",
-          "note": "卡页年龄栏为空。",
-          "url": "https://ads.altema.jp/kagemasu/chara/117#profile",
-          "link_label": "Altema 卡页 ↗"
-        },
-        {
-          "value": "至少约千年",
-          "label": "主线 · 跨时代下限",
-          "type": "时间线推算",
-          "note": "资料栏记载她约千年前已是领主。若把沉睡岁月纳入纪年，可推得跨越约千年或更久。",
-          "url": "https://ads.altema.jp/kagemasu/chara/117#profile"
-        }
-      ],
+      "age_records": [],
       "bio_zh": "始祖吸血鬼，在长久的沉睡后苏醒。",
       "age_summary": "约千年起",
       "art_source": "https://www.shadow-garden-mog.jp/#character",
@@ -4492,7 +5386,34 @@
       ],
       "search_terms": [
         "血枪"
-      ]
+      ],
+      "cards": [
+        {
+          "age_state": "empty",
+          "role": "红·辅助",
+          "id": 76,
+          "name": "始祖の吸血鬼",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/76"
+        },
+        {
+          "age_state": "empty",
+          "role": "绿·攻击",
+          "id": 92,
+          "name": "紅き血の女王",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/92"
+        },
+        {
+          "age_state": "empty",
+          "note": "卡页年龄栏为空。",
+          "id": 117,
+          "name": "鎮魂の吸血鬼",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/117"
+        }
+      ],
+      "bio_extra_zh": "官网外典介绍：人称「血之女王」的吸血鬼始祖，建立了人与吸血鬼共存的国家帕基尔纳，本是心地温柔的君主，却被「赤月」的吸血冲动逼到暴走。外典第 5 章里，阿尔法等人与近侍梅莉合力阻止她。"
     },
     {
       "id": "ollivier",
@@ -4517,16 +5438,7 @@
         "Olivier",
         "Ollivier"
       ],
-      "age_records": [
-        {
-          "value": "未公开",
-          "label": "［始まりの聖騎士］",
-          "type": "手游资料栏 · 转录",
-          "note": "外典写到千年前的历史阶段，登场时年龄未公开。",
-          "url": "https://ads.altema.jp/kagemasu/chara/139#profile",
-          "link_label": "Altema 卡页 ↗"
-        }
-      ],
+      "age_records": [],
       "bio_zh": "曾被教团当作实验体，在主线时代被后人视为击败魔人的三英雄之一。",
       "age_summary": "未公开",
       "art_source": "https://www.shadow-garden-mog.jp/#character",
@@ -4565,6 +5477,47 @@
             }
           ]
         }
+      ],
+      "cards": [
+        {
+          "age_state": "empty",
+          "role": "红·坦克",
+          "note": "外典写到千年前的历史阶段，登场时年龄未公开。",
+          "id": 139,
+          "name": "始まりの聖騎士",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/139"
+        },
+        {
+          "age_state": "empty",
+          "role": "红·攻击",
+          "id": 144,
+          "name": "魔人化聖騎士",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/144"
+        }
+      ],
+      "bio_extra_zh": "官网外典介绍：三英雄之一，现代被传为男性的精灵女性。感情表达贫乏、对一切都不上心；剑术出众，战斗上最被依赖。",
+      "relationships": [
+        {
+          "label": "外貌相似",
+          "people": [
+            "alpha"
+          ],
+          "note": "动画官网：面容与阿尔法相似"
+        },
+        {
+          "label": "后裔（基本可确定）",
+          "people": [
+            "alpha"
+          ]
+        },
+        {
+          "label": "后裔",
+          "people": [
+            "beatrix"
+          ]
+        }
       ]
     },
     {
@@ -4588,18 +5541,10 @@
       "alias": [
         "莉莉",
         "Lili",
-        "Riri"
+        "Riri",
+        "Lily"
       ],
-      "age_records": [
-        {
-          "value": "未公开",
-          "label": "［魔人化圣女］",
-          "type": "手游资料栏 · 转录",
-          "note": "外典登场时年龄未公开。",
-          "url": "https://ads.altema.jp/kagemasu/chara/187#profile",
-          "link_label": "Altema 卡页 ↗"
-        }
-      ],
+      "age_records": [],
       "bio_zh": "拥有治疗能力的金豹族女性，参与了外典与吸血鬼的战争。",
       "age_summary": "未公开",
       "art_source": "https://www.shadow-garden-mog.jp/#character",
@@ -4633,6 +5578,34 @@
       ],
       "search_terms": [
         "治疗"
+      ],
+      "cards": [
+        {
+          "age_state": "empty",
+          "role": "红·辅助",
+          "id": 181,
+          "name": "救世の聖女",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/181"
+        },
+        {
+          "age_state": "empty",
+          "note": "外典登场时年龄未公开。",
+          "id": 187,
+          "name": "魔人化圣女",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/187"
+        }
+      ],
+      "bio_extra_zh": "官网外典介绍：三英雄之一，名字只在金豹族族长间流传的兽人女性。言行礼貌温和，比谁都担心同伴；外貌像泽塔，言行却完全不像。",
+      "relationships": [
+        {
+          "label": "外貌相似",
+          "people": [
+            "zeta"
+          ],
+          "note": "官网：外貌像泽塔，言行完全不像"
+        }
       ]
     },
     {
@@ -4657,17 +5630,8 @@
         "弗蕾雅",
         "Freya"
       ],
-      "age_records": [
-        {
-          "value": "未公开",
-          "label": "［不可逆の英雄］",
-          "type": "手游资料栏 · 转录",
-          "note": "外典登场时年龄未公开。",
-          "url": "https://ads.altema.jp/kagemasu/chara/216#profile",
-          "link_label": "Altema 卡页 ↗"
-        }
-      ],
-      "bio_zh": "外典中组织十英雄对抗吸血鬼，在后世被视为三英雄之一。",
+      "age_records": [],
+      "bio_zh": "外典中组织十英雄对抗吸血鬼，被后世视为三英雄之一，也是米德加尔王国的建国之祖（人类女性）。官网介绍称她是同伴的核心并担任指挥，但说话爱拧巴，发色与子孙阿蕾克西娅相同。基本可以确定是现今两位公主（爱丽丝、阿蕾克西娅）的祖先。",
       "age_summary": "未公开",
       "art_source": "https://www.shadow-garden-mog.jp/#character",
       "sources": [
@@ -4700,6 +5664,350 @@
       ],
       "search_terms": [
         "魔力探测"
+      ],
+      "cards": [
+        {
+          "age_state": "empty",
+          "role": "绿·攻击",
+          "note": "外典登场时年龄未公开。",
+          "id": 216,
+          "name": "不可逆の英雄",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/216"
+        }
+      ],
+      "relationships": [
+        {
+          "label": "后裔（基本可确定）",
+          "people": [
+            "irismid",
+            "alexiamid"
+          ],
+          "note": "米德加尔王国建国之祖"
+        }
+      ]
+    },
+    {
+      "id": "doue",
+      "group": "外典与传说",
+      "name_zh": "杜艾",
+      "name_jp": "ドゥーエ",
+      "affiliation": "外典 · 十英雄之一（三英雄的同伴）",
+      "birthday": null,
+      "race": "精灵",
+      "cv": "水濑祈",
+      "likes": null,
+      "dislikes": null,
+      "alias": [
+        "Duet"
+      ],
+      "age_records": [],
+      "bio_zh": "外典中千年前十英雄之一，精灵女性。面容与贝塔相似但另有其人；与长相酷似伊普西龙的佩特关系极好。气质凛然，第 3 章在据点看守牢房时忽然失踪。",
+      "age_summary": "未公开",
+      "art_source": "https://www.shadow-garden-mog.jp/apocrypha/",
+      "sources": [
+        {
+          "label": "手游官网 · 外典角色",
+          "url": "https://www.shadow-garden-mog.jp/apocrypha/"
+        }
+      ],
+      "icon": "assets/mog/doue-icon.webp",
+      "art": "assets/mog/doue-art.webp",
+      "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/apocrypha/other-character1-image1.png",
+      "relationships": [
+        {
+          "label": "外貌相似",
+          "people": [
+            "beta"
+          ],
+          "note": "面容与贝塔相似（官网明言别人）"
+        },
+        {
+          "label": "同伴 · 关系好",
+          "people": [
+            "pente"
+          ],
+          "note": "关系极好"
+        }
+      ],
+      "search_terms": [
+        "ドゥーエ",
+        "十英雄",
+        "外典"
+      ]
+    },
+    {
+      "id": "sarasa",
+      "group": "外典与传说",
+      "name_zh": "萨拉莎",
+      "name_jp": "サラサ",
+      "affiliation": "外典 · 十英雄之一（三英雄的同伴）",
+      "birthday": null,
+      "race": "精灵",
+      "cv": "三森铃子",
+      "likes": null,
+      "dislikes": null,
+      "alias": [
+        "萨拉萨",
+        "Sarasa"
+      ],
+      "age_records": [],
+      "bio_zh": "外典中千年前十英雄之一，辅佐三英雄的精灵女性。说话温吞，能缓和气氛，按芙蕾雅的指示做情报收集与远征指挥，也负责经营方面的事务。外貌与伽马相似。",
+      "age_summary": "未公开",
+      "art_source": "https://www.shadow-garden-mog.jp/apocrypha/",
+      "sources": [
+        {
+          "label": "手游官网 · 外典角色",
+          "url": "https://www.shadow-garden-mog.jp/apocrypha/"
+        }
+      ],
+      "icon": "assets/mog/sarasa-icon.webp",
+      "art": "assets/mog/sarasa-art.webp",
+      "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/apocrypha/other-character2-image1.png",
+      "relationships": [
+        {
+          "label": "外貌相似",
+          "people": [
+            "camma"
+          ],
+          "note": "外貌与伽马相似"
+        }
+      ],
+      "search_terms": [
+        "サラサ",
+        "十英雄",
+        "外典"
+      ]
+    },
+    {
+      "id": "tessera",
+      "group": "外典与传说",
+      "name_zh": "泰瑟拉",
+      "name_jp": "テッセラ",
+      "affiliation": "外典 · 十英雄之一（三英雄的同伴）",
+      "birthday": null,
+      "race": "兽人",
+      "cv": "菲鲁兹·蓝",
+      "likes": null,
+      "dislikes": null,
+      "alias": [
+        "Tessera"
+      ],
+      "age_records": [],
+      "bio_zh": "外典中千年前十英雄之一，带有野性的强力兽人，同样非常好斗。与德尔塔比拼狩猎手艺，活跃在前线；第 5 章在帕基尔纳被人杀害，死亡已成定局。外貌与德尔塔很像。",
+      "age_summary": "未公开",
+      "art_source": "https://www.shadow-garden-mog.jp/apocrypha/",
+      "sources": [
+        {
+          "label": "手游官网 · 外典角色",
+          "url": "https://www.shadow-garden-mog.jp/apocrypha/"
+        }
+      ],
+      "icon": "assets/mog/tessera-icon.webp",
+      "art": "assets/mog/tessera-art.webp",
+      "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/apocrypha/other-character3-image1.png",
+      "relationships": [
+        {
+          "label": "外貌相似",
+          "people": [
+            "delta"
+          ],
+          "note": "外貌与德尔塔很像"
+        }
+      ],
+      "search_terms": [
+        "テッセラ",
+        "十英雄",
+        "外典"
+      ]
+    },
+    {
+      "id": "pente",
+      "group": "外典与传说",
+      "name_zh": "佩特",
+      "name_jp": "ペンテ",
+      "affiliation": "外典 · 十英雄之一（三英雄的同伴）",
+      "birthday": null,
+      "race": "精灵",
+      "cv": "金元寿子",
+      "likes": null,
+      "dislikes": null,
+      "alias": [
+        "Pente"
+      ],
+      "age_records": [],
+      "bio_zh": "外典中千年前十英雄之一。外貌与伊普西龙相似，但丰满的身材是真的。为希德之死哀悼并想祭奠，很重视同伴；与杜艾关系极好。第 3 章与杜艾等人一起从据点失踪。",
+      "age_summary": "未公开",
+      "art_source": "https://www.shadow-garden-mog.jp/apocrypha/",
+      "sources": [
+        {
+          "label": "手游官网 · 外典角色",
+          "url": "https://www.shadow-garden-mog.jp/apocrypha/"
+        }
+      ],
+      "icon": "assets/mog/pente-icon.webp",
+      "art": "assets/mog/pente-art.webp",
+      "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/apocrypha/other-character4-image1.png",
+      "relationships": [
+        {
+          "label": "外貌相似",
+          "people": [
+            "epsilon"
+          ],
+          "note": "外貌与伊普西龙相似（身材不同）"
+        },
+        {
+          "label": "同伴 · 关系好",
+          "people": [
+            "doue"
+          ],
+          "note": "关系极好"
+        }
+      ],
+      "search_terms": [
+        "ペンテ",
+        "十英雄",
+        "外典"
+      ]
+    },
+    {
+      "id": "shichi",
+      "group": "外典与传说",
+      "name_zh": "希琪",
+      "name_jp": "シチー",
+      "affiliation": "外典 · 十英雄之一（三英雄的同伴）",
+      "birthday": null,
+      "race": "精灵",
+      "cv": "近藤玲奈",
+      "likes": null,
+      "dislikes": null,
+      "alias": [
+        "Shichy"
+      ],
+      "age_records": [],
+      "bio_zh": "外典中千年前十英雄之一，常闷在自己房里、谜团很多的精灵女性。一般独自研究；其实极不善交流，很想交朋友却太过内向，对外界的事也常有严重误解。为了交朋友做出遮掩魔人化红眼的眼药水，成了第 4 章史莱姆骚动的主犯。外貌与伊塔相似，但性格温柔。",
+      "age_summary": "未公开",
+      "art_source": "https://www.shadow-garden-mog.jp/apocrypha/",
+      "sources": [
+        {
+          "label": "手游官网 · 外典角色",
+          "url": "https://www.shadow-garden-mog.jp/apocrypha/"
+        }
+      ],
+      "icon": "assets/mog/shichi-icon.webp",
+      "art": "assets/mog/shichi-art.webp",
+      "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/apocrypha/other-character5-image1.png",
+      "relationships": [
+        {
+          "label": "外貌相似",
+          "people": [
+            "eta"
+          ],
+          "note": "外貌与伊塔相似（性格不同）"
+        }
+      ],
+      "search_terms": [
+        "シチー",
+        "十英雄",
+        "外典"
+      ]
+    },
+    {
+      "id": "rouge",
+      "group": "外典与传说",
+      "name_zh": "露珠",
+      "name_jp": "ルージュ",
+      "affiliation": "外典 · 十英雄之一（三英雄的同伴）",
+      "birthday": null,
+      "race": "人类",
+      "cv": "白石晴香",
+      "likes": null,
+      "dislikes": null,
+      "alias": [
+        "Rouge"
+      ],
+      "age_records": [],
+      "bio_zh": "外典中千年前十英雄之一，来自西国的流浪旅人，气质高洁的人类女性。外貌与萝兹相似；曾评价阿蕾克西娅的剑是出色的「持たざる者の剣」（无天赋者之剑）。第 2 章被卷入崩塌，一度被认为死亡。与诺娜关系很好。",
+      "age_summary": "未公开",
+      "art_source": "https://www.shadow-garden-mog.jp/apocrypha/",
+      "sources": [
+        {
+          "label": "手游官网 · 外典角色",
+          "url": "https://www.shadow-garden-mog.jp/apocrypha/"
+        }
+      ],
+      "icon": "assets/mog/rouge-icon.webp",
+      "art": "assets/mog/rouge-art.webp",
+      "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/apocrypha/other-character6-image1.png",
+      "relationships": [
+        {
+          "label": "外貌相似",
+          "people": [
+            "rose"
+          ],
+          "note": "外貌与萝兹相似"
+        },
+        {
+          "label": "同伴 · 关系好",
+          "people": [
+            "nonna"
+          ],
+          "note": "关系很好"
+        }
+      ],
+      "search_terms": [
+        "ルージュ",
+        "十英雄",
+        "外典"
+      ]
+    },
+    {
+      "id": "nonna",
+      "group": "外典与传说",
+      "name_zh": "诺娜",
+      "name_jp": "ノンナ",
+      "affiliation": "外典 · 十英雄之一（三英雄的同伴）",
+      "birthday": null,
+      "race": "人类",
+      "cv": "日高里菜",
+      "likes": null,
+      "dislikes": null,
+      "alias": [
+        "Nonna"
+      ],
+      "age_records": [],
+      "bio_zh": "外典中千年前十英雄之一，爱照顾人的人类女杰，与露珠相识已久、关系很好。外貌与克莱尔相似。第 2 章失去露珠后悲痛，对阿尔法一行产生强烈不信任。",
+      "age_summary": "未公开",
+      "art_source": "https://www.shadow-garden-mog.jp/apocrypha/",
+      "sources": [
+        {
+          "label": "手游官网 · 外典角色",
+          "url": "https://www.shadow-garden-mog.jp/apocrypha/"
+        }
+      ],
+      "icon": "assets/mog/nonna-icon.webp",
+      "art": "assets/mog/nonna-art.webp",
+      "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/apocrypha/other-character7-image1.png",
+      "relationships": [
+        {
+          "label": "外貌相似",
+          "people": [
+            "clare"
+          ],
+          "note": "外貌与克莱尔相似"
+        },
+        {
+          "label": "同伴 · 关系好",
+          "people": [
+            "rouge"
+          ],
+          "note": "关系很好"
+        }
+      ],
+      "search_terms": [
+        "ノンナ",
+        "十英雄",
+        "外典"
       ]
     },
     {
@@ -4716,7 +6024,12 @@
       "cv": "堀江由衣",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "Akane Nishino",
+        "初始的骑士",
+        "Original Knight",
+        "救世主"
+      ],
       "age_records": [
         {
           "value": "20 岁",
@@ -4792,6 +6105,31 @@
             "minoru",
             "shadow"
           ]
+        },
+        {
+          "label": "哥哥",
+          "people": [
+            "nishino-akira"
+          ]
+        },
+        {
+          "label": "胁迫她的同学",
+          "people": [
+            "saejima"
+          ]
+        },
+        {
+          "label": "医生／复仇者",
+          "people": [
+            "yuuka"
+          ],
+          "note": "被她注射体液后暴走，反刺死悠香"
+        },
+        {
+          "label": "骑士团长",
+          "people": [
+            "haitani"
+          ]
         }
       ]
     },
@@ -4806,7 +6144,9 @@
       "cv": "小山力也",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "Grease"
+      ],
       "age_records": [],
       "sources": [
         {
@@ -4828,6 +6168,14 @@
             }
           ]
         }
+      ],
+      "relationships": [
+        {
+          "label": "女儿",
+          "people": [
+            "millia"
+          ]
+        }
       ]
     },
     {
@@ -4843,7 +6191,8 @@
       "dislikes": null,
       "alias": [
         "杰诺·古利菲",
-        "泽农·格里菲"
+        "泽农·格里菲",
+        "Zenon Griffey"
       ],
       "age_records": [],
       "number_label": "圆桌骑士第 12 席候补",
@@ -4884,7 +6233,9 @@
       "cv": "山本祥太",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "Glen"
+      ],
       "age_records": [],
       "sources": [
         {
@@ -4919,7 +6270,9 @@
       "cv": "安田陆矢",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "Marco Granger"
+      ],
       "age_records": [],
       "sources": [
         {
@@ -4940,6 +6293,15 @@
               "url": "https://shadow-garden.jp/1st/character/chara20.php"
             }
           ]
+        }
+      ],
+      "relationships": [
+        {
+          "label": "前未婚妻",
+          "people": [
+            "nu"
+          ],
+          "note": "纽旧身份妮可莱塔·马尔克斯时的婚约"
         }
       ]
     },
@@ -5013,7 +6375,8 @@
       "likes": null,
       "dislikes": null,
       "alias": [
-        "卢斯兰·巴奈特"
+        "卢斯兰·巴奈特",
+        "Lutheran Barnett"
       ],
       "age_records": [],
       "true_name": "卢斯兰·巴奈特（ルスラン・バーネット）",
@@ -5068,7 +6431,9 @@
       "cv": "冈本信彦",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "Rex"
+      ],
       "age_records": [],
       "sources": [
         {
@@ -5103,7 +6468,9 @@
       "cv": "麦人",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "Jack Nelson"
+      ],
       "age_records": [],
       "sources": [
         {
@@ -5199,7 +6566,17 @@
         }
       ],
       "bio_zh": "本条同时指两层：①《七影列传》中的本尊吉米那・塞涅——落魄魔剑士，遭德尔塔击杀；②希德／暗影参加武神祭时，模仿其外貌的伪装身份。页面立绘与动画角色页主要对应后者。",
-      "field_note": "「吉米那・塞涅」一名兼指列传本尊与暗影化身；本尊无独立官方立绘条目时，资料合在本页说明。"
+      "field_note": "「吉米那・塞涅」一名兼指列传本尊与暗影化身；本尊无独立官方立绘条目时，资料合在本页说明。",
+      "cards": [
+        {
+          "age_state": "empty",
+          "role": "绿·攻击",
+          "id": 50,
+          "name": "シド・カゲノー",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/50"
+        }
+      ]
     },
     {
       "id": "quinton",
@@ -5217,7 +6594,8 @@
       "dislikes": null,
       "alias": [
         "昆顿",
-        "独眼龙"
+        "独眼龙",
+        "Quinton"
       ],
       "age_records": [],
       "sources": [
@@ -5293,7 +6671,8 @@
         "戈尔德",
         "金闪闪",
         "不败金龙",
-        "常胜金龙"
+        "常胜金龙",
+        "Goldy Gilded"
       ],
       "age_records": [],
       "sources": [
@@ -5362,7 +6741,9 @@
       "cv": "速水 奖",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "Perv Asshat"
+      ],
       "age_records": [],
       "number_label": "圆桌骑士第 12 席候补",
       "sources": [
@@ -5402,6 +6783,15 @@
             }
           ]
         }
+      ],
+      "relationships": [
+        {
+          "label": "前未婚妻",
+          "people": [
+            "rose"
+          ],
+          "note": "婚约由奥里亚纳国王定下"
+        }
       ]
     },
     {
@@ -5416,7 +6806,10 @@
       "likes": null,
       "dislikes": null,
       "alias": [
-        "奥里亚那国王"
+        "奥里亚那国王",
+        "Raphael Geerk Oriana",
+        "拉斐尔·盖尔克·奥里亚纳",
+        "ラファエロ・ゲールク・オリアナ"
       ],
       "age_records": [],
       "sources": [
@@ -5452,7 +6845,23 @@
             }
           ]
         }
-      ]
+      ],
+      "relationships": [
+        {
+          "label": "女儿",
+          "people": [
+            "rose"
+          ]
+        },
+        {
+          "label": "妻子",
+          "people": [
+            "reina"
+          ]
+        }
+      ],
+      "true_name": "拉斐尔·盖尔克·奥里亚纳（ラファエロ・ゲールク・オリアナ）",
+      "field_note": "全名据 Fandom；中文为暂译。"
     },
     {
       "id": "mary",
@@ -5470,7 +6879,8 @@
       "dislikes": null,
       "alias": [
         "梅尔丽",
-        "玛丽（吸血鬼猎人）"
+        "玛丽（吸血鬼猎人）",
+        "Mary"
       ],
       "age_records": [],
       "sources": [
@@ -5523,7 +6933,8 @@
       "likes": null,
       "dislikes": null,
       "alias": [
-        "暴君"
+        "暴君",
+        "Juggernaut"
       ],
       "age_records": [],
       "sources": [
@@ -5562,7 +6973,8 @@
       "alias": [
         "红之塔",
         "深红高塔",
-        "红色高塔"
+        "红色高塔",
+        "Crimson"
       ],
       "age_records": [],
       "sources": [
@@ -5598,7 +7010,9 @@
       "cv": "福山 润",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "John Smith"
+      ],
       "age_records": [],
       "sources": [
         {
@@ -5632,6 +7046,16 @@
             "shadow"
           ]
         }
+      ],
+      "cards": [
+        {
+          "age_state": "empty",
+          "role": "黄·坦克",
+          "id": 80,
+          "name": "シド",
+          "age": null,
+          "url": "https://altema.jp/kagemasu/chara/80"
+        }
       ]
     },
     {
@@ -5646,7 +7070,8 @@
       "likes": null,
       "dislikes": null,
       "alias": [
-        "剑鬼"
+        "剑鬼",
+        "Gettan"
       ],
       "age_records": [],
       "number_label": "圆桌骑士第 12 席候补",
@@ -5674,6 +7099,14 @@
             }
           ]
         }
+      ],
+      "relationships": [
+        {
+          "label": "前未婚妻",
+          "people": [
+            "yukime"
+          ]
+        }
       ]
     },
     {
@@ -5687,7 +7120,9 @@
       "cv": "茶风林",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "Garter Kikuchi"
+      ],
       "age_records": [],
       "sources": [
         {
@@ -5722,7 +7157,9 @@
       "cv": "子安武人",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "Mordred"
+      ],
       "age_records": [],
       "sources": [
         {
@@ -5744,6 +7181,14 @@
             }
           ]
         }
+      ],
+      "relationships": [
+        {
+          "label": "召唤的魔王",
+          "people": [
+            "ragnarok"
+          ]
+        }
       ]
     },
     {
@@ -5758,7 +7203,8 @@
       "likes": null,
       "dislikes": null,
       "alias": [
-        "雷娜王妃"
+        "雷娜王妃",
+        "Reina Oriana"
       ],
       "age_records": [],
       "sources": [
@@ -5781,6 +7227,20 @@
             }
           ]
         }
+      ],
+      "relationships": [
+        {
+          "label": "女儿",
+          "people": [
+            "rose"
+          ]
+        },
+        {
+          "label": "丈夫",
+          "people": [
+            "oriana-king"
+          ]
+        }
       ]
     },
     {
@@ -5795,7 +7255,9 @@
       "likes": null,
       "dislikes": null,
       "alias": [
-        "白色恶魔"
+        "白色恶魔",
+        "White Demon",
+        "Watchdog"
       ],
       "age_records": [],
       "sources": [
@@ -5831,7 +7293,10 @@
       "cv": "坂 泰斗",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "Zabra",
+        "Leaf Four"
+      ],
       "age_records": [],
       "sources": [
         {
@@ -5853,6 +7318,15 @@
             }
           ]
         }
+      ],
+      "relationships": [
+        {
+          "label": "妹妹",
+          "people": [
+            "delta"
+          ],
+          "note": "文库第 3 卷"
+        }
       ]
     },
     {
@@ -5872,7 +7346,8 @@
       "alias": [
         "娜兹",
         "纳兹",
-        "棕发雪姬亲信"
+        "棕发雪姬亲信",
+        "Natsu"
       ],
       "age_records": [],
       "sources": [
@@ -5911,6 +7386,14 @@
             }
           ]
         }
+      ],
+      "relationships": [
+        {
+          "label": "妹妹（推测）",
+          "people": [
+            "kana"
+          ]
+        }
       ]
     },
     {
@@ -5930,7 +7413,8 @@
       "alias": [
         "卡纳",
         "卡娜",
-        "黑发雪姬亲信"
+        "黑发雪姬亲信",
+        "Kana"
       ],
       "age_records": [],
       "sources": [
@@ -5969,6 +7453,14 @@
             }
           ]
         }
+      ],
+      "relationships": [
+        {
+          "label": "姐姐（推测）",
+          "people": [
+            "natsu"
+          ]
+        }
       ]
     },
     {
@@ -5985,7 +7477,9 @@
       "cv": "M・A・O",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "Marie"
+      ],
       "age_records": [],
       "sources": [
         {
@@ -6039,7 +7533,9 @@
       "cv": "上田丽奈",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "Margaret"
+      ],
       "age_records": [],
       "sources": [
         {
@@ -6090,7 +7586,9 @@
       "cv": "川田绅司",
       "likes": null,
       "dislikes": null,
-      "alias": [],
+      "alias": [
+        "Kevin"
+      ],
       "age_records": [],
       "sources": [
         {
@@ -6141,6 +7639,30 @@
           "label": "同学",
           "people": [
             "akane"
+          ]
+        },
+        {
+          "label": "曾打过他一拳的人",
+          "people": [
+            "nishino-akira"
+          ]
+        },
+        {
+          "label": "同班同学",
+          "people": [
+            "saejima"
+          ]
+        },
+        {
+          "label": "宠物狗",
+          "people": [
+            "john-dog"
+          ]
+        },
+        {
+          "label": "邻居家的狗",
+          "people": [
+            "andy-dog"
           ]
         }
       ],
@@ -6219,6 +7741,16 @@
           "people": [
             "lalanoa"
           ]
+        },
+        {
+          "label": "交手对象",
+          "people": [
+            "gendou",
+            "ashgrey",
+            "ryuu",
+            "sekandari",
+            "koban"
+          ]
         }
       ],
       "search_terms": [
@@ -6295,6 +7827,12 @@
           "people": [
             "sakura"
           ]
+        },
+        {
+          "label": "手下败将",
+          "people": [
+            "sekandari"
+          ]
         }
       ],
       "search_terms": [
@@ -6356,7 +7894,8 @@
       "alias": [
         "远之清流的樱",
         "Sakura",
-        "Tokiseiryuno Sakura"
+        "Tokiseiryuno Sakura",
+        "Tokiseiryu Sakura"
       ],
       "bio_zh": "精灵王族，王位继承战候选人，有三越商会支援。",
       "relationships": [
@@ -6372,6 +7911,13 @@
           "people": [
             "lalanoa"
           ]
+        },
+        {
+          "label": "父亲",
+          "people": [
+            "anorion"
+          ],
+          "note": "据七卷阵营图（三越派候选人）"
         }
       ],
       "search_terms": [
@@ -6434,7 +7980,8 @@
         "阳之泉的拉拉诺娅",
         "Lalanoa",
         "Laranore",
-        "Hinoizumino Lalanoa"
+        "Hinoizumino Lalanoa",
+        "Hinoizumi Lalanoa"
       ],
       "bio_zh": "精灵王族继承战候选人，纳佐诺的弟子，因黑发遭王族歧视。",
       "relationships": [
@@ -6450,6 +7997,37 @@
           "people": [
             "sakura"
           ]
+        },
+        {
+          "label": "堂／表姐妹",
+          "people": [
+            "alpha"
+          ]
+        },
+        {
+          "label": "姑母／姨母",
+          "people": [
+            "beatrix"
+          ]
+        },
+        {
+          "label": "父亲",
+          "people": [
+            "anorion"
+          ]
+        },
+        {
+          "label": "母亲",
+          "people": [
+            "ainoa"
+          ]
+        },
+        {
+          "label": "保守派对手",
+          "people": [
+            "gendou"
+          ],
+          "note": "肯度承认曾下令绑架她、污蔑其母艾诺雅"
         }
       ],
       "search_terms": [
@@ -6587,6 +8165,13 @@
             "shadow"
           ],
           "note": "铃木·霍普"
+        },
+        {
+          "label": "杀死",
+          "people": [
+            "eliza"
+          ],
+          "note": "以「杰克后继者」身份（文库第 6 卷）"
         }
       ],
       "search_terms": [
@@ -6643,7 +8228,7 @@
       "affiliation": "米德加尔魔剑士学园 · 三年级／泽塔部下",
       "birthday": null,
       "race": "人类",
-      "cv": null,
+      "cv": "小原好美（推测，未实锤）",
       "likes": null,
       "dislikes": null,
       "alias": [

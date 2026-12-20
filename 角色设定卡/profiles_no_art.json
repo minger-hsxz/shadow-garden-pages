@@ -8,7 +8,8 @@
         "ミュー",
         "谬",
         "多库托尔·梅迪",
-        "多库托尔"
+        "多库托尔",
+        "Dr. Medi"
       ],
       "age_records": [],
       "sources": [],
@@ -41,7 +42,15 @@
       "affiliation": "暗影花园 · 711 号",
       "number_label": "711 号",
       "true_name": "米莉亚（奥尔巴之女）",
-      "bio_zh": "奥尔巴之女，曾被改造成失控实验体；后被暗影净化，成为暗影亲自治愈直授魔力的成员之一（711 号）。"
+      "bio_zh": "奥尔巴之女，曾被改造成失控实验体；后被暗影净化，成为暗影亲自治愈直授魔力的成员之一（711 号）。",
+      "relationships": [
+        {
+          "label": "父亲",
+          "people": [
+            "olba"
+          ]
+        }
+      ]
     },
     {
       "group": "其他",
@@ -157,7 +166,8 @@
       "group": "其他",
       "alias": [
         "Sergei Gorman",
-        "谢盖尔"
+        "谢盖尔",
+        "Sergey Gorman"
       ],
       "age_records": [],
       "sources": [],
@@ -170,14 +180,23 @@
       "name_jp": "セルゲイ・ゴーマン",
       "affiliation": "迪亚波罗斯教团 · 前圆桌第 10 席／原贝卡达七武剑",
       "number_label": "圆桌前第 10 席",
-      "bio_zh": "击杀希卡埃后就任第 10 席与七武剑；拒服精华、无派系。主要活跃于《七影列传》，后被暗影击杀。"
+      "bio_zh": "击杀希卡埃后就任第 10 席与七武剑；拒服精华、无派系。主要活跃于《七影列传》，后被暗影击杀。",
+      "relationships": [
+        {
+          "label": "饲养的龙种",
+          "people": [
+            "malak"
+          ]
+        }
+      ]
     },
     {
       "group": "其他",
       "alias": [
         "Hikaye Oro",
         "希卡叶・奥罗",
-        "奥罗"
+        "奥罗",
+        "Stan Bach"
       ],
       "age_records": [],
       "sources": [],
@@ -197,7 +216,8 @@
       "alias": [
         "Lord Rawagas",
         "罗德‧拉瓦卡司",
-        "拉瓦加斯"
+        "拉瓦加斯",
+        "Lord Laugus"
       ],
       "age_records": [],
       "sources": [],
@@ -210,7 +230,15 @@
       "name_jp": "ロード・ラワガス",
       "affiliation": "迪亚波罗斯教团 · 前圆桌第 11 席",
       "number_label": "圆桌前第 11 席",
-      "bio_zh": "学术都市初代学园长、「迪亚波罗斯精华」开发者；对教团归属淡薄，弃研失踪，后与魔界研究／尼德霍格相关。"
+      "bio_zh": "学术都市初代学园长、「迪亚波罗斯精华」开发者；对教团归属淡薄，弃研失踪，后与魔界研究／尼德霍格相关。",
+      "relationships": [
+        {
+          "label": "捕获的魔王",
+          "people": [
+            "nidhogg"
+          ]
+        }
+      ]
     },
     {
       "group": "其他",
@@ -290,7 +318,8 @@
       "group": "其他",
       "alias": [
         "The Black Spider",
-        "闇蜘蛛"
+        "闇蜘蛛",
+        "Dark Spider"
       ],
       "age_records": [],
       "sources": [],
@@ -361,7 +390,8 @@
     {
       "group": "其他",
       "alias": [
-        "Hubb"
+        "Hubb",
+        "Adder"
       ],
       "age_records": [],
       "sources": [],
@@ -391,6 +421,1176 @@
       "name_jp": "グレイ",
       "affiliation": "迪亚波罗斯教团 · 洛基派",
       "bio_zh": "骑士团调查课长，洛基派；负责开膛手杰克案调查，多次抹去与暗影相关的记录。"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Klaus Midgar",
+        "米德加尔王",
+        "米德嘉尔王"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。中文名为暂译，待统一译名表。",
+      "icon": "",
+      "art": "",
+      "id": "klaus",
+      "name_zh": "克劳斯·米德加尔",
+      "name_jp": "クラウス・ミドガル",
+      "affiliation": "米德加尔王国 · 国王",
+      "bio_zh": "米德加尔王国国王，爱丽丝与阿蕾克西娅之父。文库中向阿蕾克西娅解释，王国长期与迪亚波罗斯教团「巧妙相处」，既不协助也不谴责，以维持国家存续；并透露萝兹被暗影庭院庇护。",
+      "relationships": [
+        {
+          "label": "女儿",
+          "people": [
+            "irismid",
+            "alexiamid"
+          ],
+          "note": "爱丽丝是大公主，阿蕾克西娅是二公主"
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Mr. Kagenou",
+        "Baldy",
+        "秃头"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。中文名为暂译，待统一译名表。日文名「オトン」是关西腔「爸爸」的戏称，据 Fandom 写法。",
+      "icon": "",
+      "art": "",
+      "id": "kagenou-baron",
+      "name_zh": "卡盖诺男爵",
+      "name_jp": "オトン・カゲノー",
+      "affiliation": "米德加尔王国 · 卡盖诺男爵家",
+      "bio_zh": "卡盖诺男爵家家主，希德与克莱尔之父，被妻女戏称「秃头」。据公开维基描述，性格怯懦、爱推卸责任，对不起眼的希德不上心。",
+      "relationships": [
+        {
+          "label": "妻子",
+          "people": [
+            "kagenou-baroness"
+          ]
+        },
+        {
+          "label": "儿子",
+          "people": [
+            "shadow"
+          ]
+        },
+        {
+          "label": "女儿",
+          "people": [
+            "clare"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Mrs. Kagenou"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。中文名为暂译，待统一译名表。日文名「オカン」是关西腔「妈妈」的戏称，据 Fandom 写法。",
+      "icon": "",
+      "art": "",
+      "id": "kagenou-baroness",
+      "name_zh": "卡盖诺男爵夫人",
+      "name_jp": "オカン・カゲノー",
+      "affiliation": "米德加尔王国 · 卡盖诺男爵家",
+      "bio_zh": "希德与克莱尔之母。表面温和，克莱尔被绑架时见丈夫怯懦退缩，曾动手教训；对希德的真实身份与克莱尔的附体症状一无所知。",
+      "relationships": [
+        {
+          "label": "丈夫",
+          "people": [
+            "kagenou-baron"
+          ]
+        },
+        {
+          "label": "儿子",
+          "people": [
+            "shadow"
+          ]
+        },
+        {
+          "label": "女儿",
+          "people": [
+            "clare"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Lukreia Crowley"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。中文名为暂译，待统一译名表。",
+      "icon": "",
+      "art": "",
+      "id": "lukreia",
+      "name_zh": "卢克蕾娅·克劳利",
+      "name_jp": "ルクレイア・クロウリー",
+      "affiliation": "米德加尔王国 · 魔导具研究者（已故）",
+      "bio_zh": "雪莉的生母，出色的魔导具研究者。因所研究的危险魔导具，被当时的挚友、后来的养父卢斯兰杀害（文库第 1 卷提及）。",
+      "relationships": [
+        {
+          "label": "女儿",
+          "people": [
+            "shelly"
+          ]
+        },
+        {
+          "label": "杀害者",
+          "people": [
+            "ruslan"
+          ],
+          "note": "文库第 1 卷提及"
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Brad Despoht",
+        "达库艾肯侯爵"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。译名据天禅子汉化（文库第 6 卷）。",
+      "icon": "",
+      "art": "",
+      "id": "brad",
+      "name_zh": "普拉德·达库艾肯",
+      "name_jp": "ブラッド・ダクアイカン",
+      "affiliation": "米德加尔王国 · 十三之夜剑（达库艾肯侯爵家）",
+      "bio_zh": "米德加尔王国侯爵，十三之夜剑核心成员（Fandom 称其为首领），伊莱莎之父；伊莱莎事件的无罪判决出自他的授意。芬里尔派失势后转向洛基派求援，带教团实验体米莉亚围剿开膛手杰克，最终在地下斗技场被杰克以扑克牌刺杀，十三之夜剑覆灭。",
+      "relationships": [
+        {
+          "label": "女儿",
+          "people": [
+            "eliza"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Eliza Despoht"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。译名据天禅子汉化（文库第 6 卷）。",
+      "icon": "",
+      "art": "",
+      "id": "eliza",
+      "name_zh": "伊莱莎·达库艾肯",
+      "name_jp": "エライザ・ダクアイカン",
+      "affiliation": "米德加尔王国 · 十三之夜剑（达库艾肯侯爵家）",
+      "bio_zh": "达库艾肯侯爵之女，米德加尔魔剑士学园学生（Fandom 称其为学生会副会长）。因伊莱莎事件被判无罪，在学园向克里斯蒂娜展示血书预告信并掌掴她。父亲死后，被克里斯蒂娜以「杰克后继者」之名所杀。",
+      "relationships": [
+        {
+          "label": "父亲",
+          "people": [
+            "brad"
+          ]
+        },
+        {
+          "label": "杀害者",
+          "people": [
+            "christina"
+          ],
+          "note": "以「杰克后继者」身份（文库第 6 卷）"
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Haushold Hedd",
+        "博伯爵"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。译名据天禅子汉化（文库第 6 卷）。",
+      "icon": "",
+      "art": "",
+      "id": "haushold",
+      "name_zh": "欧亚诺·博",
+      "name_jp": "オヤノ・ボウ",
+      "affiliation": "米德加尔王国 · 十三之夜剑（博伯爵家）",
+      "bio_zh": "米德加尔王国伯爵，十三之夜剑成员，德库诺之父。与儿子率夜剑成员和雇佣兵包围霍普家别墅，被开膛手杰克斩杀。",
+      "relationships": [
+        {
+          "label": "儿子",
+          "people": [
+            "dunder"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Dunder Hedd"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。译名据天禅子汉化（文库第 6 卷）。",
+      "icon": "",
+      "art": "",
+      "id": "dunder",
+      "name_zh": "德库诺·博",
+      "name_jp": "デクノ・ボウ",
+      "affiliation": "米德加尔王国 · 十三之夜剑（博伯爵家）",
+      "bio_zh": "欧亚诺·博之子，伊莱莎的跟班，学园学生。曾把希德打飞到走廊尽头；后随父亲围攻霍普家别墅，被开膛手杰克斩杀。",
+      "relationships": [
+        {
+          "label": "父亲",
+          "people": [
+            "haushold"
+          ]
+        },
+        {
+          "label": "跟随",
+          "people": [
+            "eliza"
+          ],
+          "note": "伊莱莎的跟班"
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "King Anorion",
+        "精灵王"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。译名据七卷阵营（天禅子汉化，文库第 7 卷）。",
+      "icon": "",
+      "art": "",
+      "id": "anorion",
+      "name_zh": "安诺里昂",
+      "name_jp": "アノリオン",
+      "affiliation": "精灵之国 · 国王（已故）",
+      "bio_zh": "精灵国王，已驾崩，其死引发王位继承战，且有线索指向迪亚波罗斯教团暗中插手（文库第 7 卷）。据七卷阵营图，是拉拉诺娅与樱的父亲，弟弟是王弟派的奥托特里昂；Fandom 称他是阿尔法的叔父。",
+      "relationships": [
+        {
+          "label": "女儿",
+          "people": [
+            "lalanoa",
+            "sakura"
+          ],
+          "note": "据七卷阵营图"
+        },
+        {
+          "label": "侄女／外甥女",
+          "people": [
+            "alpha"
+          ],
+          "note": "Fandom 记为 Uncle，亲属侧未明"
+        },
+        {
+          "label": "弟弟",
+          "people": [
+            "otoutrion"
+          ],
+          "note": "王弟派；据七卷阵营图"
+        },
+        {
+          "label": "兄弟（同父异母）",
+          "people": [
+            "beatrix"
+          ],
+          "note": "Fandom 称贝阿特丽克斯是他的同父异母妹妹；七卷阵营图将她画在王族线"
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Hinoizumi Ainoa",
+        "阳之泉的艾诺雅"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。译名据七卷阵营（天禅子汉化，文库第 7 卷）。",
+      "icon": "",
+      "art": "",
+      "id": "ainoa",
+      "name_zh": "艾诺雅",
+      "name_jp": "陽の泉のアイノア",
+      "affiliation": "精灵之国 · 阳之泉一系（已故）",
+      "bio_zh": "拉拉诺娅之母，生活在人类国度、拥有黑发，因此被称作混血并遭轻蔑；被纯血主义狂信者刺杀（文库第 7 卷）。",
+      "relationships": [
+        {
+          "label": "女儿",
+          "people": [
+            "lalanoa"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Gendou",
+        "保守派候选人"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。译名据七卷阵营（天禅子汉化，文库第 7 卷）。",
+      "icon": "",
+      "art": "",
+      "id": "gendou",
+      "name_zh": "肯度",
+      "name_jp": "ゲンドウ",
+      "affiliation": "精灵之国 · 保守派（候选人）",
+      "bio_zh": "精灵王位继承战保守派的第一候选人（文库第 7 卷）。承认曾下令绑架拉拉诺娅、曾污蔑艾诺雅，并对艾诺雅之死感到抱歉；后与纳佐诺、拉拉诺娅约定互不攻击，最终与骑士阿什格雷一起被弹幕淹没。",
+      "relationships": [
+        {
+          "label": "骑士",
+          "people": [
+            "ashgrey"
+          ]
+        },
+        {
+          "label": "随从／骑士侧",
+          "people": [
+            "ryuu"
+          ]
+        },
+        {
+          "label": "对立候选人（王弟派）",
+          "people": [
+            "otoutrion"
+          ]
+        },
+        {
+          "label": "保守派对手",
+          "people": [
+            "lalanoa"
+          ],
+          "note": "承认曾下令绑架她、污蔑其母艾诺雅"
+        },
+        {
+          "label": "互不攻击的约定",
+          "people": [
+            "nazono"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Ashgrey"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。译名据七卷阵营（天禅子汉化，文库第 7 卷）。",
+      "icon": "",
+      "art": "",
+      "id": "ashgrey",
+      "name_zh": "阿什格雷",
+      "name_jp": "アッシュグレー",
+      "affiliation": "精灵之国 · 保守派（骑士）",
+      "bio_zh": "肯度的骑士，预选中累计 8 杀。与纳佐诺切磋后认可其实力，让路放行；为保护肯度被赛加的漆黑魔力击中、右臂溶解，后硬抗弹幕力竭消散（文库第 7 卷）。",
+      "relationships": [
+        {
+          "label": "主君（候选人）",
+          "people": [
+            "gendou"
+          ]
+        },
+        {
+          "label": "切磋对手",
+          "people": [
+            "nazono"
+          ]
+        },
+        {
+          "label": "伤他的人",
+          "people": [
+            "saiga"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Ryuu"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。译名据七卷阵营（天禅子汉化，文库第 7 卷）。",
+      "icon": "",
+      "art": "",
+      "id": "ryuu",
+      "name_zh": "隆",
+      "name_jp": "リュウ",
+      "affiliation": "精灵之国 · 保守派",
+      "bio_zh": "精灵剑士。序章中带着混混在基萨纳加围堵拉拉诺娅，被纳佐诺震断佩剑后逃离；后来以保守派一方的身份随肯度出现（文库第 7 卷；七卷阵营图标为「骑士侧」）。",
+      "relationships": [
+        {
+          "label": "主君（候选人）",
+          "people": [
+            "gendou"
+          ]
+        },
+        {
+          "label": "曾围堵",
+          "people": [
+            "lalanoa"
+          ]
+        },
+        {
+          "label": "震断其剑的人",
+          "people": [
+            "nazono"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Otoutrion",
+        "王弟",
+        "王弟派"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。译名据七卷阵营（天禅子汉化，文库第 7 卷）。",
+      "icon": "",
+      "art": "",
+      "id": "otoutrion",
+      "name_zh": "奥托特里昂",
+      "name_jp": "オトウトリオン",
+      "affiliation": "精灵之国 · 王弟派（候选人）",
+      "bio_zh": "王弟派候选人，据七卷阵营图是安诺里昂之弟。要求肯度交出拉拉诺娅被拒，并被肯度指责嫉妒兄长；曾与改革派真司临时结盟，后又与荒野四天王临时停战。对骑士萨基沙有不信任感（文库第 7 卷）。",
+      "relationships": [
+        {
+          "label": "兄长",
+          "people": [
+            "anorion"
+          ],
+          "note": "据七卷阵营图"
+        },
+        {
+          "label": "骑士",
+          "people": [
+            "sakisa"
+          ]
+        },
+        {
+          "label": "前骑士",
+          "people": [
+            "sekandari"
+          ]
+        },
+        {
+          "label": "对立候选人（保守派）",
+          "people": [
+            "gendou"
+          ]
+        },
+        {
+          "label": "临时同盟",
+          "people": [
+            "shinji"
+          ]
+        },
+        {
+          "label": "临时停战",
+          "people": [
+            "saiga"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Sakisa"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。译名据七卷阵营（天禅子汉化，文库第 7 卷）。",
+      "icon": "",
+      "art": "",
+      "id": "sakisa",
+      "name_zh": "萨基沙",
+      "name_jp": "サキサ",
+      "affiliation": "精灵之国 · 王弟派（骑士）",
+      "bio_zh": "奥托特里昂现任骑士。据 Fandom（文库第 7 卷第 4 章），约百年前曾师从剑神，但已没人记得他。",
+      "relationships": [
+        {
+          "label": "主君（候选人）",
+          "people": [
+            "otoutrion"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Secondary",
+        "Lord Secondary",
+        "赛康达利"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。译名据七卷阵营（天禅子汉化，文库第 7 卷）。「赛康达利」为其它写法，本站以七卷阵营图的「塞康达利」为准。",
+      "icon": "",
+      "art": "",
+      "id": "sekandari",
+      "name_zh": "塞康达利",
+      "name_jp": "",
+      "affiliation": "精灵之国 · 王弟派（前骑士）",
+      "bio_zh": "奥托特里昂的前骑士，王弟派二号战力。模拟对战中被阿尔弗雷德徒手击败；曾受命单独追杀拉拉诺娅，预选中败于纳佐诺，后阵亡（文库第 7 卷）。",
+      "relationships": [
+        {
+          "label": "主君（候选人）",
+          "people": [
+            "otoutrion"
+          ]
+        },
+        {
+          "label": "击败他的人",
+          "people": [
+            "alfred",
+            "nazono"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Shinji",
+        "改革派候选人"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。译名据七卷阵营（天禅子汉化，文库第 7 卷）。",
+      "icon": "",
+      "art": "",
+      "id": "shinji",
+      "name_zh": "真司",
+      "name_jp": "",
+      "affiliation": "精灵之国 · 改革派（候选人）",
+      "bio_zh": "改革派代表，骑士是贝阿朵莉丝（即贝阿特丽克斯）。手握保守派的神器草薙剑；曾与奥托特里昂临时结盟，计划用神器格拉姆与托尔之锤突袭保守派（文库第 7 卷）。",
+      "relationships": [
+        {
+          "label": "骑士",
+          "people": [
+            "beatrix"
+          ]
+        },
+        {
+          "label": "同派",
+          "people": [
+            "koban"
+          ]
+        },
+        {
+          "label": "临时同盟",
+          "people": [
+            "otoutrion"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Koban"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。译名据七卷阵营（天禅子汉化，文库第 7 卷）。",
+      "icon": "",
+      "art": "",
+      "id": "koban",
+      "name_zh": "科邦",
+      "name_jp": "",
+      "affiliation": "精灵之国 · 改革派",
+      "bio_zh": "改革派成员。侮辱拉拉诺娅、拔短剑袭击，被她夺剑击退，由真司出面制止；预选中带着骑士用隐形魔道具偷袭，被纳佐诺指导下的拉拉诺娅击败（文库第 7 卷）。",
+      "relationships": [
+        {
+          "label": "同派候选人",
+          "people": [
+            "shinji"
+          ]
+        },
+        {
+          "label": "曾侮辱",
+          "people": [
+            "lalanoa"
+          ]
+        },
+        {
+          "label": "击败他的人",
+          "people": [
+            "nazono",
+            "lalanoa"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Saiga",
+        "黑龙（存疑）"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。译名据七卷阵营（天禅子汉化，文库第 7 卷）。",
+      "icon": "",
+      "art": "",
+      "id": "saiga",
+      "name_zh": "赛加",
+      "name_jp": "",
+      "affiliation": "精灵之国 · 荒野四天王",
+      "bio_zh": "预选混战中的小型势力「荒野四天王」的领队，用黑色长剑放出漆黑魔力，打断了阿什格雷的右臂；后与王弟派临时停战（文库第 7 卷）。开篇介绍首领称「黑龙」，后文不再提及此人；赛加与黑龙是否为同一人原文没有明说，存疑。",
+      "relationships": [
+        {
+          "label": "同伴",
+          "people": [
+            "minmin"
+          ]
+        },
+        {
+          "label": "攻击对象",
+          "people": [
+            "gendou",
+            "ashgrey"
+          ]
+        },
+        {
+          "label": "临时停战",
+          "people": [
+            "otoutrion"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Minmin"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。译名据七卷阵营（天禅子汉化，文库第 7 卷）。",
+      "icon": "",
+      "art": "",
+      "id": "minmin",
+      "name_zh": "敏敏",
+      "name_jp": "",
+      "affiliation": "精灵之国 · 荒野四天王",
+      "bio_zh": "荒野四天王成员，据七卷阵营图列出；本站暂无更多记述，待原作核对。",
+      "relationships": [
+        {
+          "label": "同伴",
+          "people": [
+            "saiga"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "雾之龙",
+        "Mist Dragon",
+        "Kiri no Ryu"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。主要出自手游《七影列传》；据 Fandom，文库第 2 卷仅有提及。时间线：CC 13。",
+      "icon": "",
+      "art": "",
+      "id": "mist-dragon",
+      "name_zh": "雾龙",
+      "name_jp": "霧の龍",
+      "affiliation": "龙族 · 亚历山德里亚古都",
+      "bio_zh": "会说话的龙，有杀不死的不死「诅咒」。远古时摧毁了亚历山德里亚；被暗影击败并订下盟约后，成了暗影庭院古都新基地的「守门人」。后来在《七影列传》中陪德尔塔练手，还讲了杀龙要找龙的「根源」，并提到马拉克是退化了翅膀的种族。",
+      "relationships": [
+        {
+          "label": "击败他并结盟的人",
+          "people": [
+            "shadow"
+          ]
+        },
+        {
+          "label": "陪练对象",
+          "people": [
+            "delta"
+          ]
+        },
+        {
+          "label": "同为龙",
+          "people": [
+            "malak",
+            "nidhogg"
+          ],
+          "note": "雾龙会说话，尼德霍格和马拉克不会"
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "第十二魔王",
+        "第十二魔界之主",
+        "Nidhogg",
+        "Black Dragon"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。时间线：CC 15 · 圣域。中文名据通行译名。",
+      "icon": "",
+      "art": "",
+      "id": "nidhogg",
+      "name_zh": "尼德霍格",
+      "name_jp": "ニーズヘッグ",
+      "affiliation": "魔界 · 第十二魔王（已故）",
+      "bio_zh": "第十二魔界的魔王（简称第十二魔王），龙形，不会说话，只有兽性。被洛德·拉瓦加斯从另一魔界带来、捕获并封进圣域；泽塔与伊塔探索拉瓦加斯研究所遗址时将其惊醒，被暗影击杀。据 Fandom，它不像本界龙种那样不死，但再生很快。",
+      "relationships": [
+        {
+          "label": "捕获者",
+          "people": [
+            "rawagas"
+          ]
+        },
+        {
+          "label": "唤醒并与之交战",
+          "people": [
+            "zeta",
+            "eta"
+          ]
+        },
+        {
+          "label": "击杀者",
+          "people": [
+            "shadow"
+          ]
+        },
+        {
+          "label": "同为龙形",
+          "people": [
+            "mist-dragon"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "害龙马拉克",
+        "害龙",
+        "Malak",
+        "Malak the Malevolent"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。主要出自手游《七影列传》。时间线：CC 13–CC 14。是否灭绝尚无定论，故只写「疑似灭绝」。",
+      "icon": "",
+      "art": "",
+      "id": "malak",
+      "name_zh": "马拉克",
+      "name_jp": "マラク",
+      "affiliation": "龙族 · 龙种（疑似灭绝）",
+      "bio_zh": "龙种，外形像长着小翅膀的大型兽脚类恐龙，比较呆，在马多里一带出没，被称作「害龙」。谢尔盖曾饲养它们作战；德尔塔在拉姆达协助下猎杀了马多里一带的马拉克，种族疑似灭绝，但联动剧情里又有说法称好像还有。雾龙说它是退化了翅膀的龙种。",
+      "relationships": [
+        {
+          "label": "饲养者",
+          "people": [
+            "sergei"
+          ]
+        },
+        {
+          "label": "猎杀者",
+          "people": [
+            "delta"
+          ]
+        },
+        {
+          "label": "协助猎杀",
+          "people": [
+            "lambda"
+          ]
+        },
+        {
+          "label": "同为龙",
+          "people": [
+            "mist-dragon"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "诸神黄昏",
+        "第四魔王",
+        "第四魔界魔王",
+        "Ragnarok"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。时间线：CC 15 · 婚闹篇（冬）。",
+      "icon": "",
+      "art": "",
+      "id": "ragnarok",
+      "name_zh": "拉纳洛克",
+      "name_jp": "ラグナロク",
+      "affiliation": "魔界 · 第四魔王（已故）",
+      "bio_zh": "第四魔界的魔王（简称第四魔王），别名「诸神黄昏」。蝙蝠般的蓝黑色巨大魔兽，智力低，几乎不会运用魔力，教团能部分操控它。黑蔷薇事件中被莫德雷德召唤到奥里亚纳王国，与莫德雷德融合（动画中为「诸神黄昏」形态）后，被暗影击杀（文库第 4 卷）。",
+      "relationships": [
+        {
+          "label": "召唤者",
+          "people": [
+            "mordred"
+          ]
+        },
+        {
+          "label": "击杀者",
+          "people": [
+            "shadow"
+          ]
+        },
+        {
+          "label": "交战",
+          "people": [
+            "beta",
+            "epsilon"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "日本",
+      "alias": [
+        "Akira Nishino",
+        "西野アキラ"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。据地球篇时间线（文库第 4 卷，天禅子汉化译名）。",
+      "icon": "",
+      "art": "",
+      "id": "nishino-akira",
+      "name_zh": "西野明",
+      "name_jp": "西野アキラ",
+      "affiliation": "弥赛亚 · 首席研究者",
+      "bio_zh": "西野茜的哥哥，弥赛亚的研究负责人，痴迷于研究和控制魔力。曾在阿尔卡迪亚做觉醒者研究；据悠香所述，茜变成金发的「初始的骑士」正是他的禁断研究所致，「救世主」的传闻也是他散布的。生前被影野实打过一拳，后被悠香射杀（文库第 4 卷）。",
+      "relationships": [
+        {
+          "label": "妹妹",
+          "people": [
+            "akane"
+          ]
+        },
+        {
+          "label": "杀害者",
+          "people": [
+            "yuuka"
+          ]
+        },
+        {
+          "label": "被其套取情报",
+          "people": [
+            "beta"
+          ],
+          "note": "贝塔以「夏目」身份潜入他的研究室"
+        }
+      ]
+    },
+    {
+      "group": "日本",
+      "alias": [
+        "Yuudai Saejima",
+        "冴岛"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。据地球篇时间线（文库第 4 卷，天禅子汉化译名）。",
+      "icon": "",
+      "art": "",
+      "id": "saejima",
+      "name_zh": "冴岛悠代",
+      "name_jp": "冴島ユウダイ",
+      "affiliation": "弥赛亚 · 骑士副团长",
+      "bio_zh": "影野实、茜在樱坂高中的同班同学，柔道部，打进过全国大赛；末世后成为弥赛亚的骑士副团长。借职权威胁茜，怀疑希德是间谍。实为「同盟」的内应，被悠香枪杀灭口，遗体被伪装成骑士所为（文库第 4 卷）。",
+      "relationships": [
+        {
+          "label": "同班同学",
+          "people": [
+            "akane",
+            "minoru"
+          ]
+        },
+        {
+          "label": "上司",
+          "people": [
+            "haitani"
+          ]
+        },
+        {
+          "label": "杀害者",
+          "people": [
+            "yuuka"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "日本",
+      "alias": [
+        "悠香医生",
+        "Yuuka"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。据地球篇时间线（文库第 4 卷，天禅子汉化译名）。",
+      "icon": "",
+      "art": "",
+      "id": "yuuka",
+      "name_zh": "悠香",
+      "name_jp": "ユウカ",
+      "affiliation": "弥赛亚 · 心理内科医生（「同盟」间谍）",
+      "bio_zh": "弥赛亚的心理内科医生，负责茜的心理治疗，实为「同盟」的间谍。丈夫是阿尔卡迪亚的研究者，死于初始的骑士暴走，她因此转为复仇：杀了冴岛、射杀西野明，还给茜注射布鲁托尔体液；最后被暴走的茜刺死（文库第 4 卷）。",
+      "relationships": [
+        {
+          "label": "治疗对象／复仇对象",
+          "people": [
+            "akane"
+          ]
+        },
+        {
+          "label": "杀害对象",
+          "people": [
+            "nishino-akira",
+            "saejima"
+          ]
+        },
+        {
+          "label": "向其坦白的人",
+          "people": [
+            "shadow"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "日本",
+      "alias": [
+        "灰谷团长",
+        "Haitani"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。据地球篇时间线（文库第 4 卷，天禅子汉化译名）。",
+      "icon": "",
+      "art": "",
+      "id": "haitani",
+      "name_zh": "灰谷",
+      "name_jp": "灰谷",
+      "affiliation": "弥赛亚 · 骑士团长",
+      "bio_zh": "弥赛亚的骑士团长，末世前是企业高管。召集会议展示被一人屠灭的西野小学巢穴，推断还有一名与茜同级的骑士；兽潮夜下令居民撤离，并收到漆黑之骑士留下的「时间已至……」（文库第 4 卷）。",
+      "relationships": [
+        {
+          "label": "部下",
+          "people": [
+            "akane",
+            "saejima"
+          ]
+        },
+        {
+          "label": "留言对象",
+          "people": [
+            "shadow"
+          ],
+          "note": "漆黑之骑士留言「时间已至……」"
+        }
+      ]
+    },
+    {
+      "group": "日本",
+      "alias": [
+        "Brutor"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。据地球篇时间线（文库第 4 卷，天禅子汉化译名）。日文名未核对。",
+      "icon": "",
+      "art": "",
+      "id": "brutor",
+      "name_zh": "布鲁托尔",
+      "name_jp": "",
+      "affiliation": "魔兽 · 上位种（地球）",
+      "bio_zh": "地球篇里茜等人在废弃医院见到大片魔兽尸体后，为推断的「上位种」起的名字。据西野明所说，它吃了黑肤赤发的首级而进化；兽潮夜在弥赛亚防壁上留下深裂，被漆黑之骑士一刀杀死。悠香用它的体液刺激茜暴走（文库第 4 卷）。",
+      "relationships": [
+        {
+          "label": "击杀者",
+          "people": [
+            "shadow"
+          ]
+        },
+        {
+          "label": "体液被用于",
+          "people": [
+            "akane"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "日本",
+      "alias": [
+        "John",
+        "Requiem"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。据地球篇时间线（文库第 4 卷，天禅子汉化译名）。",
+      "icon": "",
+      "art": "",
+      "id": "john-dog",
+      "name_zh": "约翰（影野实家的狗）",
+      "name_jp": "ジョン",
+      "affiliation": "地球 · 影野实家的宠物",
+      "bio_zh": "影野实家养的金毛寻回犬。实的父母因工作调动去了美国，狗也一并带走（文库第 4 卷）。据 Fandom，德尔塔会让希德想起它。与「约翰·史密斯」化名无关。",
+      "relationships": [
+        {
+          "label": "主人",
+          "people": [
+            "minoru"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "日本",
+      "alias": [
+        "Andy"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。仅据 Fandom，译名为暂译。",
+      "icon": "",
+      "art": "",
+      "id": "andy-dog",
+      "name_zh": "安迪",
+      "name_jp": "アンディ",
+      "affiliation": "地球 · 影野实邻居家的宠物",
+      "bio_zh": "影野实邻居家养的西伯利亚哈士奇，Fandom 页面仅有这一句记载；文库出处待核对。",
+      "relationships": [
+        {
+          "label": "邻居（主人家）",
+          "people": [
+            "minoru"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "日本",
+      "alias": [
+        "Minoru",
+        "ミノル"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。剧场版新角色，与文库无对应；剧情可能与文库不同。",
+      "icon": "",
+      "art": "",
+      "id": "minoru-movie",
+      "name_zh": "米诺尔",
+      "name_jp": "ミノル",
+      "affiliation": "弥赛亚 · 新人骑士（剧场版《残响篇》）",
+      "bio_zh": "剧场版《残响篇》公布的新角色，失去记忆的少年，会成为茜身边的弥赛亚新人骑士，CV 钉宫理惠。名字与「影野实」同音，很可能是希德假扮，官方目前没有实锤。",
+      "relationships": [
+        {
+          "label": "疑似本体",
+          "people": [
+            "shadow"
+          ],
+          "note": "未证实"
+        },
+        {
+          "label": "身边的人",
+          "people": [
+            "akane"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Sinmara",
+        "穆斯贝尔酋长国酋长"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据公开维基／作品提及整理的简档，仅供检索，细节待原作核对。中文名为暂译，细节据 Fandom 与《七影列传》提及。",
+      "icon": "",
+      "art": "",
+      "id": "sinmara",
+      "name_zh": "辛莫拉",
+      "name_jp": "シンマラ",
+      "affiliation": "迪亚波罗斯教团 · 圆桌第 13 席",
+      "number_label": "圆桌第 13 席",
+      "bio_zh": "穆斯贝尔酋长国的精灵酋长，统治火山岛，出钱雇佣兵猎杀袭击岛屿的魔物；位置很独特，可视作圆桌的第 13 席，类似编外人员（出自《七影列传》）。"
     }
   ]
 }

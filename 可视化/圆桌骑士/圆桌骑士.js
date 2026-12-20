@@ -43,10 +43,10 @@
     add(copy, 'span', entry.note, 'note');
     if (entry.detail) add(row, 'p', entry.detail, 'context');
     const cards = add(row, 'div', null, 'cards');
-    people.forEach(p => personCard(cards, p));
+    new Set(people).forEach(p => personCard(cards, p));
   }
 
-  const unknown = Array.from({length: 12}, (_, i) => i + 1)
+  const unknown = Array.from({length: 13}, (_, i) => i + 1)
     .filter(n => !data.seats.some(entry => entry.seat === n));
   document.getElementById('unknown').textContent = unknown.length
     ? '第' + unknown.join('、') + '席的任职者尚不明确。' : '';

@@ -1,6 +1,6 @@
 # 陰実（『陰の実力者になりたくて！』）メモ（非公式整理）
 
-**バージョン:** [0.0.2](VERSION) · [更新履歴](CHANGELOG.md)（中国語）
+**バージョン:** [0.0.3](VERSION) · [更新履歴](CHANGELOG.md)（中国語）
 
 **言語:** [中文](README.md) · [English](README.en.md) · **日本語**
 
