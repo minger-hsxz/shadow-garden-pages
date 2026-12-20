@@ -2,9 +2,7 @@
 
 本仓库版本号记在根目录 [`VERSION`](VERSION)。写法大致跟 [语义化版本](https://semver.org/lang/zh-CN/)：主版本 / 次版本 / 修订号；在对外宣传前仍可能大改结构，**0.x 不保证兼容**。
 
-格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.0.0/)。正式对外推一版时，把对应条目从「未发布」挪进带日期的版本段即可。
-
-## [未发布]
+格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.0.0/)。每次升版本时在最上面新增一段带日期的版本记录即可。
 
 ## [0.0.2] — 2026-12-20
 
@@ -47,7 +45,6 @@
 
 - 资料仍很不完善，译名未统一，大量条目未经逐条对照原作；详见 [README.md](README.md)。
 
-[未发布]: https://github.com/minger-hsxz/shadow-garden-pages/commits/main
 [0.0.2]: https://github.com/minger-hsxz/shadow-garden-pages/commits/main
 [0.0.1]: https://github.com/minger-hsxz/shadow-garden-pages/commits/main
 [0.0.0]: https://github.com/minger-hsxz/shadow-garden-pages

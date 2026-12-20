@@ -4,6 +4,8 @@
 
 **语言 / Languages:** **中文** · [English](README.en.md) · [日本語](README.ja.md)
 
+**在线浏览:** [https://minger-hsxz.github.io/shadow-garden-pages/](https://minger-hsxz.github.io/shadow-garden-pages/)
+
 <p align="center">
   <img src="assets/readme/slime-dafeiyu.png" alt="影实相关装饰图 · 史莱姆大肥鱼" width="300">
   &nbsp;&nbsp;
@@ -72,7 +74,7 @@ python _build_html.py
 
 ## 相关项目
 
-DeepSeek Harness 用的影实主题插件在另一个仓库：[dsh-eminence](https://github.com/minger-hsxz/dsh-eminence)。当前可查看个人房间作息、生日，并和角色做全年龄单人对话；之后可能增加皮肤和影实主题视觉元素。
+DeepSeek Harness 用的影实主题插件在另一个仓库：[dsh-eminence](https://github.com/minger-hsxz/dsh-eminence)。当前可查看个人房间作息、生日，并和角色做全年龄单人对话，还能联动本资料检索时间线和档案；之后可能增加皮肤和影实主题视觉元素。
 
 <p align="center">
   <img src="assets/readme/demon-gpt.png" alt="装饰图 · 魔人化 GPT 娘变体" width="220">

@@ -4,7 +4,11 @@
 
 **Languages:** [中文](README.md) · **English** · [日本語](README.ja.md)
 
+**Browse online:** [https://minger-hsxz.github.io/shadow-garden-pages/](https://minger-hsxz.github.io/shadow-garden-pages/)
+
 > **Language note:** This English file is only a guide to the repository. **Almost all pages, notes, and data inside are written in Chinese.** Some fields keep English or Japanese originals (names, quotes, official lines). Native English or Japanese speakers who can help check, translate, or unify terms are very welcome—see [CONTRIBUTING.md](CONTRIBUTING.md) (Chinese).
+
+**Browse online:** [https://minger-hsxz.github.io/shadow-garden-pages/](https://minger-hsxz.github.io/shadow-garden-pages/)
 
 <p align="center">
   <img src="assets/readme/slime-dafeiyu.png" alt="Decorative art · slime Dafeiyu variant" width="300">

@@ -4,7 +4,11 @@
 
 **言語:** [中文](README.md) · [English](README.en.md) · **日本語**
 
+**オンラインで見る:** [https://minger-hsxz.github.io/shadow-garden-pages/](https://minger-hsxz.github.io/shadow-garden-pages/)
+
 > **言語について:** この日本語 README は案内用です。**リポジトリ内のページ・ノート・データの大半は中国語**です。一部の項目には英語・日本語の原文（固有名詞、引用、公式表記など）が残っています。日本語・英語を母語とする方による用語確認・翻訳・表記統一の協力を歓迎します（詳細は中国語の [CONTRIBUTING.md](CONTRIBUTING.md)）。
+
+**オンラインで見る:** [https://minger-hsxz.github.io/shadow-garden-pages/](https://minger-hsxz.github.io/shadow-garden-pages/)
 
 <p align="center">
   <img src="assets/readme/slime-dafeiyu.png" alt="装飾イラスト · スライム大肥魚" width="300">
