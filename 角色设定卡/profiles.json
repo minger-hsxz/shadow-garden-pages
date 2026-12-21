@@ -100,9 +100,10 @@
           "people": [
             "mundane",
             "john-smith",
-            "nazono"
+            "nazono",
+            "suzuki-hope"
           ],
-          "note": "伪装身份；本尊吉米那见吉米那档案说明。铃木·霍普／开膛手杰克等暂无单独档案。"
+          "note": "伪装身份；本尊吉米那见吉米那档案说明。开膛手杰克等暂无单独档案。"
         },
         {
           "label": "前世",
@@ -147,6 +148,20 @@
           "people": [
             "brutor"
           ]
+        },
+        {
+          "label": "击杀的融合体",
+          "people": [
+            "mordred-ragnarok"
+          ],
+          "note": "莫德雷德吞食拉纳洛克后的形态；手游称超究极魔王莫德雷德"
+        },
+        {
+          "label": "外典：助阵击倒",
+          "people": [
+            "calamity"
+          ],
+          "note": "外典第 8 章"
         }
       ],
       "search_terms": [
@@ -370,7 +385,8 @@
           "profile_id": "john-smith"
         },
         {
-          "label": "铃木·霍普"
+          "label": "铃木·霍普",
+          "profile_id": "suzuki-hope"
         },
         {
           "label": "开膛手杰克"
@@ -589,6 +605,13 @@
           "people": [
             "anorion"
           ]
+        },
+        {
+          "label": "外典：击倒",
+          "people": [
+            "calamity"
+          ],
+          "note": "外典第 8 章，与芙蕾雅一同击倒灾厄的化身"
         }
       ],
       "public_name": "阿尔弗雷德（第七卷·樱之骑士）",
@@ -910,6 +933,13 @@
             "nishino-akira"
           ],
           "note": "以「夏目」身份潜入"
+        },
+        {
+          "label": "外典：击杀",
+          "people": [
+            "gekitsuyon"
+          ],
+          "note": "某次轮回中以魔人化形态，与魔人化伊普西龙一同击杀"
         }
       ],
       "search_terms": [
@@ -1724,6 +1754,13 @@
           "people": [
             "ragnarok"
           ]
+        },
+        {
+          "label": "外典：击杀",
+          "people": [
+            "gekitsuyon"
+          ],
+          "note": "某次轮回中以魔人化形态，与魔人化贝塔一同击杀"
         }
       ],
       "search_terms": [
@@ -5509,7 +5546,9 @@
         }
       ],
       "search_terms": [
-        "血枪"
+        "血枪",
+        "灾厄魔女",
+        "灾厄的魔女"
       ],
       "cards": [
         {
@@ -5945,6 +5984,13 @@
             "alexiamid"
           ],
           "note": "米德加尔王国建国之祖"
+        },
+        {
+          "label": "外典：击倒",
+          "people": [
+            "calamity"
+          ],
+          "note": "外典第 8 章，与阿尔法一同击倒灾厄的化身"
         }
       ]
     },
@@ -7449,6 +7495,13 @@
           "people": [
             "ragnarok"
           ]
+        },
+        {
+          "label": "融合形态",
+          "people": [
+            "mordred-ragnarok"
+          ],
+          "note": "与拉纳洛克融合；手游称超究极魔王莫德雷德"
         }
       ]
     },
@@ -8421,11 +8474,11 @@
       "bio_zh": "希德的同班同学、侯爵令嬢，暗中憧憬暗影。",
       "relationships": [
         {
-          "label": "远亲（化名）",
+          "label": "远亲",
           "people": [
-            "shadow"
+            "suzuki-hope"
           ],
-          "note": "铃木·霍普"
+          "note": "铃木·霍普本人；其后暗影借用这一身份"
         },
         {
           "label": "杀死",

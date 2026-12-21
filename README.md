@@ -1,6 +1,6 @@
 # 影实（《想要成为影之实力者》）资料（非官方整理）
 
-**版本:** [0.0.3](VERSION) · [更新日志](CHANGELOG.md)
+**版本:** [0.0.4](VERSION) · [更新日志](CHANGELOG.md)
 
 **语言 / Languages:** **中文** · [English](README.en.md) · [日本語](README.ja.md)
 

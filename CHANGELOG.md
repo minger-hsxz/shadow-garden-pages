@@ -4,6 +4,16 @@
 
 格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.0.0/)。每次升版本时在最上面新增一段带日期的版本记录即可。
 
+## [0.0.4] — 2026-12-21
+
+本版按维护者补充，补了 4 个无立绘简档，并加上关系跳转。译名多为暂译，细节待原作核对。
+
+- 其他人物索引新增：
+  - 铃木·霍普：克里斯蒂娜·霍普的远房亲戚；本人在学园袭击中死后，暗影借用这一身份。希德档案的「化名／身份」与克里斯蒂娜档案均可跳转。
+  - 超究极魔王莫德雷德：莫德雷德与拉纳洛克的融合形态，名称按手游写法。莫德雷德、拉纳洛克、希德档案可互跳。
+  - 灾厄：外典中的古代存在，迪亚波罗斯一侧吸收暗影之力后诞生；被穿越而来的一行人与十英雄合力击杀。与奥罗拉「灾厄魔女」分开立档。
+  - 盖奇兹勇：外典中的吸血鬼军队领袖（日文名ゲキツヨン）；某次轮回中被魔人化伊普西龙与魔人化贝塔击杀。
+
 ## [0.0.3] — 2026-12-20
 
 本版主要是**补人物档案**。新增人物的译名多为暂译，细节待原作核对。
@@ -66,6 +76,7 @@
 
 - 资料仍很不完善，译名未统一，大量条目未经逐条对照原作；详见 [README.md](README.md)。
 
+[0.0.4]: https://github.com/minger-hsxz/shadow-garden-pages/commits/main
 [0.0.3]: https://github.com/minger-hsxz/shadow-garden-pages/commits/main
 [0.0.2]: https://github.com/minger-hsxz/shadow-garden-pages/commits/main
 [0.0.1]: https://github.com/minger-hsxz/shadow-garden-pages/commits/main
