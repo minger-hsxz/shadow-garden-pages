@@ -131,7 +131,9 @@ def main():
         if not cards:
             p.pop("cards", None)
             continue
-        cards.sort(key=lambda c: (c["age"] is None, c["age"] or 0, c["id"]))
+        # ids are Altema ints; cards only seen in Bilibili titles use "bili:<BV>" strings (kept last)
+        cards.sort(key=lambda c: (c["age"] is None, c["age"] or 0, isinstance(c["id"], str),
+                                  c["id"] if isinstance(c["id"], int) else 0, str(c["id"])))
         for c in cards:
             if c.get("note") in GENERIC_NOTES:
                 c["note"] = ""

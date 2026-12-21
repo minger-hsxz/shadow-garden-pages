@@ -389,14 +389,16 @@
           "id": 135,
           "name": "月夜を統べる陰",
           "age": 13,
-          "url": "https://altema.jp/kagemasu/chara/135"
+          "url": "https://altema.jp/kagemasu/chara/135",
+          "name_zh": "统辖月夜之影"
         },
         {
           "note": "与《七影列传》第三部的新招式相关，Aiming 公告有明确对应。",
           "id": 151,
           "name": "開闢を告げし陰",
           "age": 13,
-          "url": "https://altema.jp/kagemasu/chara/151"
+          "url": "https://altema.jp/kagemasu/chara/151",
+          "name_zh": "宣告开辟之影"
         },
         {
           "note": "另一张明确填写年龄的暗影卡。部分希德卡页的年龄栏为空。",
@@ -410,7 +412,8 @@
           "id": 217,
           "name": "魔人化実力者",
           "age": 15,
-          "url": "https://altema.jp/kagemasu/chara/217"
+          "url": "https://altema.jp/kagemasu/chara/217",
+          "name_zh": "魔人化强者"
         },
         {
           "age_state": "unfetched",
@@ -426,7 +429,26 @@
           "id": 60,
           "name": "陰に潜み、陰を狩る者",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/60"
+          "url": "https://altema.jp/kagemasu/chara/60",
+          "name_zh": "潜伏于暗影之中，狩猎暗影之人"
+        },
+        {
+          "id": "bili:BV1HCZuYmEAh",
+          "name": "至高紫色光辉（联动同框）",
+          "name_zh": "至高紫色光辉（联动同框）",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1HCZuYmEAh/"
+        },
+        {
+          "id": "bili:BV1LHsiz3EuA",
+          "name": "影之双始者（联动同框）",
+          "name_zh": "影之双始者（联动同框）",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1LHsiz3EuA/"
         }
       ]
     },
@@ -710,7 +732,8 @@
           "id": 103,
           "name": "白き陰の第一席",
           "age": 15,
-          "url": "https://altema.jp/kagemasu/chara/103"
+          "url": "https://altema.jp/kagemasu/chara/103",
+          "name_zh": "白影第一席"
         },
         {
           "role": "蓝·攻击",
@@ -725,6 +748,33 @@
           "name": "聖夜の秘め事",
           "age": 15,
           "url": "https://altema.jp/kagemasu/chara/219"
+        },
+        {
+          "id": "bili:BV1JWRuBcE1Y",
+          "name": "最优秀",
+          "name_zh": "最优秀",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1JWRuBcE1Y/"
+        },
+        {
+          "id": "bili:BV1LHsiz3EuA",
+          "name": "影之双始者（联动同框）",
+          "name_zh": "影之双始者（联动同框）",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1LHsiz3EuA/"
+        },
+        {
+          "id": "bili:BV1pc8M6zEor",
+          "name": "魔人化第一席",
+          "name_zh": "魔人化第一席",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1pc8M6zEor/"
         }
       ]
     },
@@ -1012,7 +1062,8 @@
           "id": 106,
           "name": "阿吽の好敵手（联动同框）",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/106"
+          "url": "https://altema.jp/kagemasu/chara/106",
+          "name_zh": "最佳劲敌拍档（联动同框）"
         },
         {
           "age_state": "unfetched",
@@ -1020,7 +1071,8 @@
           "id": 147,
           "name": "白き陰の第二席",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/147"
+          "url": "https://altema.jp/kagemasu/chara/147",
+          "name_zh": "白影第二席"
         }
       ]
     },
@@ -1236,6 +1288,15 @@
           "name": "夕凪のサービスショット",
           "age": 17,
           "url": "https://altema.jp/kagemasu/chara/161"
+        },
+        {
+          "id": "bili:BV1uzoaYdEM9",
+          "name": "魔人化第三席",
+          "name_zh": "魔人化第三席",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1uzoaYdEM9/"
         }
       ]
     },
@@ -1485,7 +1546,8 @@
           "id": 178,
           "name": "暴君",
           "age": 15,
-          "url": "https://altema.jp/kagemasu/chara/178"
+          "url": "https://altema.jp/kagemasu/chara/178",
+          "name_zh": "暴君"
         },
         {
           "age_state": "unfetched",
@@ -1494,6 +1556,24 @@
           "name": "やんちゃ女子高生",
           "age": null,
           "url": "https://altema.jp/kagemasu/chara/100"
+        },
+        {
+          "id": "bili:BV1UzoaYRE9t",
+          "name": "魔人化第四席",
+          "name_zh": "魔人化第四席",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1UzoaYRE9t/"
+        },
+        {
+          "id": "bili:BV1WYJJzcERs",
+          "name": "暴天双牙（联动同框）",
+          "name_zh": "暴天双牙（联动同框）",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1WYJJzcERs/"
         }
       ]
     },
@@ -1789,14 +1869,43 @@
           "id": 212,
           "name": "緻密",
           "age": 17,
-          "url": "https://altema.jp/kagemasu/chara/212"
+          "url": "https://altema.jp/kagemasu/chara/212",
+          "name_zh": "缜密"
         },
         {
           "age_state": "unfetched",
           "id": 106,
           "name": "阿吽の好敵手（联动同框）",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/106"
+          "url": "https://altema.jp/kagemasu/chara/106",
+          "name_zh": "最佳劲敌拍档（联动同框）"
+        },
+        {
+          "id": "bili:BV131pazHEz2",
+          "name": "魔人化第五席",
+          "name_zh": "魔人化第五席",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV131pazHEz2/"
+        },
+        {
+          "id": "bili:BV1A5oeYDEKU",
+          "name": "白影第五席",
+          "name_zh": "白影第五席",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1A5oeYDEKU/"
+        },
+        {
+          "id": "bili:BV1m6G26yEPE",
+          "name": "缜密逻辑的二重奏（联动同框）",
+          "name_zh": "缜密逻辑的二重奏（联动同框）",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1m6G26yEPE/"
         }
       ]
     },
@@ -2033,7 +2142,26 @@
           "id": 190,
           "name": "白き陰の第六席",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/190"
+          "url": "https://altema.jp/kagemasu/chara/190",
+          "name_zh": "白影第六席"
+        },
+        {
+          "id": "bili:BV1JwodYuEah",
+          "name": "魔人化第六席",
+          "name_zh": "魔人化第六席",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1JwodYuEah/"
+        },
+        {
+          "id": "bili:BV1WYJJzcERs",
+          "name": "暴天双牙（联动同框）",
+          "name_zh": "暴天双牙（联动同框）",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1WYJJzcERs/"
         }
       ]
     },
@@ -2258,6 +2386,33 @@
           "name": "うたた寝正月ロジック",
           "age": 17,
           "url": "https://altema.jp/kagemasu/chara/179"
+        },
+        {
+          "id": "bili:BV1AxKJzfE3V",
+          "name": "魔人化第七席",
+          "name_zh": "魔人化第七席",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1AxKJzfE3V/"
+        },
+        {
+          "id": "bili:BV1kDGc63EAJ",
+          "name": "恶梦",
+          "name_zh": "恶梦",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1kDGc63EAJ/"
+        },
+        {
+          "id": "bili:BV1m6G26yEPE",
+          "name": "缜密逻辑的二重奏（联动同框）",
+          "name_zh": "缜密逻辑的二重奏（联动同框）",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1m6G26yEPE/"
         }
       ]
     },
@@ -2397,7 +2552,8 @@
           "id": 220,
           "name": "陰に舞う双刃",
           "age": 20,
-          "url": "https://altema.jp/kagemasu/chara/220"
+          "url": "https://altema.jp/kagemasu/chara/220",
+          "name_zh": "暗影中飞舞的双刀"
         }
       ],
       "alias": [
@@ -3359,7 +3515,8 @@
           "id": 177,
           "name": "陰を歩む者",
           "age": 16,
-          "url": "https://altema.jp/kagemasu/chara/177"
+          "url": "https://altema.jp/kagemasu/chara/177",
+          "name_zh": "行走于暗影之人"
         },
         {
           "role": "黄·攻击",
@@ -3388,6 +3545,15 @@
           "name": "至高のデリシャスBBQ",
           "age": 18,
           "url": "https://altema.jp/kagemasu/chara/208"
+        },
+        {
+          "id": "bili:BV16dFBzbER9",
+          "name": "魔人化狂信者",
+          "name_zh": "魔人化狂信者",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV16dFBzbER9/"
         }
       ]
     },
@@ -3927,7 +4093,8 @@
           "id": 84,
           "name": "月光の示す先",
           "age": 17,
-          "url": "https://altema.jp/kagemasu/chara/84"
+          "url": "https://altema.jp/kagemasu/chara/84",
+          "name_zh": "月光指示的方向"
         },
         {
           "role": "红·辅助",
@@ -3954,7 +4121,8 @@
           "id": 202,
           "name": "魔人化王女",
           "age": 17,
-          "url": "https://altema.jp/kagemasu/chara/202"
+          "url": "https://altema.jp/kagemasu/chara/202",
+          "name_zh": "魔人化公主"
         }
       ]
     },
@@ -4101,6 +4269,24 @@
           "name": "自慢の曲線美",
           "age": 15,
           "url": "https://altema.jp/kagemasu/chara/69"
+        },
+        {
+          "id": "bili:BV13FXCY7EoA",
+          "name": "平庸剑法",
+          "name_zh": "平庸剑法",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV13FXCY7EoA/"
+        },
+        {
+          "id": "bili:BV1A5oeYDEYL",
+          "name": "魔人化第二公主",
+          "name_zh": "魔人化第二公主",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1A5oeYDEYL/"
         }
       ],
       "relationships": [
@@ -4433,6 +4619,24 @@
           "name": "揺るがぬ決意",
           "age": 17,
           "url": "https://altema.jp/kagemasu/chara/121"
+        },
+        {
+          "id": "bili:BV1DWu2zRE6B",
+          "name": "魔人化附体者",
+          "name_zh": "魔人化附体者",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1DWu2zRE6B/"
+        },
+        {
+          "id": "bili:BV1aFXCY7EWQ",
+          "name": "存在左手的那股力量",
+          "name_zh": "存在左手的那股力量",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1aFXCY7EWQ/"
         }
       ]
     },
@@ -4674,6 +4878,17 @@
             }
           ]
         }
+      ],
+      "cards": [
+        {
+          "id": "bili:BV18T9jBcEth",
+          "name": "我们也想成为主角（联动同框）",
+          "name_zh": "我们也想成为主角（联动同框）",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV18T9jBcEth/"
+        }
       ]
     },
     {
@@ -4769,6 +4984,17 @@
               "url": "https://shadow-garden.jp/2nd/character/data/chara27.php"
             }
           ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "bili:BV18T9jBcEth",
+          "name": "我们也想成为主角（联动同框）",
+          "name_zh": "我们也想成为主角（联动同框）",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV18T9jBcEth/"
         }
       ]
     },
@@ -5030,7 +5256,8 @@
           "id": 99,
           "name": "伝説の金毛九尾",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/99"
+          "url": "https://altema.jp/kagemasu/chara/99",
+          "name_zh": "传说中的金毛九尾"
         },
         {
           "age_state": "empty",
@@ -5046,7 +5273,8 @@
           "id": 171,
           "name": "魔人化妖狐",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/171"
+          "url": "https://altema.jp/kagemasu/chara/171",
+          "name_zh": "魔人化妖狐"
         }
       ],
       "relationships": [
@@ -5299,6 +5527,24 @@
           "name": "真夏のトロピカルウィッチ",
           "age": null,
           "url": "https://altema.jp/kagemasu/chara/203"
+        },
+        {
+          "id": "bili:BV137oyYbEtQ",
+          "name": "游荡于月夜下",
+          "name_zh": "游荡于月夜下",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV137oyYbEtQ/"
+        },
+        {
+          "id": "bili:BV1HCZuYmEAh",
+          "name": "至高紫色光辉（联动同框）",
+          "name_zh": "至高紫色光辉（联动同框）",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1HCZuYmEAh/"
         }
       ]
     },
@@ -5402,7 +5648,8 @@
           "id": 92,
           "name": "紅き血の女王",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/92"
+          "url": "https://altema.jp/kagemasu/chara/92",
+          "name_zh": "鲜红噬血女王"
         },
         {
           "age_state": "empty",
@@ -5486,7 +5733,8 @@
           "id": 139,
           "name": "始まりの聖騎士",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/139"
+          "url": "https://altema.jp/kagemasu/chara/139",
+          "name_zh": "起始的圣骑士"
         },
         {
           "age_state": "empty",
@@ -5494,7 +5742,8 @@
           "id": 144,
           "name": "魔人化聖騎士",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/144"
+          "url": "https://altema.jp/kagemasu/chara/144",
+          "name_zh": "魔人化圣骑士"
         }
       ],
       "bio_extra_zh": "官网外典介绍：三英雄之一，现代被传为男性的精灵女性。感情表达贫乏、对一切都不上心；剑术出众，战斗上最被依赖。",
@@ -5586,7 +5835,8 @@
           "id": 181,
           "name": "救世の聖女",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/181"
+          "url": "https://altema.jp/kagemasu/chara/181",
+          "name_zh": "救世圣女"
         },
         {
           "age_state": "empty",
@@ -5594,7 +5844,8 @@
           "id": 187,
           "name": "魔人化圣女",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/187"
+          "url": "https://altema.jp/kagemasu/chara/187",
+          "name_zh": "魔人化圣女"
         }
       ],
       "bio_extra_zh": "官网外典介绍：三英雄之一，名字只在金豹族族长间流传的兽人女性。言行礼貌温和，比谁都担心同伴；外貌像泽塔，言行却完全不像。",
@@ -5673,7 +5924,17 @@
           "id": 216,
           "name": "不可逆の英雄",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/216"
+          "url": "https://altema.jp/kagemasu/chara/216",
+          "name_zh": "不可逆的英雄"
+        },
+        {
+          "id": "bili:BV1ke4b6dER6",
+          "name": "魔人化英雄",
+          "name_zh": "魔人化英雄",
+          "age": null,
+          "age_state": "unfetched",
+          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "url": "https://www.bilibili.com/video/BV1ke4b6dER6/"
         }
       ],
       "relationships": [
