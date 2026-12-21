@@ -4,6 +4,11 @@
 
 格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.0.0/)。每次升版本时在最上面新增一段带日期的版本记录即可。
 
+## [0.0.5] — 2026-12-21
+
+- 灾厄条目改按维护者核对：外典第 8 章是大家合力应战；暗影赶到后魔人化，使用 I AM CATASTROPHE ATOMIC，并特地留下机会，由芙蕾雅与阿尔法完成最后一击。
+- 外典中文译名统一为《献给凋零之影的镇魂歌》。
+
 ## [0.0.4] — 2026-12-21
 
 本版按维护者补充，补了 4 个无立绘简档，并加上关系跳转。译名多为暂译，细节待原作核对。
@@ -76,6 +81,7 @@
 
 - 资料仍很不完善，译名未统一，大量条目未经逐条对照原作；详见 [README.md](README.md)。
 
+[0.0.5]: https://github.com/minger-hsxz/shadow-garden-pages/commits/main
 [0.0.4]: https://github.com/minger-hsxz/shadow-garden-pages/commits/main
 [0.0.3]: https://github.com/minger-hsxz/shadow-garden-pages/commits/main
 [0.0.2]: https://github.com/minger-hsxz/shadow-garden-pages/commits/main
