@@ -544,12 +544,19 @@
           "people": [
             "aurora",
             "beatrix",
-            "irismid"
+            "irismid",
+            "elizabeth",
+            "annerose",
+            "goldy",
+            "quinton"
           ],
           "notes": {
             "aurora": "圣域，被暗影召唤出后击败",
             "beatrix": "武心祭，被碾压式击败",
-            "irismid": "武心祭，被碾压式击败"
+            "irismid": "武心祭，被碾压式击败",
+            "annerose": "武心祭，未击杀",
+            "goldy": "武心祭，未击杀（不败金龙）",
+            "quinton": "武心祭，未击杀（独眼龙）"
           }
         }
       ]
@@ -5577,6 +5584,15 @@
           "age": 21,
           "url": "https://altema.jp/kagemasu/chara/87"
         }
+      ],
+      "relationships": [
+        {
+          "label": "击败者",
+          "people": [
+            "shadow"
+          ],
+          "note": "武心祭，未击杀"
+        }
       ]
     },
     {
@@ -5851,7 +5867,15 @@
           "url": "https://altema.jp/kagemasu/chara/117"
         }
       ],
-      "bio_extra_zh": "官网外典介绍：人称「血之女王」的吸血鬼始祖，建立了人与吸血鬼共存的国家帕基尔纳，本是心地温柔的君主，却被「赤月」的吸血冲动逼到暴走。外典第 5 章里，阿尔法等人与近侍梅莉合力阻止她。"
+      "bio_extra_zh": "官网外典介绍：人称「血之女王」的吸血鬼始祖，建立了人与吸血鬼共存的国家帕基尔纳，本是心地温柔的君主，却被「赤月」的吸血冲动逼到暴走。外典第 5 章里，阿尔法等人与近侍梅莉合力阻止她。",
+      "relationships": [
+        {
+          "label": "击败者",
+          "people": [
+            "shadow"
+          ]
+        }
+      ]
     },
     {
       "id": "ollivier",
@@ -7154,6 +7178,15 @@
             }
           ]
         }
+      ],
+      "relationships": [
+        {
+          "label": "击败者",
+          "people": [
+            "shadow"
+          ],
+          "note": "武心祭，未击杀"
+        }
       ]
     },
     {
@@ -7230,6 +7263,15 @@
               "url": "https://shadow-garden.jp/2nd/character/data/chara24.php"
             }
           ]
+        }
+      ],
+      "relationships": [
+        {
+          "label": "击败者",
+          "people": [
+            "shadow"
+          ],
+          "note": "武心祭，未击杀"
         }
       ]
     },
