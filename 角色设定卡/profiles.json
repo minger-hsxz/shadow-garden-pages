@@ -132,19 +132,8 @@
         {
           "label": "治疗过",
           "people": [
-            "victoria"
-          ],
-          "note": "动画：婚闹篇，治疗好 559 号，由她斩杀关德伊"
-        },
-        {
-          "label": "治疗过",
-          "people": [
-            "rose"
-          ]
-        },
-        {
-          "label": "治疗过（七影全员）",
-          "people": [
+            "victoria",
+            "rose",
             "alpha",
             "beta",
             "camma",
@@ -153,7 +142,7 @@
             "zeta",
             "eta"
           ],
-          "note": "七影成员均为被暗影治好的凭依者"
+          "note": "维多利亚：动画婚闹篇，治疗好 559 号，由她斩杀关德伊；七影全员：均为被暗影治好的凭依者"
         }
       ],
       "search_terms": [
@@ -2242,6 +2231,13 @@
           "people": [
             "shadow"
           ]
+        },
+        {
+          "label": "治疗过",
+          "people": [
+            "nina"
+          ],
+          "note": "借助伊塔的古遗物／魔道具"
         }
       ],
       "anime_bios": [
@@ -2512,6 +2508,13 @@
           "people": [
             "shadow"
           ]
+        },
+        {
+          "label": "其古遗物／魔道具用于治疗",
+          "people": [
+            "nina"
+          ],
+          "note": "由泽塔使用"
         }
       ],
       "anime_bios": [
@@ -8881,6 +8884,19 @@
           "label": "监视对象／朋友",
           "people": [
             "clare"
+          ]
+        },
+        {
+          "label": "治疗者",
+          "people": [
+            "zeta"
+          ],
+          "note": "借助伊塔的古遗物／魔道具"
+        },
+        {
+          "label": "治疗所用道具的提供者",
+          "people": [
+            "eta"
           ]
         }
       ],
