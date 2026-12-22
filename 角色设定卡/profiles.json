@@ -135,6 +135,25 @@
             "victoria"
           ],
           "note": "动画：婚闹篇，治疗好 559 号，由她斩杀关德伊"
+        },
+        {
+          "label": "治疗过",
+          "people": [
+            "rose"
+          ]
+        },
+        {
+          "label": "治疗过（七影全员）",
+          "people": [
+            "alpha",
+            "beta",
+            "camma",
+            "delta",
+            "epsilon",
+            "zeta",
+            "eta"
+          ],
+          "note": "七影成员均为被暗影治好的凭依者"
         }
       ],
       "search_terms": [
@@ -708,6 +727,12 @@
             "ragitta"
           ],
           "note": "特莱松城寨，阿尔法版 I AM ATOMIC"
+        },
+        {
+          "label": "治疗者",
+          "people": [
+            "shadow"
+          ]
         }
       ],
       "public_name": "阿尔弗雷德（第七卷·樱之骑士）",
@@ -1036,6 +1061,12 @@
             "gekitsuyon"
           ],
           "note": "某次轮回中以魔人化形态，与魔人化伊普西龙一同击杀"
+        },
+        {
+          "label": "治疗者",
+          "people": [
+            "shadow"
+          ]
         }
       ],
       "search_terms": [
@@ -1319,6 +1350,12 @@
             "luna-fake"
           ],
           "note": "真正的露娜是商会原会长；中间由女员工假扮（露娜（伪）），CC 13 起由伽马以露娜身份接手"
+        },
+        {
+          "label": "治疗者",
+          "people": [
+            "shadow"
+          ]
         }
       ],
       "anime_bios": [
@@ -1559,6 +1596,12 @@
             "mundane"
           ],
           "note": "《七影列传》中击杀本尊吉米那·塞涅"
+        },
+        {
+          "label": "治疗者",
+          "people": [
+            "shadow"
+          ]
         }
       ],
       "anime_bios": [
@@ -1879,6 +1922,12 @@
             "venom"
           ],
           "note": "女神的考验后、进入圣域前，维诺姆偷袭失败"
+        },
+        {
+          "label": "治疗者",
+          "people": [
+            "shadow"
+          ]
         }
       ],
       "search_terms": [
@@ -2187,6 +2236,12 @@
             "jean-named"
           ],
           "note": "学园右臂复活线，因其企图绑架克莱尔"
+        },
+        {
+          "label": "治疗者",
+          "people": [
+            "shadow"
+          ]
         }
       ],
       "anime_bios": [
@@ -2450,6 +2505,12 @@
           "label": "唤醒并交战的魔王",
           "people": [
             "nidhogg"
+          ]
+        },
+        {
+          "label": "治疗者",
+          "people": [
+            "shadow"
           ]
         }
       ],
@@ -4177,6 +4238,12 @@
           "label": "母亲",
           "people": [
             "reina"
+          ]
+        },
+        {
+          "label": "治疗者",
+          "people": [
+            "shadow"
           ]
         }
       ],
