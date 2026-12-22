@@ -68,8 +68,8 @@ window.vol7Factions = [
   {
     id: "ototo",
     name: "王族／王弟派",
-    accent: "#d4b15a",
-    crestNote: "冠翼纹章 · 漫画原有，GPT 彩色化",
+    accent: "#b48ae6",
+    crestNote: "冠翼纹章 · 漫画原有，GPT 彩色化，后改紫色以区别荒野四天王",
     summary: "兄安诺里昂、弟奥托特里昂、贝阿朵莉丝同出王族线；萨基沙为骑士，塞康达利为前骑士。",
     nodes: [
       {"name":"未知","role":"上代","pos":[3,0]},
