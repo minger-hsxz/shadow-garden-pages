@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>物品图鉴 | 影实资料</title>
+<link rel="stylesheet" href="../影实界面.css">
+<style>
+small{color:var(--accent);border:1px solid currentColor;border-radius:20px;padding:4px 12px}
+.search{display:flex;align-items:center;gap:18px;margin:28px 0 20px}
+input{flex:1;min-width:0;max-width:560px;padding:12px 16px;background:var(--well);border:1px solid var(--line);border-radius:12px;color:inherit;font:inherit}
+#items{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:18px;margin-bottom:36px}
+.card{border:1px solid var(--line);border-radius:16px;background:var(--panel);overflow:hidden;text-decoration:none;color:var(--fg)}
+.card:hover{border-color:var(--purple)}
+img{display:block;width:100%;height:210px;object-fit:cover}
+.info{padding:18px}
+span,footer,p{color:var(--muted);font-size:14px}
+strong{float:right;color:var(--purple);font-weight:normal}
+h2{margin:6px 0}
+</style>
+<body class="page">
+<header class="mast"><div><a href="../../index.html">← 影实资料</a><h1>物品图鉴</h1></div><small>Beta 测试</small></header>
+<main>
+<div class="search"><input type="search" id="search" aria-label="搜索物品" placeholder="搜索物品名称、类别或英文名"><span id="count" role="status"></span></div>
+<div id="items"></div>
+<template id="card"><a class="card"><img alt=""><div class="info"><strong>查看 3D →</strong><span></span><h2></h2><p></p></div></a></template>
+</main>
+<footer>同人及通用素材，作者与授权见各模型信息</footer>
+<script src="items.js"></script>
+<script>
+const search = get("search");
+search.value = params.get("q") || "";
+function filterItems() {
+  const q = search.value.trim().toLowerCase();
+  const matches = MODELS.filter(m => [m.name,m.category,m.label,m.keywords].join(" ").toLowerCase().includes(q));
+  get("count").textContent = matches.length + " 件物品";
+  get("items").replaceChildren();
+  if (!matches.length) get("items").textContent = "没有匹配的物品，请换个关键词。";
+  for (const m of matches) {
+    const card = get("card").content.firstElementChild.cloneNode(true);
+    const query = new URLSearchParams({id:m.id});
+    if (q) query.set("q",search.value);
+    card.href = "viewer.html?" + query;
+    card.querySelector("img").src = m.poster;
+    card.querySelector("span").textContent = m.category;
+    card.querySelector("h2").textContent = m.name;
+    card.querySelector("p").textContent = m.intro;
+    get("items").append(card);
+  }
+}
+search.oninput = filterItems;
+window.addEventListener("pageshow",filterItems);
+filterItems();
+</script>
+</body>
+</html>

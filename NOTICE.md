@@ -11,6 +11,12 @@
 
 **均非本仓库作者原创**，收录目的仅为粉丝向资料对照与离线查阅。禁止将其用于商业再分发或冒充官方资料。
 
+3D 物品图鉴（`可视化/3D模型/`，Beta）目前只收可再分发的模型，不含游戏或动画的官方 3D 资源。现收录：
+
+- 暗影之剑：同人模型，作者 MasterKGH（[MakerWorld](https://makerworld.com/zh/models/794539-shadow-s-sword#profileId-733480)），CC0；网页展示用的深色金属材质为本仓库所加。
+- 撬棍：作者 Alexander Otterbeck（[Poly Haven](https://polyhaven.com/a/crowbar_01)），CC0；仅用于演示 3D 浏览功能，与动画中的撬棍造型不同。
+- 3D 查看器使用 `<model-viewer>`（`可视化/3D模型/vendor/`），其许可见同目录 `LICENSE`。
+
 `assets/readme/` 与页签图标（`assets/favicon-*`）中的插图来自维护者本地「杂项」，为影实主题装饰变体（**大肥鱼**、GPT 娘等），**不是**影实官方立绘，仅用于 README 与站点非商业展示。这些图用的是 **Q 版二头身** 造型，直接参考 B 站 UP **这个刀子真甜** 的 Q 版大肥鱼与 Q 版 GPT 小龙娘，不是 ZipZipPipe 的正常比例立绘。
 
 该 UP 在视频简介中写明「Q版角色为本人二创。女仆原版形象来源@ZipZipPipe 和@上善无形。」（[BV1v4k4zZE2U](https://www.bilibili.com/video/BV1v4k4zZE2U/)）；Q 版小龙娘视频亦注明女仆和龙女形象来源于 ZipZipPipe（[BV1EvKK6NEoi](https://www.bilibili.com/video/BV1EvKK6NEoi/)）。

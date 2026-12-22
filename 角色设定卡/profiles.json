@@ -137,112 +137,11 @@
           "note": "手游《七影列传》"
         },
         {
-          "label": "击杀的魔王",
-          "people": [
-            "nidhogg",
-            "ragnarok"
-          ]
-        },
-        {
-          "label": "地球篇：击杀的魔兽",
-          "people": [
-            "brutor"
-          ]
-        },
-        {
-          "label": "击杀的融合体",
-          "people": [
-            "mordred-ragnarok"
-          ],
-          "note": "莫德雷德吞食拉纳洛克后的形态；手游称超究极魔王莫德雷德"
-        },
-        {
-          "label": "外典：合力击杀",
-          "people": [
-            "calamity"
-          ],
-          "note": "外典《献给凋零之影的镇魂歌》第 8 章；魔人化后使用 I AM CATASTROPHE ATOMIC，把最后一击留给芙蕾雅与阿尔法"
-        },
-        {
           "label": "治疗过",
           "people": [
             "victoria"
           ],
           "note": "动画：婚闹篇，治疗好 559 号，由她斩杀关德伊"
-        },
-        {
-          "label": "击杀的圆桌骑士",
-          "people": [
-            "sergei",
-            "ruslan",
-            "fenrir"
-          ],
-          "note": "谢尔盖：CC 13，RISING ATOMIC；卢斯兰：以「瘦骑士」身份行动，见其与瘦骑士档案；芬里尔：CC 16 卷五项圈事件"
-        },
-        {
-          "label": "击杀的教团干部",
-          "people": [
-            "nelson",
-            "zenon",
-            "olba",
-            "willow"
-          ],
-          "note": "尼尔森：CC 15 圣域；杰诺·古利菲：王都地下研究设施；奥尔巴：救出被绑架的克莱尔时；细柳（学园司书长）：CC 16 卷五"
-        },
-        {
-          "label": "击杀的具名之子／学园内应",
-          "people": [
-            "black-spider",
-            "isaac"
-          ],
-          "note": "暗蜘蛛被当作「小偷」斩杀；艾萨克为教堂线中参与献祭计划的同班生"
-        },
-        {
-          "label": "击杀的兽神",
-          "people": [
-            "elva"
-          ],
-          "note": "吉祥族村落，ARCHETYPE ATOMIC"
-        },
-        {
-          "label": "击杀的商会／地下势力人物",
-          "people": [
-            "gettan",
-            "crimson"
-          ],
-          "note": "月丹：假钞篇，再次挽救雪姬；克里姆森：红月之夜（无法都市红塔）"
-        },
-        {
-          "label": "以「开膛手杰克」身份击杀：十三之夜剑",
-          "people": [
-            "gode",
-            "graham",
-            "kusaya",
-            "haushold",
-            "shinobi",
-            "jade",
-            "batra",
-            "oshoku-white",
-            "brad"
-          ],
-          "note": "按死亡顺序：歌德·莫诺（黑桃A）→ 格雷翰、库萨亚（隐秘房间）→ 欧亚诺·博、希诺比、杰德（霍普家别墅周边）→ 怀特宅邸地下斗技场七人（含巴特拉、怀特、达库艾肯，另 4 人未具名）。十三之夜剑共 13 人，全灭；汉化文本里具名 9 人"
-        },
-        {
-          "label": "以「开膛手杰克」身份击杀：夜剑的随从／雇佣刺客",
-          "people": [
-            "dunder",
-            "sword-demon"
-          ],
-          "note": "德库诺·博随父亲同死；剑鬼为白虎流出身的雇佣武艺者；此外还有被瞬杀的魔剑士刺客与斗技场里被击败的魔剑士，不入表"
-        },
-        {
-          "label": "击败（未击杀）",
-          "people": [
-            "aurora",
-            "beatrix",
-            "irismid"
-          ],
-          "note": "奥罗拉：圣域，被暗影召唤出后击败；贝阿特丽克斯与爱丽丝：武心祭，被暗影碾压式击败"
         }
       ],
       "search_terms": [
@@ -546,6 +445,112 @@
           "age_state": "unfetched",
           "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
           "url": "https://www.bilibili.com/video/BV1LHsiz3EuA/"
+        }
+      ],
+      "kill_groups": [
+        {
+          "label": "魔王与魔兽",
+          "people": [
+            "nidhogg",
+            "ragnarok",
+            "mordred-ragnarok",
+            "elva",
+            "brutor",
+            "calamity"
+          ],
+          "notes": {
+            "mordred-ragnarok": "莫德雷德吞食拉纳洛克后的融合形态；手游称超究极魔王莫德雷德",
+            "elva": "兽神；吉祥族村落，ARCHETYPE ATOMIC",
+            "brutor": "地球篇",
+            "calamity": "外典《献给凋零之影的镇魂歌》第 8 章；魔人化后使用 I AM CATASTROPHE ATOMIC，把最后一击留给芙蕾雅与阿尔法（合力击杀）"
+          }
+        },
+        {
+          "label": "圆桌骑士",
+          "people": [
+            "sergei",
+            "ruslan",
+            "fenrir"
+          ],
+          "notes": {
+            "sergei": "CC 13，RISING ATOMIC",
+            "ruslan": "以「瘦骑士」身份行动，见其与瘦骑士档案",
+            "fenrir": "CC 16 卷五项圈事件"
+          }
+        },
+        {
+          "label": "教团干部",
+          "people": [
+            "nelson",
+            "zenon",
+            "olba",
+            "willow"
+          ],
+          "notes": {
+            "nelson": "CC 15 圣域",
+            "zenon": "王都地下研究设施",
+            "olba": "救出被绑架的克莱尔时",
+            "willow": "学园司书长；CC 16 卷五"
+          }
+        },
+        {
+          "label": "具名之子／学园内应",
+          "people": [
+            "black-spider",
+            "isaac"
+          ],
+          "notes": {
+            "black-spider": "被当作「小偷」斩杀",
+            "isaac": "教堂线中参与献祭计划的同班生"
+          }
+        },
+        {
+          "label": "商会／地下势力",
+          "people": [
+            "gettan",
+            "crimson"
+          ],
+          "notes": {
+            "gettan": "假钞篇，再次挽救雪姬",
+            "crimson": "红月之夜（无法都市红塔）"
+          }
+        },
+        {
+          "label": "十三之夜剑（开膛手杰克）",
+          "people": [
+            "gode",
+            "graham",
+            "kusaya",
+            "haushold",
+            "shinobi",
+            "jade",
+            "batra",
+            "oshoku-white",
+            "brad",
+            "dunder",
+            "sword-demon"
+          ],
+          "note": "共 13 人全灭，译文具名 9 人，另 4 人未具名。死亡顺序：歌德·莫诺（黑桃A）→ 格雷翰、库萨亚（隐秘房间）→ 欧亚诺·博、希诺比、杰德（霍普家别墅周边）→ 怀特宅邸地下斗技场七人（含巴特拉、怀特、达库艾肯）。德库诺·博（随父同死）与剑鬼（白虎流雇佣武艺者）不属十三人。",
+          "notes": {
+            "dunder": "随父同死，非夜剑成员",
+            "sword-demon": "夜剑雇佣的白虎流武艺者",
+            "brad": "夜剑首领；斗技场最后一个死，黑桃K",
+            "gode": "夜剑末席；第一个死，黑桃A"
+          }
+        },
+        {
+          "label": "击败（未击杀）",
+          "dim": true,
+          "people": [
+            "aurora",
+            "beatrix",
+            "irismid"
+          ],
+          "notes": {
+            "aurora": "圣域，被暗影召唤出后击败",
+            "beatrix": "武心祭，被碾压式击败",
+            "irismid": "武心祭，被碾压式击败"
+          }
         }
       ]
     },
