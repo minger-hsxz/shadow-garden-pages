@@ -38,7 +38,7 @@ window.begartaSevenSwords = {
       profile_id: "annerose",
       icon: "../../角色设定卡/assets/mog/annerose-icon.webp",
       summary:
-        "放弃原有地位后四处修行，曾赴米德加尔王都参加武神祭。"
+        "放弃原有地位后四处修行，曾赴米德加尔王都参加武心祭。"
     },
     hikaye: {
       id: "hikaye",
