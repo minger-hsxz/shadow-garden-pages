@@ -162,6 +162,66 @@
             "calamity"
           ],
           "note": "外典《献给凋零之影的镇魂歌》第 8 章；魔人化后使用 I AM CATASTROPHE ATOMIC，把最后一击留给芙蕾雅与阿尔法"
+        },
+        {
+          "label": "击杀的圆桌骑士",
+          "people": [
+            "sergei",
+            "ruslan",
+            "fenrir"
+          ],
+          "note": "谢尔盖：CC 13，RISING ATOMIC；卢斯兰：以「瘦骑士」身份行动，见其与瘦骑士档案；芬里尔：CC 16 卷五项圈事件"
+        },
+        {
+          "label": "击杀的教团干部",
+          "people": [
+            "nelson",
+            "zenon",
+            "olba",
+            "willow"
+          ],
+          "note": "尼尔森：CC 15 圣域；杰诺·古利菲：王都地下研究设施；奥尔巴：救出被绑架的克莱尔时；细柳（学园司书长）：CC 16 卷五"
+        },
+        {
+          "label": "击杀的具名之子／学园内应",
+          "people": [
+            "black-spider",
+            "isaac"
+          ],
+          "note": "暗蜘蛛被当作「小偷」斩杀；艾萨克为教堂线中参与献祭计划的同班生"
+        },
+        {
+          "label": "击杀的兽神",
+          "people": [
+            "elva"
+          ],
+          "note": "吉祥族村落，ARCHETYPE ATOMIC"
+        },
+        {
+          "label": "击杀的商会／地下势力人物",
+          "people": [
+            "gettan",
+            "crimson"
+          ],
+          "note": "月丹：假钞篇，再次挽救雪姬；克里姆森：红月之夜（无法都市红塔）"
+        },
+        {
+          "label": "以「开膛手杰克」身份击杀",
+          "people": [
+            "brad",
+            "haushold",
+            "dunder"
+          ],
+          "note": "十三之夜剑成员；普拉德于怀特宅邸地下斗技场被扑克牌刺杀，博父子在霍普家别墅被斩杀"
+        },
+        {
+          "label": "击败（未击杀）",
+          "people": [
+            "aurora",
+            "beatrix",
+            "irismid"
+          ],
+          "note": "奥罗拉：圣域，被暗影召唤出后击败；贝阿特丽克斯与爱丽丝：武心祭，被暗影碾压式击败"
         }
       ],
       "search_terms": [
@@ -1215,6 +1275,13 @@
             "eta"
           ],
           "note": "伊塔常向伽马申请研究经费"
+        },
+        {
+          "label": "露娜名号的前任",
+          "people": [
+            "luna"
+          ],
+          "note": "真正的露娜是商会原会长；中间经女员工假扮，CC 13 起由伽马以露娜身份接手"
         }
       ],
       "anime_bios": [
@@ -4468,6 +4535,13 @@
           "people": [
             "klaus"
           ]
+        },
+        {
+          "label": "击败者",
+          "people": [
+            "shadow"
+          ],
+          "note": "武心祭，未击杀"
         }
       ]
     },
@@ -5148,6 +5222,13 @@
           "people": [
             "shinji"
           ]
+        },
+        {
+          "label": "击败者",
+          "people": [
+            "shadow"
+          ],
+          "note": "武心祭，未击杀"
         }
       ]
     },
@@ -5584,6 +5665,15 @@
           "age_state": "unfetched",
           "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
           "url": "https://www.bilibili.com/video/BV1HCZuYmEAh/"
+        }
+      ],
+      "relationships": [
+        {
+          "label": "击败者",
+          "people": [
+            "shadow"
+          ],
+          "note": "圣域，未击杀"
         }
       ]
     },
@@ -6482,6 +6572,13 @@
           "people": [
             "millia"
           ]
+        },
+        {
+          "label": "击杀者",
+          "people": [
+            "shadow"
+          ],
+          "note": "救出克莱尔时"
         }
       ]
     },
@@ -6526,6 +6623,15 @@
               "url": "https://shadow-garden.jp/1st/character/chara16.php"
             }
           ]
+        }
+      ],
+      "relationships": [
+        {
+          "label": "击杀者",
+          "people": [
+            "shadow"
+          ],
+          "note": "王都地下研究设施"
         }
       ]
     },
@@ -6667,6 +6773,12 @@
           "people": [
             "shelly"
           ]
+        },
+        {
+          "label": "击杀者",
+          "people": [
+            "shadow"
+          ]
         }
       ]
     },
@@ -6723,6 +6835,12 @@
           "label": "本体",
           "people": [
             "ruslan"
+          ]
+        },
+        {
+          "label": "击杀者",
+          "people": [
+            "shadow"
           ]
         }
       ]
@@ -6798,6 +6916,15 @@
               "url": "https://shadow-garden.jp/1st/character/chara25.php"
             }
           ]
+        }
+      ],
+      "relationships": [
+        {
+          "label": "击杀者",
+          "people": [
+            "shadow"
+          ],
+          "note": "CC 15 圣域"
         }
       ]
     },
@@ -7304,6 +7431,15 @@
             }
           ]
         }
+      ],
+      "relationships": [
+        {
+          "label": "击杀者",
+          "people": [
+            "shadow"
+          ],
+          "note": "红月之夜"
+        }
       ]
     },
     {
@@ -7413,6 +7549,13 @@
           "people": [
             "yukime"
           ]
+        },
+        {
+          "label": "击杀者",
+          "people": [
+            "shadow"
+          ],
+          "note": "假钞篇"
         }
       ]
     },
