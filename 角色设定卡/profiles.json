@@ -130,13 +130,6 @@
           ]
         },
         {
-          "label": "击败并结盟的龙",
-          "people": [
-            "mist-dragon"
-          ],
-          "note": "手游《七影列传》"
-        },
-        {
           "label": "治疗过",
           "people": [
             "victoria"
@@ -548,7 +541,8 @@
             "elizabeth",
             "annerose",
             "goldy",
-            "quinton"
+            "quinton",
+            "mist-dragon"
           ],
           "notes": {
             "aurora": "圣域，被暗影召唤出后击败",
@@ -557,7 +551,8 @@
             "annerose": "武心祭，未击杀",
             "goldy": "武心祭，未击杀（不败金龙）",
             "quinton": "武心祭，未击杀（独眼龙）",
-            "elizabeth": "血月事件，未击杀"
+            "elizabeth": "血月事件，未击杀",
+            "mist-dragon": "手游《七影列传》（结盟）"
           }
         }
       ]
