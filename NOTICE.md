@@ -13,6 +13,7 @@
 
 3D 物品图鉴（`可视化/3D模型/`，Beta）目前只收可再分发的模型，不含游戏或动画的官方 3D 资源。现收录：
 
+- 暗影的衣角：559 生日彩蛋，使用 Python 生成的史莱姆长袍局部同人模型，建模脚本见 [build.py](可视化/3D模型/assets/shadow_hem/build.py)。
 - 暗影之剑：同人模型，作者 MasterKGH（[MakerWorld](https://makerworld.com/zh/models/794539-shadow-s-sword#profileId-733480)），CC0；网页展示用的深色金属材质为本仓库所加。
 - 撬棍：作者 Alexander Otterbeck（[Poly Haven](https://polyhaven.com/a/crowbar_01)），CC0；仅用于演示 3D 浏览功能，与动画中的撬棍造型不同。
 - 3D 查看器使用 `<model-viewer>`（`可视化/3D模型/vendor/`），其许可见同目录 `LICENSE`。
