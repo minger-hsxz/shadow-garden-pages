@@ -62,6 +62,7 @@ function show(model) {
   get("source").href = model.source;
   get("source").textContent = model.label || model.source;
   const viewer = get("viewer");
+  if (model.exposure != null) viewer.setAttribute("exposure", model.exposure);
   viewer.setAttribute("poster",model.poster);
   viewer.setAttribute("alt",model.name);
   viewer.style.backgroundImage = "url(" + model.poster + ")";
