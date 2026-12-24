@@ -2260,6 +2260,157 @@
           "note": "CC 13，股份与土地全权转让；此后伽马以露娜身份领导三越商会"
         }
       ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Leaf One",
+        "Kazuha",
+        "かずは"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据作品提及整理的简档，仅供检索。日文读音据公开维基，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "leaf-one",
+      "name_zh": "一叶",
+      "name_jp": "一葉（かずは）",
+      "affiliation": "加塔商会 · 四叶",
+      "bio_zh": "「四叶」的头领，高强魔剑士。与二叶、三叶一同入侵三越商会，负责单独回收机密文件。小说和动画中，伽马把刀扔了出去，杀死一叶。",
+      "relationships": [
+        {
+          "label": "同僚",
+          "people": [
+            "leaf-two",
+            "leaf-three",
+            "zabra"
+          ],
+          "note": "同属「四叶」"
+        },
+        {
+          "label": "上司",
+          "people": [
+            "garter"
+          ]
+        },
+        {
+          "label": "对手",
+          "people": [
+            "camma"
+          ]
+        },
+        {
+          "label": "击杀者",
+          "people": [
+            "camma"
+          ],
+          "note": "小说和动画：伽马把刀扔了出去"
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Leaf Two",
+        "Futaba",
+        "ふたば"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据作品提及整理的简档，仅供检索。日文读音据公开维基，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "leaf-two",
+      "name_zh": "二叶",
+      "name_jp": "二葉（ふたば）",
+      "affiliation": "加塔商会 · 四叶",
+      "bio_zh": "「四叶」成员。入侵三越商会时，带同复数部下展开破坏工作。文库版小说中由纽击杀。动画版由凯与欧米伽分别击杀二叶、三叶之一，二叶具体死于谁手待核查。",
+      "relationships": [
+        {
+          "label": "同僚",
+          "people": [
+            "leaf-one",
+            "leaf-three",
+            "zabra"
+          ],
+          "note": "同属「四叶」；一叶为头领"
+        },
+        {
+          "label": "上司",
+          "people": [
+            "garter"
+          ]
+        },
+        {
+          "label": "击杀者",
+          "people": [
+            "nu"
+          ],
+          "note": "文库版小说"
+        },
+        {
+          "label": "动画击杀者（待核查）",
+          "people": [
+            "kai",
+            "omega"
+          ],
+          "note": "动画版由凯与欧米伽分别击杀二叶、三叶之一；对应待核查"
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Leaf Three",
+        "Mitsuha",
+        "みつは"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据作品提及整理的简档，仅供检索。日文读音据公开维基，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "leaf-three",
+      "name_zh": "三叶",
+      "name_jp": "三葉（みつは）",
+      "affiliation": "加塔商会 · 四叶",
+      "bio_zh": "「四叶」成员。入侵三越商会时，负责掠夺与诱拐重要人物。文库版小说中由纽击杀。动画版由凯与欧米伽分别击杀二叶、三叶之一，三叶具体死于谁手待核查。",
+      "relationships": [
+        {
+          "label": "同僚",
+          "people": [
+            "leaf-one",
+            "leaf-two",
+            "zabra"
+          ],
+          "note": "同属「四叶」；一叶为头领"
+        },
+        {
+          "label": "上司",
+          "people": [
+            "garter"
+          ]
+        },
+        {
+          "label": "击杀者",
+          "people": [
+            "nu"
+          ],
+          "note": "文库版小说"
+        },
+        {
+          "label": "动画击杀者（待核查）",
+          "people": [
+            "kai",
+            "omega"
+          ],
+          "note": "动画版由凯与欧米伽分别击杀二叶、三叶之一；对应待核查"
+        }
+      ]
     }
   ]
 }
