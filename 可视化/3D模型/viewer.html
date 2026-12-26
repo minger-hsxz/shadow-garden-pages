@@ -33,6 +33,11 @@ small{white-space:nowrap}
 #pieces a:hover,#pieces a[aria-current]{background:var(--purple);color:white}
 #pieces a:first-child{grid-column:1/-1}
 #pieces span{display:block;color:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.tag,.tag-note{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:12px;line-height:1.6;text-decoration:none}
+.tag{color:var(--accent);background:var(--well)}
+.tag:hover{border-color:var(--purple);color:var(--fg)}
+.tag-note{color:var(--muted)}
 </style>
 <body class="page">
 <header class="mast"><div><a href="index.html" id="back">← 物品图鉴</a><h1 id="title">3D 查看</h1></div><small>Beta 测试</small></header>
@@ -48,6 +53,7 @@ small{white-space:nowrap}
 </section>
 <aside><h2>物品说明</h2>
 <p id="intro"></p>
+<div class="tags" id="tags" hidden></div>
 <dl><dt>模型作者</dt><dd id="author"></dd><dt>授权</dt><dd id="license"></dd><dt>来源</dt><dd><a id="source" target="_blank" rel="noopener"></a></dd></dl>
 </aside></main>
 <footer>同人及通用素材，作者与授权见各模型信息。提醒：目前建模精细程度还不太够，光泽度还原也不够理想，且带有推测性质。</footer>
@@ -137,42 +143,50 @@ function selectChessPart(set) {
     light4:"参照画面左上角的白棋，头发从两侧垂下，露出脸部，未刻画五官。"
   };
   return {...set, background:part.mesh.startsWith("dark") ? MODELS.find(m=>m.id==="shadow_sword").background : undefined, rear:["dark1","dark2"].includes(part.mesh), intro:notes[part.mesh] || part.name+" · 拖动旋转查看细节。", poster:null, name:set.name+" · "+part.name, file, source:file,
+          tags:part.id==="board" ? set.tags : (pieceTags[part.mesh] || []), tag_note:part.id==="board" ? set.tag_note : undefined,
           label:"下载当前组件（GLB）", elevation:part.id==="board" ? 42 : 73};
 }
 function show(model) {
   document.title = model.name + " · 物品图鉴";
   for (const key of ["intro","author","license"]) get(key).textContent = model[key];
+  fillTags(get("tags"), model);
   get("title").textContent = model.name;
   get("source").href = model.source;
   get("source").textContent = model.label || model.source;
   const viewer = get("viewer");
   if (model.exposure != null) viewer.setAttribute("exposure", model.exposure);
   if (model.poster) viewer.setAttribute("poster",model.poster);
-  viewer.setAttribute("alt",model.name);
+  viewer.setAttribute("alt",model.alternate ? "钢铁"+model.name : model.name);
   if (model.poster) viewer.style.backgroundImage = "url(" + model.poster + ")";
   if (model.poster) viewer.style.backgroundSize = "auto 100%";
   if (model.poster) viewer.style.backgroundPosition = "center";
   if (model.poster) viewer.style.backgroundRepeat = "no-repeat";
-  let lidClosed=false, watchPhase=0;
-  if (model.id==="watch") {
-    const states = document.createElement("div");
+  const watch=model.id==="watch";
+  let states, lidClosed=false, watchPhase=0;
+  if (watch || model.alternate) {
+    states = document.createElement("div");
     states.className="controls";
     viewer.before(states);
     for (const active of [false,true]) {
       const button = document.createElement("button");
-      button.textContent = active ? "激活" : "正常";
+      button.textContent = watch ? (active ? "激活" : "正常") : (active ? "史莱姆" : "钢铁");
       button.setAttribute("aria-pressed",String(!active));
       button.onclick = async () => {
         if (button.getAttribute("aria-pressed")==="true") return;
-        const file = active ? "assets/watch/active.glb" : model.file;
+        const form = !active ? model : watch
+          ? {...model,file:"assets/watch/active.glb",label:"下载激活态（GLB）"}
+          : model.alternate;
         controls.forEach(b=>b.disabled=true);
         try {
-          watchPhase=(1-viewer.currentTime/viewer.duration)%1;
-          await setSource(file);
+          if (watch) watchPhase=(1-viewer.currentTime/viewer.duration)%1;
+          await setSource(form.file);
           for (const b of states.querySelectorAll("[aria-pressed]")) b.setAttribute("aria-pressed",String(b===button));
-          get("source").href=file;
-          get("source").textContent=active ? "下载激活态（GLB）" : model.label;
-          viewer.style.background=active ? "radial-gradient(ellipse,#902245,#231523 78%)" : "";
+          get("source").href=form.file;
+          get("intro").textContent=form.intro;
+          if (!watch) fillTags(get("tags"), form.tags ? form : model);
+          if (!watch) viewer.setAttribute("alt",button.textContent+model.name);
+          get("source").textContent=form.label;
+          if (watch) viewer.style.background=active ? "radial-gradient(ellipse,#902245,#231523 78%)" : "";
         } catch(error) {
           get("hint").textContent=error.message;
           controls.forEach(b=>b.disabled=false);
@@ -180,6 +194,8 @@ function show(model) {
       };
       states.append(button);
     }
+  }
+  if (watch) {
     const lid=document.createElement("button");
     lid.textContent="合上表盖";
     lid.onclick=async()=>{
@@ -227,7 +243,7 @@ function show(model) {
   get("reset").onclick = () => view();
   document.querySelectorAll("[data-angle]").forEach(b => b.onclick = () => view(Number(b.dataset.angle)));
   viewer.addEventListener("load", async () => {
-    if (model.id==="watch") {
+    if (watch) {
       viewer.animationName=lidClosed?"Closed":"Open";
       await viewer.updateComplete;
       viewer.play();

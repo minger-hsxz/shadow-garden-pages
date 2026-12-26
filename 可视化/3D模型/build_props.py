@@ -89,6 +89,9 @@ def save(folder,key,colors,scale,center,angle=0):
             baseColorFactor=list((c/255)**2.2)+[1],roughnessFactor=.29 if metal else .42,metallicFactor=.62 if metal else .08))
         if key=='active' and i>=5:
             mat['emissiveFactor']=list((c/255)**2.2*.48)
+        if folder=="crowbar_01" and key=="steel":
+            mat.update(name="Steel")
+            mat["pbrMetallicRoughness"].update(metallicFactor=.96,roughnessFactor=.34)
         mats.append(mat)
     if parts:
         export_watch(key,root,mats,center)
@@ -132,6 +135,9 @@ for side in (-1,1):
     # Rotate both teeth around the short arm so the slot spans the Z axis.
     tooth=shapes[0][-1]
     tooth[:]= (tooth-[0,42,0]) @ [[1,0,0],[0,0,1],[0,-1,0]] + [0,42,0]
+original=shapes.copy()
+save('crowbar_01','steel',['b1bac4'],895,(36,274),-.94)
+shapes.update(original)
 save('crowbar_01','web',['383649'],895,(36,274),-.94)
 
 for active in (False,True):

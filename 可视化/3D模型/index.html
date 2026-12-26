@@ -9,37 +9,45 @@ small{color:var(--accent);border:1px solid currentColor;border-radius:20px;paddi
 .search{display:flex;align-items:center;gap:18px;margin:28px 0 20px}
 input{flex:1;min-width:0;max-width:560px;padding:12px 16px;background:var(--well);border:1px solid var(--line);border-radius:12px;color:inherit;font:inherit}
 .group{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:18px;margin-bottom:36px}
-.card{border:1px solid var(--line);border-radius:16px;background:var(--panel);overflow:hidden;text-decoration:none;color:var(--fg)}
+.card{display:block;border:1px solid var(--line);border-radius:16px;background:var(--panel);overflow:hidden;text-decoration:none;color:var(--fg)}
 .card:hover{border-color:var(--purple)}
+.card>a{display:block;color:inherit;text-decoration:none}
 img{display:block;width:100%;height:210px;object-fit:contain;background:#272534}
 .info{padding:18px}
 span,footer,p{color:var(--muted);font-size:14px}
 strong{float:right;color:var(--purple);font-weight:normal}
 h2{margin:6px 0}
 .notice{margin:18px 0 0;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--muted);font-size:14px;line-height:1.7}
+.tags{display:flex;flex-wrap:wrap;gap:6px;padding:0 18px 18px}
+.tag,.tag-note{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:12px;line-height:1.6;text-decoration:none}
+.tag{color:var(--accent);background:var(--well)}
+.tag:hover{border-color:var(--purple);color:var(--fg)}
+.tag-note{color:var(--muted)}
 </style>
 <body class="page">
 <header class="mast"><div><a href="../../index.html">← 影实资料</a><h1>物品图鉴</h1></div><small>Beta 测试</small></header>
 <main>
 <p class="notice">提醒：目前建模精细程度还不太够，光泽度还原也不够理想，且带有推测性质。</p>
-<div class="search"><input type="search" id="search" aria-label="搜索物品" placeholder="搜索物品名称、类别或英文名"><span id="count" role="status"></span></div>
+<div class="search"><input type="search" id="search" aria-label="搜索物品" placeholder="搜索物品名称、类别、标签或英文名"><span id="count" role="status"></span></div>
 <div id="items"></div>
-<template id="card"><a class="card"><img alt=""><div class="info"><strong>查看 3D →</strong><span></span><h2></h2><p></p></div></a></template>
+<template id="card"><article class="card"><a><img alt=""><div class="info"><strong>查看 3D →</strong><span></span><h2></h2><p></p></div></a><div class="tags"></div></article></template>
 </main>
 <footer>同人及通用素材，作者与授权见各模型信息</footer>
 <script src="assets/chess/parts.js"></script>
 <script src="items.js"></script>
 <script>
+const chessSet = MODELS.find(m => m.id === "chess");
 const pieces = chessModels.filter(p=>p.id!=="board").map(p=>({
   id:"chess", part:p.id, category:"其他", name:p.name,
   keywords:"棋子 国际象棋 "+(p.mesh.startsWith("dark")?"黑棋 史莱姆":"白棋"),
-  poster:"assets/chess/"+p.mesh+".webp", intro:({light0:"白兵 · 菱形宝石披肩",dark0:"黑兵 · 史莱姆装"})[p.id] || "暗影国际象棋"
+  poster:"assets/chess/"+p.mesh+".webp", intro:({light0:"白兵 · 菱形宝石披肩",dark0:"黑兵 · 史莱姆装"})[p.id] || "暗影国际象棋",
+  tags:pieceTags[p.mesh] || [], keywords_extra:(pieceTags[p.mesh]||[]).map(t=>t.name).join(" ")
 }));
 const search = get("search");
 search.value = params.get("q") || "";
 function filterItems() {
   const q = search.value.trim().toLowerCase();
-  const matches = [...MODELS,...pieces].filter(m => [m.name,m.category,m.label,m.keywords].join(" ").toLowerCase().includes(q));
+  const matches = [...MODELS,...pieces].filter(m => [m.name,m.category,m.label,m.keywords,m.keywords_extra,tagText(m)].join(" ").toLowerCase().includes(q));
   get("count").textContent = matches.length + " 件物品";
   get("items").replaceChildren();
   if (!matches.length) get("items").textContent = "没有匹配的物品，请换个关键词。";
@@ -56,12 +64,15 @@ function filterItems() {
     const query = new URLSearchParams({id:m.id});
     if (m.part) query.set("part",m.part);
     if (q) query.set("q",search.value);
-    card.href = "viewer.html?" + query;
+    const view = card.querySelector("a");
+    view.href = "viewer.html?" + query;
     card.querySelector("img").loading = "lazy";
     card.querySelector("img").src = m.poster;
+    card.querySelector("img").alt = m.name;
     card.querySelector("span").textContent = m.category;
     card.querySelector("h2").textContent = m.name;
     card.querySelector("p").textContent = m.intro;
+    fillTags(card.querySelector(".tags"), m.alternate ? {...m, tags:modelTags(m)} : m);
     cards.append(card);
     }
   }
