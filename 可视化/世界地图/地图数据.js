@@ -537,8 +537,8 @@ window.SHADOW_MAP = {
         1070,
         64
       ],
-      "summary": "北方地名。",
-      "source": "AI 生成底图上的地形位置",
+      "summary": "贝卡达帝国的边境城市。三越商会在当地发现了石油，随后着手开发马多里。",
+      "source": "手游地图、本站时间线",
       "confidence": "beta"
     },
     {
@@ -553,8 +553,8 @@ window.SHADOW_MAP = {
         1045,
         132
       ],
-      "summary": "马多里南侧地名。资料统一写作无法都市。",
-      "source": "AI 生成底图上的地形位置",
+      "summary": "位于马多里以南，红、白、黑三座高塔分别由血之女王伊丽莎白、妖狐雪姬和暴君贾格诺特统领。",
+      "source": "手游地图、动画第二季「红月篇」",
       "confidence": "beta"
     },
     {
@@ -576,8 +576,8 @@ window.SHADOW_MAP = {
     },
     {
       "id": "lavaca_altina",
-      "name": "拉瓦卡司和阿尔缇娜",
-      "kind": "place_label",
+      "name": "拉瓦卡司＆阿尔缇娜",
+      "kind": "country_label",
       "label_xy": [
         920,
         165
@@ -586,8 +586,8 @@ window.SHADOW_MAP = {
         920,
         182
       ],
-      "summary": "北方群岛地名。资料里尚未统一这两个译名，这里暂写作拉瓦卡司和阿尔缇娜。",
-      "source": "AI 生成底图上的地形位置",
+      "summary": "手游在此合标学术都市与阿尔缇娜帝国。两地各自对应哪座岛尚未确认。",
+      "source": "手游世界地图",
       "confidence": "beta"
     }
   ],
@@ -864,6 +864,55 @@ window.SHADOW_MAP = {
           "brief": true
         }
       ]
+    },
+    {
+      "id": "lawagas",
+      "name": "学术都市拉瓦加斯",
+      "kind": "country",
+      "place_ids": [
+        "lavaca_altina"
+      ],
+      "group": "都市国家群",
+      "summary": "手游地图写作「拉瓦卡司」（ラワガス），与阿尔缇娜并列。本站时间线沿用「拉瓦加斯」，记载了学术都市的建立。",
+      "source": "手游世界地图、本站时间线、日文维基百科「多島海峡」及注释"
+    },
+    {
+      "id": "altina",
+      "name": "阿尔缇娜帝国",
+      "kind": "country",
+      "place_ids": [
+        "lavaca_altina"
+      ],
+      "group": "都市国家群",
+      "summary": "手游地图把阿尔缇娜（アルテナ帝国）与拉瓦卡司合标在奥里亚那以北的群岛。",
+      "source": "手游世界地图、日文维基百科「多島海峡」及注释"
+    },
+    {
+      "id": "gladsheim",
+      "name": "贸易都市格拉兹海姆",
+      "kind": "country",
+      "place_ids": [],
+      "group": "都市国家群",
+      "summary": "格拉兹海姆（グラズヘイム）是伊奥塔常驻的贸易都市。她以诺维姆·西尔瓦的身份收集经济情报和流行趋势。截图未单独标出该城所在的岛。",
+      "source": "《七影列传》第二部、本站角色档案、日文维基百科「多島海峡」及注释"
+    },
+    {
+      "id": "orm",
+      "name": "神圣之国奥尔姆",
+      "kind": "country",
+      "place_ids": [],
+      "group": "都市国家群",
+      "summary": "奥尔姆（オルム）是圣教的总部所在地，也称宗教国家奥尔姆。截图未单独标出该国所在的岛。",
+      "source": "《七影列传》第三部、日文维基百科「多島海峡」及注释"
+    },
+    {
+      "id": "sparta",
+      "name": "斯巴达",
+      "kind": "country",
+      "place_ids": [],
+      "group": "归属待核",
+      "summary": "安妮罗洁曾在都市国家斯巴达的竞赛中夺冠。尚未确认斯巴达是否属于多岛海峡的都市国家群，暂不标点。",
+      "source": "《七影列传》第五部第九章事件整理"
     }
   ]
 };

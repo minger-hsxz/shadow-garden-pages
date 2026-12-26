@@ -106,11 +106,13 @@
       <p class="sub">目前底图和云层是 AI 生成的。云层保持原样覆盖，页面不提供揭开云层查看无云底图。边缘检测和此前整理仍有一些区别，海岸和云边不能当作精确复原。点击国家可查看介绍。地名按本站资料里的简体写法。</p>
       <div class="toolbar">
         <label class="row"><input id="togRegion" type="checkbox" checked> 显示奥里亚那岛</label>
-        <label class="row"><input id="togPlaces" type="checkbox" checked> 显示国家与王都</label>
+        <label class="row"><input id="togPlaces" type="checkbox" checked> 显示国家、都市国家群与王都</label>
         <label class="row"><input id="togOther" type="checkbox"> 显示其他已记录地名</label>
         <button id="btnOriana" class="action" type="button">定位奥里亚那</button>
       </div>
       <div class="chips" id="countryChips" aria-label="国家"></div>
+      <div class="chips" id="islands"></div>
+      <div class="hint">多岛海峡位于米德加尔、奥里亚那和贝卡达之间。手游只合标了其中两地，尚无法逐岛定位。<a href="https://ja.wikipedia.org/wiki/陰の実力者になりたくて!#:~:text=多島海峡" target="_blank" rel="noopener">日文维基百科「多島海峡」</a></div>
       <div id="detail">点击地图上的国家，或上方国家名称，查看相关介绍。</div>
     </header>
     <div id="map"></div>
@@ -131,6 +133,7 @@
       midgar_capital: true,
       oriana_kingdom: true,
       bekuta_empire: true,
+      lavaca_altina: true,
     };
 
     const map = L.map("map", {
@@ -144,6 +147,7 @@
     L.imageOverlay("复现原地图.png", bounds, { interactive: false, className: "pass-through" }).addTo(map);
     L.imageOverlay("复现云层.png", bounds, { opacity: 1, interactive: false, className: "pass-through" }).addTo(map);
     map.fitBounds(bounds);
+    new ResizeObserver(() => map.invalidateSize()).observe(document.getElementById("map"));
     window.addEventListener("resize", () => map.invalidateSize());
     setTimeout(() => map.invalidateSize(), 0);
 
@@ -175,13 +179,28 @@
 
     function setChip(id) {
       selectedCountry = id || "";
-      Array.prototype.forEach.call(chips.querySelectorAll("button"), (btn) => {
+      Array.prototype.forEach.call(document.querySelectorAll(".chips button[data-id]"), (btn) => {
         btn.setAttribute("aria-pressed", String(btn.dataset.id === selectedCountry));
       });
     }
 
     function setOriana(on) {
       if (orianaLayer) orianaLayer.setStyle(on ? orianaOn : orianaIdle);
+    }
+
+    function openPlace(item) {
+      if (item.country_id) return openCountry(item.country_id);
+      showPlace(item);
+      const links = document.createElement("div");
+      links.className = "chips";
+      countries.filter(c => c.place_ids?.includes(item.id)).forEach(c => {
+        const button = document.createElement("button");
+        button.textContent = c.name;
+        button.onclick = () => openCountry(c.id);
+        links.appendChild(button);
+      });
+      if (links.childElementCount) detail.appendChild(links);
+      detail.scrollIntoView({ block: "nearest" });
     }
 
     function showPlace(item) {
@@ -197,7 +216,7 @@
       setChip(item.id);
       setOriana(item.region_id === "oriana");
       const people = item.people || [];
-      let html = "<strong>" + item.name + "</strong>（国家）<br>" + item.summary +
+      let html = "<strong>" + item.name + "</strong>（" + (item.group || "国家") + "）<br>" + item.summary +
         "<br><span class='hint'>出处：" + item.source + "</span>";
       if (people.length) {
         html += "<div class='people'><span class='hint'>相关人物：</span>";
@@ -205,7 +224,7 @@
           html += "<a href='" + archiveHref(person) + "'>" + person.name + "</a>";
         });
         html += "</div>";
-      } else {
+      } else if (!item.group) {
         html += "<div class='hint'>目前还没有已标明该国籍的角色。</div>";
       }
       detail.innerHTML = html;
@@ -215,6 +234,7 @@
       const item = countryById[id];
       if (!item) return;
       showCountry(item);
+      detail.scrollIntoView({ block: "nearest" });
       if (id === "oriana_kingdom" && orianaLayer) {
         togRegion.checked = true;
         setLayer(regionLayer, true);
@@ -236,7 +256,15 @@
       btn.textContent = item.name;
       btn.setAttribute("aria-pressed", "false");
       btn.onclick = () => openCountry(item.id);
-      chips.appendChild(btn);
+      const row = item.group ? document.getElementById("islands") : chips;
+      if (item.group && row.dataset.group !== item.group) {
+        row.dataset.group = item.group;
+        const label = document.createElement("span");
+        label.className = "hint";
+        label.textContent = item.group;
+        row.appendChild(label);
+      }
+      row.appendChild(btn);
     });
 
     (data.regions || []).forEach((item) => {
@@ -264,7 +292,6 @@
 
     (data.places || []).forEach((item) => {
       const focus = !!COUNTRY_PLACES[item.id];
-      const countryId = item.country_id;
       if (item.kind === "city") {
         const icon = L.divIcon({
           className: "",
@@ -276,8 +303,7 @@
         marker.bindTooltip(item.name, { direction: "top", className: "place-label" + (focus ? " focus" : ""), offset: [0, -8] });
         marker.on("click", (ev) => {
           L.DomEvent.stopPropagation(ev);
-          if (countryId) openCountry(countryId);
-          else showPlace(item);
+          openPlace(item);
         });
         (focus ? placeLayer : otherLayer).addLayer(marker);
       } else {
@@ -294,8 +320,7 @@
         });
         marker.on("click", (ev) => {
           L.DomEvent.stopPropagation(ev);
-          if (countryId) openCountry(countryId);
-          else showPlace(item);
+          openPlace(item);
         });
         (focus ? placeLayer : otherLayer).addLayer(marker);
       }
