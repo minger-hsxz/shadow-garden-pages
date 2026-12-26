@@ -8,67 +8,33 @@
   <link rel="stylesheet" href="../影实界面.css">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
   <style>
-    html, body { height: 100%; }
-    body { overflow: hidden; }
-    #app { display: grid; grid-template-rows: auto 1fr; height: 100%; }
-    #top {
-      background: var(--panel);
-      border-bottom: 1px solid var(--line);
-      padding: 14px 18px 16px;
-      overflow: auto;
-      max-height: 42vh;
-    }
-    .top-head { display: flex; flex-wrap: wrap; align-items: end; gap: 8px 16px; }
-    #top h1 { font-size: 28px; letter-spacing: .04em; }
-    .beta {
-      display: inline-block;
-      color: var(--accent);
-      border: 1px solid currentColor;
-      border-radius: 20px;
-      padding: 2px 10px;
-      font-size: 12px;
-    }
-    .back { display: inline-block; font-size: 13px; }
-    .sub, .hint { color: var(--muted); font-size: 13px; line-height: 1.7; }
-    .sub { margin-top: 8px; }
-    .toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 16px;
-      align-items: center;
-      margin-top: 10px;
-    }
-    label.row { display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 13px; }
-    button.action {
-      padding: 6px 10px;
-      border: 1px solid var(--accent);
-      border-radius: 10px;
-      background: transparent;
-      color: var(--accent);
-    }
-    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-    .chips button {
-      border: 1px solid var(--line);
-      background: var(--well);
-      color: var(--fg);
-      border-radius: 999px;
-      padding: 4px 12px;
-      font-size: 13px;
-    }
-    .chips button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
-    #detail {
-      margin-top: 10px;
-      background: var(--well);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 10px 12px;
-      font-size: 13px;
-      line-height: 1.65;
-      min-height: 72px;
-    }
-    #detail .people { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-top: 8px; }
-    #map { min-height: 0; background: #16324a; }
-    .leaflet-container { background: #16324a; font: inherit; }
+    body { background:#12111b; }
+    #app { max-width:1720px; margin:auto; padding:0 clamp(12px,3vw,52px) 32px; }
+    header, .toolbar, .chips, .people { display:flex; align-items:center; flex-wrap:wrap; gap:8px 16px; }
+    header { padding:14px 0; }
+    h1, #detail strong { font: bold 24px/1.4 Georgia,"Songti SC",SimSun,serif; letter-spacing:.08em; }
+    h1 { margin:0; }
+    .beta { font-size:11px; color:var(--accent); border:1px solid #766447; padding:0 7px; border-radius:4px; letter-spacing:.1em; }
+    .toolbar { margin-left:auto; }
+    label, .hint, header a, footer { font-size:13px; color:var(--muted); }
+    label { display:flex; align-items:center; gap:5px; cursor:pointer; }
+    input { accent-color:var(--accent); }
+    #map { height:clamp(320px, min(42vw,57vh),790px); background:#201e29; border:1px solid #766447; border-radius:12px; font:inherit; }
+    main { display:grid; grid-template-columns: 1fr 1fr; gap:clamp(16px,3vw,52px); margin:22px 0; }
+    h2 { font-size:16px; margin:0 0 10px; letter-spacing:.08em; }
+    .chips { gap:6px; }
+    .chips button { background:#211e30; color:var(--fg); border:1px solid #40394e; border-radius:6px; padding:6px 11px; font:inherit; font-size:14px; cursor:pointer; }
+    .chips button:hover { border-color:var(--accent); }
+    .chips button[aria-pressed=true] { color:#211b18; background:var(--accent); }
+    .group { margin:12px 0 6px; display:flex; align-items:center; gap:10px; font-size:12px; color:var(--muted); }
+    .group::after { content:""; height:1px; background:var(--line); flex:1; }
+    #detail { align-self:start; border:1px solid #44394e; border-radius:12px; padding:18px 22px; background:linear-gradient(120deg,#272237,#191823); line-height:1.85; font-size:14px; }
+    #detail strong { display:block; color:var(--accent); font-size:21px; margin-bottom:8px; }
+    #detail p { margin:8px 0; }
+    #detail b { color:#e5d4ff; margin-right:10px; }
+    .people, #detail .chips { margin-top:12px; gap:5px 14px; }
+    footer { border-top:1px solid var(--line); padding-top:14px; }
+    .city-dot { width:12px; height:12px; border-radius:50%; background:#d4a017; border:2px solid white; box-shadow:0 0 4px #222; }
     .leaflet-image-layer.pass-through { pointer-events: none; }
     .place-label {
       background: none;
@@ -80,6 +46,14 @@
       white-space: nowrap;
       cursor: pointer;
     }
+    .place-label { text-align:center; line-height:20px; }
+    .compact .place-label.leaflet-marker-icon { font-size:11px; height:15px !important; line-height:15px; }
+    .compact [title="马多里"] { translate:0 -7px; }
+    .compact [title="无法都市"] { translate:17px -4px; }
+    .compact [title="拉瓦卡司＆阿尔缇娜"] { translate:-16px 3px; }
+    .compact [title="卡盖诺家领地"] { translate:-14px -7px; }
+    .compact [title="林德布尔姆"] { translate:5px 6px; }
+    .compact [title="米德加尔王国"] { translate:0 5px; }
     .place-label.focus { color: #ffe08a; font-size: 14px; }
     .city-dot {
       width: 12px; height: 12px; border-radius: 50%;
@@ -87,37 +61,43 @@
       cursor: pointer;
     }
     .leaflet-interactive.oriana-region { cursor: pointer; }
-    @media (max-width: 860px) {
-      body { overflow: auto; }
-      #app { grid-template-rows: auto 62vh; height: auto; min-height: 100%; }
-      #top { max-height: none; }
-      #map { min-height: 62vh; }
+    @media(max-width:800px) {
+      main { grid-template-columns:1fr; margin:16px 0; }
+      .toolbar { width:100%; gap:10px; }
+      #map { height:clamp(240px,62vw,350px); }
+      .chips button { padding:6px 8px; font-size:13px; }
+      header { gap:8px 12px; }
+      #detail { padding:15px; }
     }
   </style>
 </head>
 <body>
   <div id="app">
-    <header id="top">
-      <div class="top-head">
-        <a class="back" href="../../index.html">← 影实资料</a>
-        <h1>世界地图</h1>
-        <div class="beta">Beta 测试</div>
-      </div>
-      <p class="sub">目前底图和云层是 AI 生成的。云层保持原样覆盖，页面不提供揭开云层查看无云底图。边缘检测和此前整理仍有一些区别，海岸和云边不能当作精确复原。点击国家可查看介绍。地名按本站资料里的简体写法。</p>
+    <header>
+      <a href="../../index.html">← 影实资料</a>
+      <h1>世界地图</h1><span class="beta">BETA</span>
       <div class="toolbar">
-        <label class="row"><input id="togRegion" type="checkbox" checked> 显示奥里亚那岛</label>
-        <label class="row"><input id="togPlaces" type="checkbox" checked> 显示国家、都市国家群与王都</label>
-        <label class="row"><input id="togOther" type="checkbox"> 显示其他已记录地名</label>
-        <button id="btnOriana" class="action" type="button">定位奥里亚那</button>
+        <label><input id="togRegion" type="checkbox" checked>奥里亚那轮廓</label>
+        <label><input id="togPlaces" type="checkbox" checked>国家与王都</label>
+        <label><input id="togOther" type="checkbox" checked>其他地名</label>
       </div>
-      <div class="chips" id="countryChips" aria-label="国家"></div>
-      <div class="chips" id="islands"></div>
-      <div class="hint">多岛海峡位于米德加尔、奥里亚那和贝卡达之间。手游只合标了其中两地，尚无法逐岛定位。<a href="https://ja.wikipedia.org/wiki/陰の実力者になりたくて!#:~:text=多島海峡" target="_blank" rel="noopener">日文维基百科「多島海峡」</a></div>
-      <div id="detail">点击地图上的国家，或上方国家名称，查看相关介绍。</div>
     </header>
-    <div id="map"></div>
+    <div id="map" aria-label="世界地图"></div>
+    <main>
+      <nav aria-label="国家与地区">
+        <h2>国家与地区</h2>
+        <div class="chips" id="countryChips"></div>
+        <div class="group">多岛海峡 · 都市国家群</div>
+        <div class="chips" id="islands"></div>
+        <div class="group">其他国家 · 图上位置未定</div>
+        <div class="chips" id="unmapped"></div>
+        <div class="group">都市与古代王国</div>
+        <div class="chips" id="others"></div>
+      </nav>
+      <article id="detail" aria-live="polite"></article>
+    </main>
+    <footer>底图与固定云层由 AI 复原，海岸线仅供参考。手游在多岛海峡合标拉瓦卡司和阿尔缇娜，各国对应岛屿尚待确认。<a href="https://ja.wikipedia.org/wiki/陰の実力者になりたくて!#:~:text=多島海峡">地名参考 ↗</a></footer>
   </div>
-
   <script src="vendor/leaflet/leaflet.js"></script>
   <script src="地图数据.js"></script>
   <script>
@@ -138,30 +118,34 @@
 
     const map = L.map("map", {
       crs: L.CRS.Simple,
-      minZoom: -2,
+      minZoom: -3,
       maxZoom: 3,
-      zoomSnap: 0.25,
+      zoomSnap: 0.1,
       attributionControl: false,
     });
 
     L.imageOverlay("复现原地图.png", bounds, { interactive: false, className: "pass-through" }).addTo(map);
     L.imageOverlay("复现云层.png", bounds, { opacity: 1, interactive: false, className: "pass-through" }).addTo(map);
+    function adjustLabels() {
+      map.getContainer().classList.toggle("compact", map.getZoom() < -1.55);
+    }
+    map.on("zoomend", adjustLabels);
     map.fitBounds(bounds);
+    adjustLabels();
     new ResizeObserver(() => map.invalidateSize()).observe(document.getElementById("map"));
     window.addEventListener("resize", () => map.invalidateSize());
     setTimeout(() => map.invalidateSize(), 0);
 
     const regionLayer = L.layerGroup().addTo(map);
     const placeLayer = L.layerGroup().addTo(map);
-    const otherLayer = L.layerGroup();
+    const otherLayer = L.layerGroup().addTo(map);
     const detail = document.getElementById("detail");
     const togRegion = document.getElementById("togRegion");
     const togPlaces = document.getElementById("togPlaces");
     const togOther = document.getElementById("togOther");
-    const btnOriana = document.getElementById("btnOriana");
     const chips = document.getElementById("countryChips");
     let orianaLayer = null;
-    let orianaItem = null;
+
     let selectedCountry = "";
     const orianaIdle = { color: "#8a5a12", weight: 1.5, fillColor: "#f0c14a", fillOpacity: 0.08, className: "oriana-region" };
     const orianaOn = { color: "#c47b00", weight: 3, fillColor: "#ffd56a", fillOpacity: 0.42, className: "oriana-region" };
@@ -188,9 +172,16 @@
       if (orianaLayer) orianaLayer.setStyle(on ? orianaOn : orianaIdle);
     }
 
+    function revealDetail() {
+      const rect = detail.getBoundingClientRect();
+      if (rect.top < 0 || rect.top + Math.min(180, rect.height) > innerHeight)
+        detail.scrollIntoView({ block: "start" });
+    }
+
     function openPlace(item) {
       if (item.country_id) return openCountry(item.country_id);
       showPlace(item);
+      history.replaceState(null, "", location.pathname + location.search);
       const links = document.createElement("div");
       links.className = "chips";
       countries.filter(c => c.place_ids?.includes(item.id)).forEach(c => {
@@ -200,7 +191,7 @@
         links.appendChild(button);
       });
       if (links.childElementCount) detail.appendChild(links);
-      detail.scrollIntoView({ block: "nearest" });
+      revealDetail();
     }
 
     function showPlace(item) {
@@ -216,8 +207,13 @@
       setChip(item.id);
       setOriana(item.region_id === "oriana");
       const people = item.people || [];
-      let html = "<strong>" + item.name + "</strong>（" + (item.group || "国家") + "）<br>" + item.summary +
-        "<br><span class='hint'>出处：" + item.source + "</span>";
+      let html = "<strong>" + item.name + "</strong><p>" + item.summary + "</p>";
+      for (const [name, text] of item.cities || []) {
+        html += "<p><b>" + name + "</b>" + text + "</p>";
+      }
+      html += "<span class='hint'>出处：" + item.source + "</span>";
+      if (item.ref) html += " · <a href='" + item.ref + "'>原作对照 ↗</a>";
+      if (item.id === "elf") html += " · <a href='../七卷阵营/影实七卷阵营.html'>七卷阵营图 ↗</a>";
       if (people.length) {
         html += "<div class='people'><span class='hint'>相关人物：</span>";
         people.forEach((person) => {
@@ -234,7 +230,8 @@
       const item = countryById[id];
       if (!item) return;
       showCountry(item);
-      detail.scrollIntoView({ block: "nearest" });
+      history.replaceState(null, "", "#" + new URLSearchParams({"国家": id}));
+      revealDetail();
       if (id === "oriana_kingdom" && orianaLayer) {
         togRegion.checked = true;
         setLayer(regionLayer, true);
@@ -256,20 +253,14 @@
       btn.textContent = item.name;
       btn.setAttribute("aria-pressed", "false");
       btn.onclick = () => openCountry(item.id);
-      const row = item.group ? document.getElementById("islands") : chips;
-      if (item.group && row.dataset.group !== item.group) {
-        row.dataset.group = item.group;
-        const label = document.createElement("span");
-        label.className = "hint";
-        label.textContent = item.group;
-        row.appendChild(label);
-      }
+      const section = {"都市国家群":"islands", "其他国家":"unmapped"}[item.group] || "others";
+      const row = item.group ? document.getElementById(section) : chips;
       row.appendChild(btn);
     });
 
     (data.regions || []).forEach((item) => {
       if (item.id !== "oriana") return;
-      orianaItem = item;
+
       const latlngs = item.polygon.map((xy) => toLatLng(xy));
       orianaLayer = L.polygon(latlngs, orianaIdle);
       orianaLayer.on("click", (ev) => {
@@ -327,21 +318,15 @@
     });
 
     togRegion.onchange = () => setLayer(regionLayer, togRegion.checked);
-    btnOriana.onclick = () => {
-      if (!orianaLayer) return;
-      togRegion.checked = true;
-      setLayer(regionLayer, true);
-      map.fitBounds(orianaLayer.getBounds().pad(0.35));
-      openCountry("oriana_kingdom");
-    };
     togPlaces.onchange = () => {
       setLayer(placeLayer, togPlaces.checked);
-      setLayer(otherLayer, togOther.checked && togPlaces.checked);
+
     };
-    togOther.onchange = () => setLayer(otherLayer, togOther.checked && togPlaces.checked);
+    togOther.onchange = () => setLayer(otherLayer, togOther.checked);
 
     const hashId = new URLSearchParams(location.hash.slice(1)).get("国家");
-    if (hashId) openCountry(hashId);
+    if (countryById[hashId]) openCountry(hashId);
+    else showCountry(countryById.midgar_kingdom);
   </script>
 </body>
 </html>

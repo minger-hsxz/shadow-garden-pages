@@ -511,7 +511,7 @@ window.SHADOW_MAP = {
     },
     {
       "id": "cageno_domain",
-      "name": "卡盖诺斯领地",
+      "name": "卡盖诺家领地",
       "kind": "place_label",
       "label_xy": [
         1280,
@@ -521,8 +521,8 @@ window.SHADOW_MAP = {
         1280,
         470
       ],
-      "summary": "东侧大陆西部地名。资料里尚未统一这个地名，这里暂写作卡盖诺斯领地。",
-      "source": "AI 生成底图上的地形位置",
+      "summary": "米德加尔王国境内，由卡盖诺男爵治理。希德与姐姐克莱尔在这里长大。",
+      "source": "手游世界地图、文库第 1 卷",
       "confidence": "beta"
     },
     {
@@ -555,7 +555,8 @@ window.SHADOW_MAP = {
       ],
       "summary": "位于马多里以南，红、白、黑三座高塔分别由血之女王伊丽莎白、妖狐雪姬和暴君贾格诺特统领。",
       "source": "手游地图、动画第二季「红月篇」",
-      "confidence": "beta"
+      "confidence": "beta",
+      "country_id": "lawless_city"
     },
     {
       "id": "bekuta_empire",
@@ -884,8 +885,15 @@ window.SHADOW_MAP = {
         "lavaca_altina"
       ],
       "group": "都市国家群",
-      "summary": "手游地图把阿尔缇娜（アルテナ帝国）与拉瓦卡司合标在奥里亚那以北的群岛。",
-      "source": "手游世界地图、日文维基百科「多島海峡」及注释"
+      "summary": "吉米那·塞涅本尊出身阿尔缇娜帝国贵族家庭。被家族逐出后，他曾以佣兵和护卫为生。后来希德借用了他的名字和相貌参加武心祭。手游地图将该国与拉瓦卡司合标。",
+      "source": "文库第 2 卷、手游世界地图",
+      "people": [
+        {
+          "id": "mundane",
+          "name": "吉米那·塞涅（本尊与伪装）"
+        }
+      ],
+      "ref": "https://kakuyomu.jp/works/1177354054886847987/episodes/1177354054887257399"
     },
     {
       "id": "gladsheim",
@@ -913,6 +921,168 @@ window.SHADOW_MAP = {
       "group": "归属待核",
       "summary": "安妮罗洁曾在都市国家斯巴达的竞赛中夺冠。尚未确认斯巴达是否属于多岛海峡的都市国家群，暂不标点。",
       "source": "《七影列传》第五部第九章事件整理"
+    },
+    {
+      "id": "wa",
+      "name": "倭国",
+      "group": "其他国家",
+      "kind": "country",
+      "place_ids": [],
+      "summary": "西格玛的故乡。她原是倭国忍者，加入暗影庭院后直属贝塔，负责城市调查。在无法都市调查仿冒和服时，她暴露了自己的叛忍身份。",
+      "source": "西格玛档案、《七影列传》",
+      "people": [
+        {
+          "id": "sigma",
+          "name": "西格玛"
+        }
+      ]
+    },
+    {
+      "id": "elf",
+      "name": "精灵之国",
+      "group": "其他国家",
+      "kind": "country",
+      "place_ids": [],
+      "summary": "国王驾崩后，保守派、王弟派与改革派围绕王位继承展开争夺。",
+      "source": "文库第 7 卷序章、第一章、第三章",
+      "people": [
+        {
+          "id": "sakura",
+          "name": "樱"
+        },
+        {
+          "id": "lalanoa",
+          "name": "拉拉诺娅"
+        },
+        {
+          "id": "anorion",
+          "name": "安诺里昂"
+        },
+        {
+          "id": "ainoa",
+          "name": "艾诺雅"
+        },
+        {
+          "id": "gendou",
+          "name": "肯度"
+        },
+        {
+          "id": "ashgrey",
+          "name": "阿什格雷"
+        },
+        {
+          "id": "ryuu",
+          "name": "隆"
+        },
+        {
+          "id": "otoutrion",
+          "name": "奥托特里昂"
+        },
+        {
+          "id": "sakisa",
+          "name": "萨基沙"
+        },
+        {
+          "id": "sekandari",
+          "name": "塞康达利"
+        },
+        {
+          "id": "shinji",
+          "name": "真司"
+        },
+        {
+          "id": "koban",
+          "name": "科邦"
+        },
+        {
+          "id": "saiga",
+          "name": "赛加"
+        },
+        {
+          "id": "minmin",
+          "name": "敏敏"
+        }
+      ],
+      "cities": [
+        [
+          "圣树界",
+          "首都。安诺里昂推动魔道具开发和贸易，改变了这座城市的面貌。广场上的巨型魔导球用于直播王位继承战。"
+        ],
+        [
+          "基萨纳加",
+          "交易都市，三越商会在当地颇有声望。希德化名纳佐诺·塞涅潜入此地，救下了拉拉诺娅。"
+        ]
+      ]
+    },
+    {
+      "id": "west",
+      "name": "西国",
+      "group": "其他国家",
+      "kind": "country",
+      "place_ids": [],
+      "summary": "千年前十英雄之一的露珠来自西国。外典还提到西国剑术「列希廷拉华流」。西国的具体疆域与现状未明。",
+      "source": "《七影列传外典》、露珠档案",
+      "people": [
+        {
+          "id": "rouge",
+          "name": "露珠"
+        }
+      ]
+    },
+    {
+      "id": "lawless_city",
+      "name": "无法都市",
+      "group": "独立条目",
+      "kind": "city",
+      "place_ids": [
+        "lawless_city"
+      ],
+      "summary": "位于马多里以南，红、白、黑三座高塔分别由血之女王伊丽莎白、妖狐雪姬和暴君贾格诺特统领。",
+      "source": "动画第二季「红月篇」",
+      "people": [
+        {
+          "id": "yukime",
+          "name": "雪姬"
+        },
+        {
+          "id": "elizabeth",
+          "name": "伊丽莎白"
+        },
+        {
+          "id": "mary",
+          "name": "梅莉"
+        },
+        {
+          "id": "juggernaut",
+          "name": "贾格诺特"
+        },
+        {
+          "id": "crimson",
+          "name": "克里姆森"
+        },
+        {
+          "id": "watchdog",
+          "name": "看门犬"
+        },
+        {
+          "id": "natsu",
+          "name": "奈津"
+        },
+        {
+          "id": "kana",
+          "name": "香奈"
+        }
+      ]
+    },
+    {
+      "id": "atlantis",
+      "name": "亚特兰提斯（暂译）",
+      "group": "古代王国",
+      "kind": "country",
+      "place_ids": [],
+      "summary": "芬里尔曾为调查这个古代王国而降至圆桌第六席。泽塔随后带队勘察半岛西岸。勘察地点尚不能确定为王国所在地。",
+      "source": "《七影列传》第四部第一章，原整理作「亚特菌提斯」，译名待核",
+      "people": []
     }
   ]
 };

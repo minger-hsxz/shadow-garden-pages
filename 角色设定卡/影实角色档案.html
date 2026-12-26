@@ -212,23 +212,20 @@ function addStat(label, value) {
   field.append(node('dt', label), node('dd', (Array.isArray(value) ? value.join('、') : value) || '暂无资料'));
   $('stats').append(field);
 }
+function nationalityLink(name) {
+  const id = {'米德加尔王国':'midgar_kingdom', '奥里亚那王国':'oriana_kingdom',
+    '贝卡达帝国':'bekuta_empire', '倭国':'wa', '西国':'west', '精灵之国':'elf', '无法都市':'lawless_city'}[name];
+  if (!id) return document.createTextNode(name);
+  const link = node('a', name);
+  link.href = '../可视化/世界地图/影实世界地图.html#' + new URLSearchParams({'国家': id});
+  return link;
+}
 function addNationalityStat(profile) {
   if (!profile.nationality) return;
   const field = node('div');
   field.append(node('dt', '国籍'));
-  const mapId = {
-    '米德加尔王国': 'midgar_kingdom',
-    '奥里亚那王国': 'oriana_kingdom',
-    '贝卡达帝国': 'bekuta_empire',
-  }[profile.nationality];
   const dd = node('dd');
-  if (mapId) {
-    const anchor = node('a', profile.nationality);
-    anchor.href = '../可视化/世界地图/影实世界地图.html#' + new URLSearchParams({'国家': mapId});
-    dd.append(anchor);
-  } else {
-    dd.append(profile.nationality);
-  }
+  dd.append(nationalityLink(profile.nationality));
   field.append(dd);
   $('stats').append(field);
 }
@@ -615,7 +612,11 @@ function selectBrief(id) {
   detail.hidden = false;
   for (const [key, button] of briefRows) button.setAttribute('aria-pressed', String(key === id));
   const briefBits = [node('div', p.affiliation, 'role'), node('h2', p.name_zh), node('small', p.name_jp)];
-  if (p.nationality) briefBits.push(node('div', '国籍：' + p.nationality, 'jp'));
+  if (p.nationality) {
+    const row = node('div', '国籍：', 'jp');
+    row.append(nationalityLink(p.nationality));
+    briefBits.push(row);
+  }
   briefBits.push(node('p', p.bio_zh));
   detail.replaceChildren(...briefBits);
   if (p.relationships?.length) {
