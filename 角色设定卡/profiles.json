@@ -910,7 +910,8 @@
           "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
           "url": "https://www.bilibili.com/video/BV1pc8M6zEor/"
         }
-      ]
+      ],
+      "nationality": "精灵之国的远之清流"
     },
     {
       "id": "beta",
@@ -5473,7 +5474,8 @@
           ],
           "note": "武心祭，未击杀"
         }
-      ]
+      ],
+      "nationality": "精灵之国"
     },
     {
       "id": "yukime",
@@ -6346,7 +6348,8 @@
           ],
           "note": "外典《献给凋零之影的镇魂歌》第 8 章；暗影以 I AM CATASTROPHE ATOMIC 留下机会后，与阿尔法完成最后一击"
         }
-      ]
+      ],
+      "nationality": "米德加尔王国"
     },
     {
       "id": "doue",
@@ -6846,7 +6849,8 @@
           ],
           "note": "救出克莱尔时"
         }
-      ]
+      ],
+      "nationality": "米德加尔王国"
     },
     {
       "id": "zenon",
@@ -7288,7 +7292,8 @@
           "age": null,
           "url": "https://altema.jp/kagemasu/chara/50"
         }
-      ]
+      ],
+      "nationality": "阿尔缇娜帝国"
     },
     {
       "id": "quinton",
@@ -8666,7 +8671,8 @@
       "art": "assets/ln/alfred-art.png",
       "icon": "assets/ln/alfred-icon.png",
       "art_source": "轻小说人物档案图/",
-      "art_url": "轻小说人物档案图/阿尔弗雷德.webp"
+      "art_url": "轻小说人物档案图/阿尔弗雷德.webp",
+      "nationality": "精灵之国的远之清流"
     },
     {
       "group": "王国与学园",
@@ -8752,7 +8758,7 @@
       "icon": "assets/ln/sakura-icon.png",
       "art_source": "轻小说人物档案图/",
       "art_url": "轻小说人物档案图/樱.webp",
-      "nationality": "精灵之国"
+      "nationality": "精灵之国的远之清流"
     },
     {
       "group": "王国与学园",
@@ -8863,7 +8869,7 @@
       "icon": "assets/ln/lalanoa-icon.png",
       "art_source": "轻小说人物档案图/",
       "art_url": "轻小说人物档案图/拉拉诺娅.webp",
-      "nationality": "精灵之国"
+      "nationality": "精灵之国的阳之泉"
     },
     {
       "group": "王国与学园",

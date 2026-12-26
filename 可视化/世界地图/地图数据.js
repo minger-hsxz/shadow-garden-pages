@@ -833,6 +833,26 @@ window.SHADOW_MAP = {
           "id": "marco",
           "name": "马可",
           "brief": false
+        },
+        {
+          "id": "freya",
+          "name": "芙蕾雅",
+          "brief": false
+        },
+        {
+          "id": "olba",
+          "name": "奥尔巴",
+          "brief": false
+        },
+        {
+          "id": "millia",
+          "name": "米莉亚",
+          "brief": true
+        },
+        {
+          "id": "jean-named",
+          "name": "约翰（具名之子）",
+          "brief": true
         }
       ]
     },
@@ -950,7 +970,7 @@ window.SHADOW_MAP = {
       "group": "其他国家",
       "kind": "country",
       "place_ids": [],
-      "summary": "国王驾崩后，保守派、王弟派与改革派围绕王位继承展开争夺。",
+      "summary": "国王驾崩后，保守派、王弟派与改革派围绕王位继承展开争夺。精灵多以氏族相称，例如远之清流、阳之泉。",
       "source": "文库第 7 卷序章、第一章、第三章",
       "people": [
         {
@@ -1008,6 +1028,18 @@ window.SHADOW_MAP = {
         {
           "id": "minmin",
           "name": "敏敏"
+        },
+        {
+          "id": "alpha",
+          "name": "阿尔法"
+        },
+        {
+          "id": "beatrix",
+          "name": "贝阿特丽克斯"
+        },
+        {
+          "id": "alfred",
+          "name": "阿尔弗雷德"
         }
       ],
       "cities": [
