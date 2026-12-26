@@ -1,6 +1,6 @@
 # Shadow Garden Notes (*The Eminence in Shadow*) (Unofficial)
 
-**Version:** [0.1.0](VERSION) · [Changelog](CHANGELOG.md) (Chinese)
+**Version:** [0.1.2](VERSION) · [Changelog](CHANGELOG.md) (Chinese)
 
 **Languages:** [中文](README.md) · **English** · [日本語](README.ja.md)
 
@@ -64,7 +64,7 @@ python _build_html.py
 |------|----------|
 | [index.html](index.html) | **Visualization hub** |
 | `角色设定卡/` | Character dossiers (`profiles.json`); searchable text profiles (`profiles_no_art.json`); art assets |
-| `可视化/` | Birthdays, personal rooms, relationships, Vol. 7 factions, Knights of Rounds seats, Begarta Seven Swords; `3D模型/` is the **3D item gallery (beta)** |
+| `可视化/` | Birthdays, personal rooms, relationships, Vol. 7 factions, Knights of Rounds seats, Begarta Seven Swords; `3D模型/` is the **3D item gallery (beta)**; `世界地图/` is the **world map (beta)** |
 | `时间线/` | Story timeline / table (incl. bunko Vol. 6–7 supplements; *Seven Shadows Chronicles* Parts 1–2 from the source column, Parts 3–5 added later); plus a separate **Earth arc timeline** (bunko edition, "ECC" Earth-calendar, kept on its own page because it runs on a different world's calendar) |
 | `手游官网关系图/` | Mobile-game org chart notes (source for the relationship page) |
 | `assets/readme/` | README mascot / decorative images (Shadow Garden–styled AI girls) |
@@ -86,7 +86,7 @@ The DeepSeek Harness theme plugin lives in a separate repo: [dsh-eminence](https
 3. **Much content is unverified.** Speculation, secondary sources, and canon may be mixed; check the original / official sites before citing.
 4. **Name translations not unified**—column notes, 天禅子 fan TL, official/community habits, etc.
 5. **Mobile-game data is often third-party**—the maintainer does not play the game; card/profile fields may be wrong or stale.
-6. **Country maps and other geography:** country maps, political systems, etc. are planned but not here yet.
+6. **Country maps and other geography:** a world map is up as a beta. The base map and clouds are currently AI-generated, and edge detection still differs somewhat from the earlier reconstruction. Clouds stay fully on, and clicking a country shows its notes. Political systems and similar notes are still pending.
 
 More contribution notes: [CONTRIBUTING.md](CONTRIBUTING.md) (Chinese). Native speakers of Japanese or English are especially welcome to help with terminology and source checks.
 

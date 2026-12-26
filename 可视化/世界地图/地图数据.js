@@ -1,0 +1,869 @@
+window.SHADOW_MAP = {
+  "canvas": {
+    "width": 1871,
+    "height": 840,
+    "origin": "top-left"
+  },
+  "regions": [
+    {
+      "id": "oriana",
+      "name": "奥里亚那王国",
+      "kind": "island",
+      "polygon": [
+        [
+          719,
+          337
+        ],
+        [
+          731,
+          349
+        ],
+        [
+          725,
+          354
+        ],
+        [
+          714,
+          355
+        ],
+        [
+          716,
+          365
+        ],
+        [
+          727,
+          368
+        ],
+        [
+          734,
+          377
+        ],
+        [
+          740,
+          374
+        ],
+        [
+          754,
+          379
+        ],
+        [
+          757,
+          385
+        ],
+        [
+          753,
+          390
+        ],
+        [
+          760,
+          397
+        ],
+        [
+          759,
+          404
+        ],
+        [
+          743,
+          407
+        ],
+        [
+          742,
+          427
+        ],
+        [
+          752,
+          434
+        ],
+        [
+          750,
+          441
+        ],
+        [
+          753,
+          446
+        ],
+        [
+          740,
+          453
+        ],
+        [
+          739,
+          459
+        ],
+        [
+          755,
+          474
+        ],
+        [
+          776,
+          470
+        ],
+        [
+          787,
+          479
+        ],
+        [
+          799,
+          483
+        ],
+        [
+          799,
+          494
+        ],
+        [
+          816,
+          513
+        ],
+        [
+          833,
+          509
+        ],
+        [
+          833,
+          505
+        ],
+        [
+          846,
+          496
+        ],
+        [
+          865,
+          496
+        ],
+        [
+          871,
+          492
+        ],
+        [
+          873,
+          485
+        ],
+        [
+          886,
+          479
+        ],
+        [
+          892,
+          481
+        ],
+        [
+          897,
+          476
+        ],
+        [
+          905,
+          479
+        ],
+        [
+          917,
+          477
+        ],
+        [
+          932,
+          487
+        ],
+        [
+          948,
+          482
+        ],
+        [
+          962,
+          493
+        ],
+        [
+          978,
+          489
+        ],
+        [
+          979,
+          480
+        ],
+        [
+          973,
+          470
+        ],
+        [
+          980,
+          464
+        ],
+        [
+          993,
+          464
+        ],
+        [
+          999,
+          460
+        ],
+        [
+          997,
+          435
+        ],
+        [
+          1004,
+          430
+        ],
+        [
+          1004,
+          423
+        ],
+        [
+          1009,
+          420
+        ],
+        [
+          1021,
+          400
+        ],
+        [
+          1013,
+          391
+        ],
+        [
+          1038,
+          383
+        ],
+        [
+          1041,
+          371
+        ],
+        [
+          1030,
+          358
+        ],
+        [
+          1014,
+          348
+        ],
+        [
+          998,
+          344
+        ],
+        [
+          1012,
+          330
+        ],
+        [
+          1004,
+          325
+        ],
+        [
+          1010,
+          319
+        ],
+        [
+          1004,
+          313
+        ],
+        [
+          979,
+          312
+        ],
+        [
+          970,
+          304
+        ],
+        [
+          972,
+          298
+        ],
+        [
+          958,
+          300
+        ],
+        [
+          955,
+          293
+        ],
+        [
+          944,
+          292
+        ],
+        [
+          937,
+          285
+        ],
+        [
+          942,
+          274
+        ],
+        [
+          937,
+          271
+        ],
+        [
+          934,
+          276
+        ],
+        [
+          927,
+          276
+        ],
+        [
+          929,
+          268
+        ],
+        [
+          923,
+          261
+        ],
+        [
+          914,
+          266
+        ],
+        [
+          900,
+          263
+        ],
+        [
+          897,
+          268
+        ],
+        [
+          903,
+          272
+        ],
+        [
+          895,
+          274
+        ],
+        [
+          890,
+          268
+        ],
+        [
+          884,
+          271
+        ],
+        [
+          875,
+          264
+        ],
+        [
+          870,
+          265
+        ],
+        [
+          859,
+          251
+        ],
+        [
+          842,
+          247
+        ],
+        [
+          832,
+          252
+        ],
+        [
+          832,
+          255
+        ],
+        [
+          841,
+          257
+        ],
+        [
+          838,
+          264
+        ],
+        [
+          840,
+          270
+        ],
+        [
+          835,
+          277
+        ],
+        [
+          822,
+          283
+        ],
+        [
+          822,
+          296
+        ],
+        [
+          819,
+          299
+        ],
+        [
+          806,
+          294
+        ],
+        [
+          788,
+          302
+        ],
+        [
+          783,
+          300
+        ],
+        [
+          780,
+          305
+        ],
+        [
+          772,
+          308
+        ],
+        [
+          770,
+          321
+        ],
+        [
+          753,
+          328
+        ],
+        [
+          745,
+          323
+        ],
+        [
+          735,
+          327
+        ],
+        [
+          736,
+          337
+        ],
+        [
+          733,
+          339
+        ],
+        [
+          726,
+          334
+        ]
+      ],
+      "summary": "地图中央的岛国，整座岛屿都属于奥里亚那。本站档案记萝兹·奥里亚那为该国王女；时间线记奥里亚那曾与米德加尔王国结盟，后来萝兹称帝。当前海岸按 AI 底图圈出，边缘与此前整理仍有差别。",
+      "source": "本站角色档案与时间线；海岸范围按当前 AI 底图",
+      "confidence": "beta",
+      "country_id": "oriana_kingdom"
+    }
+  ],
+  "places": [
+    {
+      "id": "midgar_kingdom",
+      "name": "米德加尔王国",
+      "kind": "country_label",
+      "label_xy": [
+        1335,
+        640
+      ],
+      "anchor_xy": [
+        1348,
+        600
+      ],
+      "summary": "东侧大陆南部的王国。本站档案记克劳斯·米德加尔为国王，爱丽丝、阿蕾克西娅为王女；王都有魔剑士学园。芙蕾雅被记为建国之祖。当前底图没有画出可靠国界，这里只放地点标记。",
+      "source": "本站角色档案与时间线；位置按当前 AI 底图",
+      "confidence": "beta",
+      "country_id": "midgar_kingdom"
+    },
+    {
+      "id": "midgar_capital",
+      "name": "米德加尔王都",
+      "kind": "city",
+      "label_xy": [
+        1335,
+        640
+      ],
+      "anchor_xy": [
+        1348,
+        562
+      ],
+      "summary": "米德加尔王国的王都。标记放在东南侧的城堡状建筑上，不把王国地名的中心当作王都坐标。点击后可查看米德加尔王国介绍。",
+      "source": "AI 生成底图上的地形位置",
+      "confidence": "beta",
+      "country_id": "midgar_kingdom"
+    },
+    {
+      "id": "oriana_kingdom",
+      "name": "奥里亚那王国",
+      "kind": "country_label",
+      "label_xy": [
+        905,
+        292
+      ],
+      "anchor_xy": [
+        910,
+        350
+      ],
+      "summary": "地图中央的岛国，整座岛屿都属于奥里亚那。本站档案记萝兹·奥里亚那为该国王女；时间线记奥里亚那曾与米德加尔王国结盟，后来萝兹称帝。当前海岸按 AI 底图圈出，边缘与此前整理仍有差别。",
+      "source": "本站角色档案与时间线；海岸范围按当前 AI 底图",
+      "confidence": "beta",
+      "country_id": "oriana_kingdom"
+    },
+    {
+      "id": "lindblum",
+      "name": "林德布尔姆",
+      "kind": "place_label",
+      "label_xy": [
+        1580,
+        470
+      ],
+      "anchor_xy": [
+        1580,
+        490
+      ],
+      "summary": "东侧大陆地名，位于东部山地附近。",
+      "source": "AI 生成底图上的地形位置",
+      "confidence": "beta"
+    },
+    {
+      "id": "cageno_domain",
+      "name": "卡盖诺斯领地",
+      "kind": "place_label",
+      "label_xy": [
+        1280,
+        450
+      ],
+      "anchor_xy": [
+        1280,
+        470
+      ],
+      "summary": "东侧大陆西部地名。资料里尚未统一这个地名，这里暂写作卡盖诺斯领地。",
+      "source": "AI 生成底图上的地形位置",
+      "confidence": "beta"
+    },
+    {
+      "id": "madoli",
+      "name": "马多里",
+      "kind": "place_label",
+      "label_xy": [
+        1070,
+        48
+      ],
+      "anchor_xy": [
+        1070,
+        64
+      ],
+      "summary": "北方地名。",
+      "source": "AI 生成底图上的地形位置",
+      "confidence": "beta"
+    },
+    {
+      "id": "lawless_city",
+      "name": "无法都市",
+      "kind": "place_label",
+      "label_xy": [
+        1045,
+        115
+      ],
+      "anchor_xy": [
+        1045,
+        132
+      ],
+      "summary": "马多里南侧地名。资料统一写作无法都市。",
+      "source": "AI 生成底图上的地形位置",
+      "confidence": "beta"
+    },
+    {
+      "id": "bekuta_empire",
+      "name": "贝卡达帝国",
+      "kind": "country_label",
+      "label_xy": [
+        560,
+        36
+      ],
+      "anchor_xy": [
+        560,
+        54
+      ],
+      "summary": "西北陆地的帝国。本站档案记安妮罗洁·弗西亚奈斯等人为该国相关魔剑士，并有贝卡达七武剑。时间线记贝卡达帝国曾被奥里亚那王国一夜反杀。档案里也写作贝加尔塔帝国。当前底图没有画出可靠国界。",
+      "source": "本站角色档案与时间线；位置按当前 AI 底图",
+      "confidence": "beta",
+      "country_id": "bekuta_empire"
+    },
+    {
+      "id": "lavaca_altina",
+      "name": "拉瓦卡司和阿尔缇娜",
+      "kind": "place_label",
+      "label_xy": [
+        920,
+        165
+      ],
+      "anchor_xy": [
+        920,
+        182
+      ],
+      "summary": "北方群岛地名。资料里尚未统一这两个译名，这里暂写作拉瓦卡司和阿尔缇娜。",
+      "source": "AI 生成底图上的地形位置",
+      "confidence": "beta"
+    }
+  ],
+  "countries": [
+    {
+      "id": "oriana_kingdom",
+      "name": "奥里亚那王国",
+      "kind": "country",
+      "place_ids": [
+        "oriana_kingdom"
+      ],
+      "region_id": "oriana",
+      "summary": "地图中央的岛国，整座岛屿都属于奥里亚那。本站档案记萝兹·奥里亚那为该国王女；时间线记奥里亚那曾与米德加尔王国结盟，后来萝兹称帝。当前海岸按 AI 底图圈出，边缘与此前整理仍有差别。",
+      "source": "本站角色档案与时间线；海岸范围按当前 AI 底图",
+      "people": [
+        {
+          "id": "kevin",
+          "name": "凯文",
+          "brief": false
+        },
+        {
+          "id": "doem",
+          "name": "多艾姆·凯兹哈特",
+          "brief": false
+        },
+        {
+          "id": "oriana-king",
+          "name": "奥里亚纳国王",
+          "brief": false
+        },
+        {
+          "id": "marie",
+          "name": "玛丽（酒馆老板）",
+          "brief": false
+        },
+        {
+          "id": "margaret",
+          "name": "玛格丽特",
+          "brief": false
+        },
+        {
+          "id": "rose",
+          "name": "萝兹·奥里亚那",
+          "brief": false
+        },
+        {
+          "id": "reina",
+          "name": "蕾娜王妃",
+          "brief": false
+        },
+        {
+          "id": "maximilian",
+          "name": "马克西米利安",
+          "brief": true
+        }
+      ]
+    },
+    {
+      "id": "midgar_kingdom",
+      "name": "米德加尔王国",
+      "kind": "country",
+      "place_ids": [
+        "midgar_kingdom",
+        "midgar_capital"
+      ],
+      "summary": "东侧大陆南部的王国。本站档案记克劳斯·米德加尔为国王，爱丽丝、阿蕾克西娅为王女；王都有魔剑士学园。芙蕾雅被记为建国之祖。当前底图没有画出可靠国界，这里只放地点标记。",
+      "source": "本站角色档案与时间线；位置按当前 AI 底图",
+      "people": [
+        {
+          "id": "eliza",
+          "name": "伊莱莎·达库艾肯",
+          "brief": true
+        },
+        {
+          "id": "klaus",
+          "name": "克劳斯·米德加尔",
+          "brief": true
+        },
+        {
+          "id": "clare",
+          "name": "克莱尔·卡盖诺",
+          "brief": false
+        },
+        {
+          "id": "christina",
+          "name": "克里斯蒂娜·霍普",
+          "brief": false
+        },
+        {
+          "id": "kagenou-baron",
+          "name": "卡盖诺男爵",
+          "brief": true
+        },
+        {
+          "id": "kagenou-baroness",
+          "name": "卡盖诺男爵夫人",
+          "brief": true
+        },
+        {
+          "id": "lukreia",
+          "name": "卢克蕾娅·克劳利",
+          "brief": true
+        },
+        {
+          "id": "ruslan",
+          "name": "卢斯兰·巴奈特",
+          "brief": false
+        },
+        {
+          "id": "kanade",
+          "name": "奏",
+          "brief": false
+        },
+        {
+          "id": "oshoku-white",
+          "name": "奥肖克·怀特",
+          "brief": true
+        },
+        {
+          "id": "nina",
+          "name": "妮娜·加尔多特尔",
+          "brief": false
+        },
+        {
+          "id": "hyoro",
+          "name": "尤洛·加里",
+          "brief": false
+        },
+        {
+          "id": "batra",
+          "name": "巴特拉",
+          "brief": true
+        },
+        {
+          "id": "shadow",
+          "name": "希德·卡盖诺",
+          "brief": false
+        },
+        {
+          "id": "shinobi",
+          "name": "希诺比",
+          "brief": true
+        },
+        {
+          "id": "kusaya",
+          "name": "库萨亚",
+          "brief": true
+        },
+        {
+          "id": "dunder",
+          "name": "德库诺·博",
+          "brief": true
+        },
+        {
+          "id": "brad",
+          "name": "普拉德·达库艾肯",
+          "brief": true
+        },
+        {
+          "id": "jade",
+          "name": "杰德",
+          "brief": true
+        },
+        {
+          "id": "zenon",
+          "name": "杰诺·古利菲",
+          "brief": false
+        },
+        {
+          "id": "glen",
+          "name": "格伦",
+          "brief": false
+        },
+        {
+          "id": "graham",
+          "name": "格雷翰",
+          "brief": true
+        },
+        {
+          "id": "haushold",
+          "name": "欧亚诺·博",
+          "brief": true
+        },
+        {
+          "id": "gode",
+          "name": "歌德·莫诺",
+          "brief": true
+        },
+        {
+          "id": "irismid",
+          "name": "爱丽丝·米德加尔",
+          "brief": false
+        },
+        {
+          "id": "thin-knight",
+          "name": "瘦骑士",
+          "brief": false
+        },
+        {
+          "id": "willow",
+          "name": "细柳",
+          "brief": true
+        },
+        {
+          "id": "isaac",
+          "name": "艾萨克",
+          "brief": true
+        },
+        {
+          "id": "jagga",
+          "name": "贾卡·伊莫",
+          "brief": false
+        },
+        {
+          "id": "hubb",
+          "name": "赫布",
+          "brief": true
+        },
+        {
+          "id": "suzuki-hope",
+          "name": "铃木·霍普",
+          "brief": true
+        },
+        {
+          "id": "alexiamid",
+          "name": "阿蕾克西娅·米德加尔",
+          "brief": false
+        },
+        {
+          "id": "shelly",
+          "name": "雪莉·巴奈特",
+          "brief": false
+        },
+        {
+          "id": "marco",
+          "name": "马可",
+          "brief": false
+        }
+      ]
+    },
+    {
+      "id": "bekuta_empire",
+      "name": "贝卡达帝国",
+      "kind": "country",
+      "place_ids": [
+        "bekuta_empire"
+      ],
+      "summary": "西北陆地的帝国。本站档案记安妮罗洁·弗西亚奈斯等人为该国相关魔剑士，并有贝卡达七武剑。时间线记贝卡达帝国曾被奥里亚那王国一夜反杀。档案里也写作贝加尔塔帝国。当前底图没有画出可靠国界。",
+      "source": "本站角色档案与时间线；位置按当前 AI 底图",
+      "people": [
+        {
+          "id": "kai",
+          "name": "凯",
+          "brief": false
+        },
+        {
+          "id": "annerose",
+          "name": "安妮罗洁·弗西亚奈斯",
+          "brief": false
+        },
+        {
+          "id": "hikaye",
+          "name": "希卡埃·奥罗",
+          "brief": true
+        },
+        {
+          "id": "lambda",
+          "name": "拉姆达",
+          "brief": false
+        },
+        {
+          "id": "sergei",
+          "name": "谢尔盖·戈曼",
+          "brief": true
+        }
+      ]
+    }
+  ]
+};

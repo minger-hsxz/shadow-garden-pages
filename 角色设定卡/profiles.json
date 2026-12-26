@@ -563,7 +563,8 @@
             "mist-dragon": "手游《七影列传》（结盟）"
           }
         }
-      ]
+      ],
+      "nationality": "米德加尔王国"
     },
     {
       "id": "alpha",
@@ -3029,7 +3030,8 @@
           "age": 23,
           "url": "https://altema.jp/kagemasu/chara/204"
         }
-      ]
+      ],
+      "nationality": "贝卡达帝国"
     },
     {
       "id": "nu",
@@ -3352,7 +3354,8 @@
             "epsilon"
           ]
         }
-      ]
+      ],
+      "nationality": "倭国"
     },
     {
       "id": "kai",
@@ -3524,7 +3527,8 @@
         }
       ],
       "quote_zh": "「让您久等了。伏特加马天尼」",
-      "ln_card": "轻小说人物档案图/凯.jpg"
+      "ln_card": "轻小说人物档案图/凯.jpg",
+      "nationality": "贝卡达帝国"
     },
     {
       "id": "omega",
@@ -4460,7 +4464,8 @@
           "url": "https://altema.jp/kagemasu/chara/202",
           "name_zh": "魔人化公主"
         }
-      ]
+      ],
+      "nationality": "奥里亚那王国"
     },
     {
       "id": "alexiamid",
@@ -4646,7 +4651,8 @@
             "klaus"
           ]
         }
-      ]
+      ],
+      "nationality": "米德加尔王国"
     },
     {
       "id": "irismid",
@@ -4775,7 +4781,8 @@
           ],
           "note": "武心祭，未击杀"
         }
-      ]
+      ],
+      "nationality": "米德加尔王国"
     },
     {
       "id": "clare",
@@ -4981,7 +4988,8 @@
           "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
           "url": "https://www.bilibili.com/video/BV1aFXCY7EWQ/"
         }
-      ]
+      ],
+      "nationality": "米德加尔王国"
     },
     {
       "id": "shelly",
@@ -5125,7 +5133,8 @@
             "lukreia"
           ]
         }
-      ]
+      ],
+      "nationality": "米德加尔王国"
     },
     {
       "id": "hyoro",
@@ -5232,7 +5241,8 @@
           "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
           "url": "https://www.bilibili.com/video/BV18T9jBcEth/"
         }
-      ]
+      ],
+      "nationality": "米德加尔王国"
     },
     {
       "id": "jagga",
@@ -5339,7 +5349,8 @@
           "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
           "url": "https://www.bilibili.com/video/BV18T9jBcEth/"
         }
-      ]
+      ],
+      "nationality": "米德加尔王国"
     },
     {
       "id": "beatrix",
@@ -5634,7 +5645,8 @@
             "gettan"
           ]
         }
-      ]
+      ],
+      "nationality": "无法都市"
     },
     {
       "id": "annerose",
@@ -5756,7 +5768,8 @@
           ],
           "note": "武心祭，未击杀"
         }
-      ]
+      ],
+      "nationality": "贝卡达帝国"
     },
     {
       "id": "aurora",
@@ -6039,7 +6052,8 @@
           ],
           "note": "血月事件，未击杀"
         }
-      ]
+      ],
+      "nationality": "无法都市"
     },
     {
       "id": "ollivier",
@@ -6606,7 +6620,8 @@
         "ルージュ",
         "十英雄",
         "外典"
-      ]
+      ],
+      "nationality": "西国"
     },
     {
       "id": "nonna",
@@ -6778,7 +6793,8 @@
             "haitani"
           ]
         }
-      ]
+      ],
+      "nationality": "地球"
     },
     {
       "id": "olba",
@@ -6883,7 +6899,8 @@
           ],
           "note": "王都地下研究设施"
         }
-      ]
+      ],
+      "nationality": "米德加尔王国"
     },
     {
       "id": "glen",
@@ -6920,7 +6937,8 @@
             }
           ]
         }
-      ]
+      ],
+      "nationality": "米德加尔王国"
     },
     {
       "id": "marco",
@@ -6966,7 +6984,8 @@
           ],
           "note": "纽旧身份妮可莱塔·马尔克斯时的婚约"
         }
-      ]
+      ],
+      "nationality": "米德加尔王国"
     },
     {
       "id": "ruslan",
@@ -7030,7 +7049,8 @@
             "shadow"
           ]
         }
-      ]
+      ],
+      "nationality": "米德加尔王国"
     },
     {
       "id": "thin-knight",
@@ -7093,7 +7113,8 @@
             "shadow"
           ]
         }
-      ]
+      ],
+      "nationality": "米德加尔王国"
     },
     {
       "id": "rex",
@@ -7501,7 +7522,8 @@
           ],
           "note": "婚约由奥里亚纳国王定下"
         }
-      ]
+      ],
+      "nationality": "奥里亚那王国"
     },
     {
       "id": "oriana-king",
@@ -7570,7 +7592,8 @@
         }
       ],
       "true_name": "拉斐尔·盖尔克·奥里亚纳（ラファエロ・ゲールク・オリアナ）",
-      "field_note": "全名据 Fandom；中文为暂译。"
+      "field_note": "全名据 Fandom；中文为暂译。",
+      "nationality": "奥里亚那王国"
     },
     {
       "id": "mary",
@@ -7628,7 +7651,8 @@
             }
           ]
         }
-      ]
+      ],
+      "nationality": "无法都市"
     },
     {
       "id": "juggernaut",
@@ -7666,7 +7690,8 @@
             }
           ]
         }
-      ]
+      ],
+      "nationality": "无法都市"
     },
     {
       "id": "crimson",
@@ -7715,7 +7740,8 @@
           ],
           "note": "红月之夜"
         }
-      ]
+      ],
+      "nationality": "无法都市"
     },
     {
       "id": "john-smith",
@@ -7985,7 +8011,8 @@
             "oriana-king"
           ]
         }
-      ]
+      ],
+      "nationality": "奥里亚那王国"
     },
     {
       "id": "watchdog",
@@ -8024,7 +8051,8 @@
             }
           ]
         }
-      ]
+      ],
+      "nationality": "无法都市"
     },
     {
       "id": "zabra",
@@ -8147,7 +8175,8 @@
             "kana"
           ]
         }
-      ]
+      ],
+      "nationality": "无法都市"
     },
     {
       "id": "kana",
@@ -8214,7 +8243,8 @@
             "natsu"
           ]
         }
-      ]
+      ],
+      "nationality": "无法都市"
     },
     {
       "id": "marie",
@@ -8270,7 +8300,8 @@
             }
           ]
         }
-      ]
+      ],
+      "nationality": "奥里亚那王国"
     },
     {
       "id": "margaret",
@@ -8326,7 +8357,8 @@
             }
           ]
         }
-      ]
+      ],
+      "nationality": "奥里亚那王国"
     },
     {
       "id": "kevin",
@@ -8363,7 +8395,8 @@
             }
           ]
         }
-      ]
+      ],
+      "nationality": "奥里亚那王国"
     },
     {
       "group": "日本",
@@ -8463,7 +8496,8 @@
       "art": "assets/ln/minoru-art.png",
       "icon": "assets/ln/minoru-icon.png",
       "art_source": "轻小说人物档案图/",
-      "art_url": "轻小说人物档案图/影野实.jpg"
+      "art_url": "轻小说人物档案图/影野实.jpg",
+      "nationality": "地球"
     },
     {
       "group": "七影与暗影",
@@ -8717,7 +8751,8 @@
       "art": "assets/ln/sakura-art.png",
       "icon": "assets/ln/sakura-icon.png",
       "art_source": "轻小说人物档案图/",
-      "art_url": "轻小说人物档案图/樱.webp"
+      "art_url": "轻小说人物档案图/樱.webp",
+      "nationality": "精灵之国"
     },
     {
       "group": "王国与学园",
@@ -8827,7 +8862,8 @@
       "art": "assets/ln/lalanoa-art.png",
       "icon": "assets/ln/lalanoa-icon.png",
       "art_source": "轻小说人物档案图/",
-      "art_url": "轻小说人物档案图/拉拉诺娅.webp"
+      "art_url": "轻小说人物档案图/拉拉诺娅.webp",
+      "nationality": "精灵之国"
     },
     {
       "group": "王国与学园",
@@ -8894,7 +8930,8 @@
       "art": "assets/ln/kanade-art.png",
       "icon": "assets/ln/kanade-icon.png",
       "art_source": "轻小说人物档案图/",
-      "art_url": "轻小说人物档案图/奏.jpg"
+      "art_url": "轻小说人物档案图/奏.jpg",
+      "nationality": "米德加尔王国"
     },
     {
       "group": "王国与学园",
@@ -8972,7 +9009,8 @@
       "art": "assets/ln/christina-art.png",
       "icon": "assets/ln/christina-icon.png",
       "art_source": "轻小说人物档案图/",
-      "art_url": "轻小说人物档案图/克里斯蒂娜.jpg"
+      "art_url": "轻小说人物档案图/克里斯蒂娜.jpg",
+      "nationality": "米德加尔王国"
     },
     {
       "group": "王国与学园",
@@ -9071,7 +9109,8 @@
       "art": "assets/ln/nina-art.png",
       "icon": "assets/ln/nina-icon.png",
       "art_source": "轻小说人物档案图/",
-      "art_url": "轻小说人物档案图/妮娜.jpg"
+      "art_url": "轻小说人物档案图/妮娜.jpg",
+      "nationality": "米德加尔王国"
     }
   ]
 }

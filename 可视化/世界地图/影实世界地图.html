@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>世界地图 | 影实资料</title>
+  <link rel="icon" href="../../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="stylesheet" href="../影实界面.css">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <style>
+    html, body { height: 100%; }
+    body { overflow: hidden; }
+    #app { display: grid; grid-template-rows: auto 1fr; height: 100%; }
+    #top {
+      background: var(--panel);
+      border-bottom: 1px solid var(--line);
+      padding: 14px 18px 16px;
+      overflow: auto;
+      max-height: 42vh;
+    }
+    .top-head { display: flex; flex-wrap: wrap; align-items: end; gap: 8px 16px; }
+    #top h1 { font-size: 28px; letter-spacing: .04em; }
+    .beta {
+      display: inline-block;
+      color: var(--accent);
+      border: 1px solid currentColor;
+      border-radius: 20px;
+      padding: 2px 10px;
+      font-size: 12px;
+    }
+    .back { display: inline-block; font-size: 13px; }
+    .sub, .hint { color: var(--muted); font-size: 13px; line-height: 1.7; }
+    .sub { margin-top: 8px; }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      align-items: center;
+      margin-top: 10px;
+    }
+    label.row { display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 13px; }
+    button.action {
+      padding: 6px 10px;
+      border: 1px solid var(--accent);
+      border-radius: 10px;
+      background: transparent;
+      color: var(--accent);
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .chips button {
+      border: 1px solid var(--line);
+      background: var(--well);
+      color: var(--fg);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 13px;
+    }
+    .chips button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+    #detail {
+      margin-top: 10px;
+      background: var(--well);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 13px;
+      line-height: 1.65;
+      min-height: 72px;
+    }
+    #detail .people { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-top: 8px; }
+    #map { min-height: 0; background: #16324a; }
+    .leaflet-container { background: #16324a; font: inherit; }
+    .leaflet-image-layer.pass-through { pointer-events: none; }
+    .place-label {
+      background: none;
+      border: 0;
+      color: #f7f1e4;
+      text-shadow: 0 0 4px #122, 0 1px 2px #000;
+      font-weight: 700;
+      font-size: 13px;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .place-label.focus { color: #ffe08a; font-size: 14px; }
+    .city-dot {
+      width: 12px; height: 12px; border-radius: 50%;
+      background: #d4a017; border: 2px solid #fff; box-shadow: 0 0 0 1px #333;
+      cursor: pointer;
+    }
+    .leaflet-interactive.oriana-region { cursor: pointer; }
+    @media (max-width: 860px) {
+      body { overflow: auto; }
+      #app { grid-template-rows: auto 62vh; height: auto; min-height: 100%; }
+      #top { max-height: none; }
+      #map { min-height: 62vh; }
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <header id="top">
+      <div class="top-head">
+        <a class="back" href="../../index.html">← 影实资料</a>
+        <h1>世界地图</h1>
+        <div class="beta">Beta 测试</div>
+      </div>
+      <p class="sub">目前底图和云层是 AI 生成的。云层保持原样覆盖，页面不提供揭开云层查看无云底图。边缘检测和此前整理仍有一些区别，海岸和云边不能当作精确复原。点击国家可查看介绍。地名按本站资料里的简体写法。</p>
+      <div class="toolbar">
+        <label class="row"><input id="togRegion" type="checkbox" checked> 显示奥里亚那岛</label>
+        <label class="row"><input id="togPlaces" type="checkbox" checked> 显示国家与王都</label>
+        <label class="row"><input id="togOther" type="checkbox"> 显示其他已记录地名</label>
+        <button id="btnOriana" class="action" type="button">定位奥里亚那</button>
+      </div>
+      <div class="chips" id="countryChips" aria-label="国家"></div>
+      <div id="detail">点击地图上的国家，或上方国家名称，查看相关介绍。</div>
+    </header>
+    <div id="map"></div>
+  </div>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="地图数据.js"></script>
+  <script>
+    const data = window.SHADOW_MAP;
+    const W = data.canvas.width, H = data.canvas.height;
+    const bounds = [[0, 0], [H, W]];
+    const toLatLng = (xy) => [H - xy[1], xy[0]];
+    const countries = data.countries || [];
+    const countryById = {};
+    countries.forEach((item) => { countryById[item.id] = item; });
+    const COUNTRY_PLACES = {
+      midgar_kingdom: true,
+      midgar_capital: true,
+      oriana_kingdom: true,
+      bekuta_empire: true,
+    };
+
+    const map = L.map("map", {
+      crs: L.CRS.Simple,
+      minZoom: -2,
+      maxZoom: 3,
+      zoomSnap: 0.25,
+      attributionControl: false,
+    });
+
+    L.imageOverlay("复现原地图.png", bounds, { interactive: false, className: "pass-through" }).addTo(map);
+    L.imageOverlay("复现云层.png", bounds, { opacity: 1, interactive: false, className: "pass-through" }).addTo(map);
+    map.fitBounds(bounds);
+    window.addEventListener("resize", () => map.invalidateSize());
+    setTimeout(() => map.invalidateSize(), 0);
+
+    const regionLayer = L.layerGroup().addTo(map);
+    const placeLayer = L.layerGroup().addTo(map);
+    const otherLayer = L.layerGroup();
+    const detail = document.getElementById("detail");
+    const togRegion = document.getElementById("togRegion");
+    const togPlaces = document.getElementById("togPlaces");
+    const togOther = document.getElementById("togOther");
+    const btnOriana = document.getElementById("btnOriana");
+    const chips = document.getElementById("countryChips");
+    let orianaLayer = null;
+    let orianaItem = null;
+    let selectedCountry = "";
+    const orianaIdle = { color: "#8a5a12", weight: 1.5, fillColor: "#f0c14a", fillOpacity: 0.08, className: "oriana-region" };
+    const orianaOn = { color: "#c47b00", weight: 3, fillColor: "#ffd56a", fillOpacity: 0.42, className: "oriana-region" };
+
+    function kindLabel(kind) {
+      if (kind === "city") return "城市";
+      if (kind === "country_label") return "国家";
+      if (kind === "country") return "国家";
+      return "地名";
+    }
+
+    function archiveHref(person) {
+      return "../../角色设定卡/影实角色档案.html#" + new URLSearchParams({ "角色": person.id }).toString();
+    }
+
+    function setChip(id) {
+      selectedCountry = id || "";
+      Array.prototype.forEach.call(chips.querySelectorAll("button"), (btn) => {
+        btn.setAttribute("aria-pressed", String(btn.dataset.id === selectedCountry));
+      });
+    }
+
+    function setOriana(on) {
+      if (orianaLayer) orianaLayer.setStyle(on ? orianaOn : orianaIdle);
+    }
+
+    function showPlace(item) {
+      setChip("");
+      setOriana(false);
+      const coord = item.kind === "city" ? item.anchor_xy : item.label_xy;
+      detail.innerHTML = "<strong>" + item.name + "</strong>（" + kindLabel(item.kind) + "）<br>" +
+        item.summary + "<br>坐标：[" + coord[0] + ", " + coord[1] + "]" +
+        "<br><span class='hint'>出处：" + item.source + "</span>";
+    }
+
+    function showCountry(item) {
+      setChip(item.id);
+      setOriana(item.region_id === "oriana");
+      const people = item.people || [];
+      let html = "<strong>" + item.name + "</strong>（国家）<br>" + item.summary +
+        "<br><span class='hint'>出处：" + item.source + "</span>";
+      if (people.length) {
+        html += "<div class='people'><span class='hint'>相关人物：</span>";
+        people.forEach((person) => {
+          html += "<a href='" + archiveHref(person) + "'>" + person.name + "</a>";
+        });
+        html += "</div>";
+      } else {
+        html += "<div class='hint'>目前还没有已标明该国籍的角色。</div>";
+      }
+      detail.innerHTML = html;
+    }
+
+    function openCountry(id) {
+      const item = countryById[id];
+      if (!item) return;
+      showCountry(item);
+      if (id === "oriana_kingdom" && orianaLayer) {
+        togRegion.checked = true;
+        setLayer(regionLayer, true);
+      }
+    }
+
+    function setLayer(layer, on) {
+      if (on) {
+        if (!map.hasLayer(layer)) layer.addTo(map);
+      } else if (map.hasLayer(layer)) {
+        map.removeLayer(layer);
+      }
+    }
+
+    countries.forEach((item) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.dataset.id = item.id;
+      btn.textContent = item.name;
+      btn.setAttribute("aria-pressed", "false");
+      btn.onclick = () => openCountry(item.id);
+      chips.appendChild(btn);
+    });
+
+    (data.regions || []).forEach((item) => {
+      if (item.id !== "oriana") return;
+      orianaItem = item;
+      const latlngs = item.polygon.map((xy) => toLatLng(xy));
+      orianaLayer = L.polygon(latlngs, orianaIdle);
+      orianaLayer.on("click", (ev) => {
+        L.DomEvent.stopPropagation(ev);
+        openCountry("oriana_kingdom");
+      });
+      orianaLayer.on("mouseover", () => {
+        if (selectedCountry !== "oriana_kingdom") orianaLayer.setStyle({ fillOpacity: 0.22, weight: 2 });
+      });
+      orianaLayer.on("mouseout", () => {
+        if (selectedCountry !== "oriana_kingdom") orianaLayer.setStyle(orianaIdle);
+      });
+      regionLayer.addLayer(orianaLayer);
+    });
+
+    map.on("click", () => {
+      setChip("");
+      setOriana(false);
+    });
+
+    (data.places || []).forEach((item) => {
+      const focus = !!COUNTRY_PLACES[item.id];
+      const countryId = item.country_id;
+      if (item.kind === "city") {
+        const icon = L.divIcon({
+          className: "",
+          html: '<div class="city-dot" title="' + item.name + '"></div>',
+          iconSize: [12, 12],
+          iconAnchor: [6, 6],
+        });
+        const marker = L.marker(toLatLng(item.anchor_xy), { icon: icon, title: item.name, riseOnHover: true, zIndexOffset: 800 });
+        marker.bindTooltip(item.name, { direction: "top", className: "place-label" + (focus ? " focus" : ""), offset: [0, -8] });
+        marker.on("click", (ev) => {
+          L.DomEvent.stopPropagation(ev);
+          if (countryId) openCountry(countryId);
+          else showPlace(item);
+        });
+        (focus ? placeLayer : otherLayer).addLayer(marker);
+      } else {
+        const width = Math.max(72, item.name.length * 15);
+        const marker = L.marker(toLatLng(item.label_xy), {
+          icon: L.divIcon({
+            className: "place-label" + (focus ? " focus" : ""),
+            html: item.name,
+            iconSize: [width, 20],
+            iconAnchor: [width / 2, 10],
+          }),
+          title: item.name,
+          zIndexOffset: focus ? 400 : 0,
+        });
+        marker.on("click", (ev) => {
+          L.DomEvent.stopPropagation(ev);
+          if (countryId) openCountry(countryId);
+          else showPlace(item);
+        });
+        (focus ? placeLayer : otherLayer).addLayer(marker);
+      }
+    });
+
+    togRegion.onchange = () => setLayer(regionLayer, togRegion.checked);
+    btnOriana.onclick = () => {
+      if (!orianaLayer) return;
+      togRegion.checked = true;
+      setLayer(regionLayer, true);
+      map.fitBounds(orianaLayer.getBounds().pad(0.35));
+      openCountry("oriana_kingdom");
+    };
+    togPlaces.onchange = () => {
+      setLayer(placeLayer, togPlaces.checked);
+      setLayer(otherLayer, togOther.checked && togPlaces.checked);
+    };
+    togOther.onchange = () => setLayer(otherLayer, togOther.checked && togPlaces.checked);
+
+    const hashId = new URLSearchParams(location.hash.slice(1)).get("国家");
+    if (hashId) openCountry(hashId);
+  </script>
+</body>
+</html>
