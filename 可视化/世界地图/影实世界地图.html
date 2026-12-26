@@ -93,6 +93,8 @@
         <div class="chips" id="unmapped"></div>
         <div class="group">都市与古代王国</div>
         <div class="chips" id="others"></div>
+        <div class="group">城市与地区</div>
+        <div class="chips" id="districts"></div>
       </nav>
       <article id="detail" aria-live="polite"></article>
     </main>
@@ -179,9 +181,9 @@
     }
 
     function openPlace(item) {
-      if (item.country_id) return openCountry(item.country_id);
+      if (item.country_id && item.kind !== "city") return openCountry(item.country_id);
       showPlace(item);
-      history.replaceState(null, "", location.pathname + location.search);
+      history.replaceState(null, "", "#" + new URLSearchParams({"地区":item.id}));
       const links = document.createElement("div");
       links.className = "chips";
       countries.filter(c => c.place_ids?.includes(item.id)).forEach(c => {
@@ -195,11 +197,11 @@
     }
 
     function showPlace(item) {
-      setChip("");
+      setChip(item.id);
       setOriana(false);
       const coord = item.kind === "city" ? item.anchor_xy : item.label_xy;
       detail.innerHTML = "<strong>" + item.name + "</strong>（" + kindLabel(item.kind) + "）<br>" +
-        item.summary + "<br>坐标：[" + coord[0] + ", " + coord[1] + "]" +
+        item.summary + (coord ? "<br>底图坐标：[" + coord.join(", ") + "]" : "<br>地图位置待确认") +
         "<br><span class='hint'>出处：" + item.source + "</span>";
     }
 
@@ -223,6 +225,7 @@
       } else if (!item.group) {
         html += "<div class='hint'>目前还没有已标明该国籍的角色。</div>";
       }
+      if (item.note) html += "<p class='hint'>" + item.note + "</p>";
       detail.innerHTML = html;
     }
 
@@ -282,6 +285,15 @@
     });
 
     (data.places || []).forEach((item) => {
+      if (item.kind !== "country_label" && !countryById[item.id]) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.dataset.id = item.id;
+        button.textContent = item.name;
+        button.onclick = () => openPlace(item);
+        document.getElementById("districts").appendChild(button);
+      }
+      if (!item.label_xy && !item.anchor_xy) return;
       const focus = !!COUNTRY_PLACES[item.id];
       if (item.kind === "city") {
         const icon = L.divIcon({
@@ -325,7 +337,10 @@
     togOther.onchange = () => setLayer(otherLayer, togOther.checked);
 
     const hashId = new URLSearchParams(location.hash.slice(1)).get("国家");
-    if (countryById[hashId]) openCountry(hashId);
+    const districtId = new URLSearchParams(location.hash.slice(1)).get("地区");
+    const district = data.places.find(p => p.id === districtId);
+    if (district) openPlace(district);
+    else if (countryById[hashId]) openCountry(hashId);
     else showCountry(countryById.midgar_kingdom);
   </script>
 </body>
