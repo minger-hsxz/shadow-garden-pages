@@ -28,6 +28,11 @@ dd{margin:3px 0}
 #intro{color:var(--accent);line-height:1.9}
 small{white-space:nowrap}
 @media(max-width:780px){main{display:flex;flex-direction:column;gap:12px;margin:14px 0}aside{order:-1;padding:14px}h2{margin-top:12px;font-size:23px}dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:8px 0}dt,dd{margin:0}}
+#pieces{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:4px;padding:0 14px 14px}
+#pieces a{text-align:center;padding:6px 0;border:1px solid var(--line);border-radius:7px;color:var(--fg);font-size:13px}
+#pieces a:hover,#pieces a[aria-current]{background:var(--purple);color:white}
+#pieces a:first-child{grid-column:1/-1}
+#pieces span{display:block;color:var(--accent)}
 </style>
 <body class="page">
 <header class="mast"><div><a href="index.html" id="back">← 物品图鉴</a><h1 id="title">3D 查看</h1></div><small>Beta 测试</small></header>
@@ -45,7 +50,8 @@ small{white-space:nowrap}
 <p id="intro"></p>
 <dl><dt>模型作者</dt><dd id="author"></dd><dt>授权</dt><dd id="license"></dd><dt>来源</dt><dd><a id="source" target="_blank" rel="noopener"></a></dd></dl>
 </aside></main>
-<footer>同人及通用素材，作者与授权见各模型信息</footer>
+<footer>同人及通用素材，作者与授权见各模型信息。提醒：目前建模精细程度还不太够，光泽度还原也不够理想，且带有推测性质。</footer>
+<script src="assets/chess/parts.js"></script>
 <script src="items.js"></script>
 <script>
 const model = MODELS.find(m => m.id === params.get("id"));
@@ -53,7 +59,85 @@ if (params.has("q")) get("back").href += "?q=" + encodeURIComponent(params.get("
 if (!model) {
   document.querySelector("main").textContent = "没有找到该物品，请返回图鉴重新选择。";
 } else {
-  show(model);
+  show(model.id === "chess" ? selectChessPart(model) : model);
+}
+function selectChessPart(set) {
+  const requested = params.get("part");
+  const key = chessParts.find(p=>p.id===requested)?.mesh || requested;
+  const part = chessModels.find(p=>p.id===key);
+  const viewer = get("viewer");
+  const url = id => {
+    const query = new URLSearchParams(params);
+    if (id) query.set("part",id);
+    else query.delete("part");
+    return "?" + query;
+  };
+  const list = document.createElement("nav");
+  list.id = "pieces";
+  list.setAttribute("aria-label","按造型查看棋子");
+  for (const p of chessModels) {
+    const link = document.createElement("a");
+    link.href = url(p.id);
+    link.title = p.name;
+    link.textContent = p.id==="board" ? "单独查看棋盘" : p.name;
+    if (p===part) link.setAttribute("aria-current","page");
+    list.append(link);
+  }
+  get("hint").after(list);
+  const top = document.createElement("p");
+  viewer.before(top);
+  top.style.padding = "10px";
+  const picker = document.createElement("select");
+  picker.setAttribute("aria-label","单独查看棋子或棋盘");
+  picker.add(new Option("整套棋局",url("")));
+  for (const p of chessModels) picker.add(new Option(p.name,url(p.id),false,p===part));
+  picker.onchange = () => location.href = picker.value;
+  top.append("　",picker);
+  if (!part) {
+    top.prepend("点击棋子或选择造型");
+    let start;
+    viewer.addEventListener("pointerdown", e => {
+      start = e.isPrimary && e.button===0 ? [e.clientX,e.clientY] : null;
+    },true);
+    viewer.addEventListener("pointermove", e => {
+      if (start && Math.hypot(e.clientX-start[0],e.clientY-start[1])>6) start=null;
+    },true);
+    viewer.addEventListener("pointercancel", () => start=null,true);
+    viewer.addEventListener("click", e => {
+      if (!start || !viewer.loaded) return;
+      start=null;
+      const hit = viewer.positionAndNormalFromPoint(e.clientX,e.clientY);
+      if (!hit) return;
+      const {x,y,z} = hit.position;
+      const chosen = y<0.001 ? chessParts[0] : chessParts.find(p =>
+        p.id!=="board" && Math.abs(p.x-x)<.5 && Math.abs(p.z-z)<.5);
+      if (chosen) location.href=url(chosen.mesh);
+    });
+    return {...set, elevation:49};
+  }
+  const back = document.createElement("a");
+  back.href=url("");
+  back.textContent="← 返回整套棋局";
+  top.prepend(back);
+  if (part.id !== "board") {
+    const pieces = chessModels.filter(p=>p.id!=="board");
+    for (const delta of [-1,1]) {
+      const link = document.createElement("a");
+      link.href = url(pieces[(pieces.indexOf(part)+delta+pieces.length)%pieces.length].id);
+      link.textContent = delta<0 ? "　上一枚" : "　下一枚";
+      top.append(link);
+    }
+  }
+  const file = "assets/chess/" + part.mesh + ".glb";
+  const notes = {
+    dark0:"黑兵的史莱姆装在腰下外扩，衣摆收回圆形底座。",
+    light0:"白兵披着短披肩，胸前用一枚菱形宝石扣合。",
+    dark1:"德尔塔的辨识特征是直立的兽耳和背后层叠的长发。",
+    dark2:"阿尔法的尖耳从发间露出，长发沿背部弯成 S 形，发梢向底座回卷。",
+    light4:"参照画面左上角的白棋，头发从两侧垂下，露出脸部，未刻画五官。"
+  };
+  return {...set, background:part.mesh.startsWith("dark") ? MODELS.find(m=>m.id==="shadow_sword").background : undefined, rear:["dark1","dark2"].includes(part.mesh), intro:notes[part.mesh] || part.name+" · 拖动旋转查看细节。", poster:null, name:set.name+" · "+part.name, file, source:file,
+          label:"下载当前组件（GLB）", elevation:part.id==="board" ? 42 : 73};
 }
 function show(model) {
   document.title = model.name + " · 物品图鉴";
@@ -63,25 +147,72 @@ function show(model) {
   get("source").textContent = model.label || model.source;
   const viewer = get("viewer");
   if (model.exposure != null) viewer.setAttribute("exposure", model.exposure);
-  viewer.setAttribute("poster",model.poster);
+  if (model.poster) viewer.setAttribute("poster",model.poster);
   viewer.setAttribute("alt",model.name);
-  viewer.style.backgroundImage = "url(" + model.poster + ")";
-  viewer.style.backgroundSize = "auto 100%";
-  viewer.style.backgroundPosition = "center";
-  viewer.style.backgroundRepeat = "no-repeat";
-  const controls = document.querySelectorAll(".controls button");
-  controls.forEach(b => b.disabled = true);
+  if (model.poster) viewer.style.backgroundImage = "url(" + model.poster + ")";
+  if (model.poster) viewer.style.backgroundSize = "auto 100%";
+  if (model.poster) viewer.style.backgroundPosition = "center";
+  if (model.poster) viewer.style.backgroundRepeat = "no-repeat";
+  let lidClosed=false, watchPhase=0;
+  if (model.id==="watch") {
+    const states = document.createElement("div");
+    states.className="controls";
+    viewer.before(states);
+    for (const active of [false,true]) {
+      const button = document.createElement("button");
+      button.textContent = active ? "激活" : "正常";
+      button.setAttribute("aria-pressed",String(!active));
+      button.onclick = async () => {
+        if (button.getAttribute("aria-pressed")==="true") return;
+        const file = active ? "assets/watch/active.glb" : model.file;
+        controls.forEach(b=>b.disabled=true);
+        try {
+          watchPhase=(1-viewer.currentTime/viewer.duration)%1;
+          await setSource(file);
+          for (const b of states.querySelectorAll("[aria-pressed]")) b.setAttribute("aria-pressed",String(b===button));
+          get("source").href=file;
+          get("source").textContent=active ? "下载激活态（GLB）" : model.label;
+          viewer.style.background=active ? "radial-gradient(ellipse,#902245,#231523 78%)" : "";
+        } catch(error) {
+          get("hint").textContent=error.message;
+          controls.forEach(b=>b.disabled=false);
+        }
+      };
+      states.append(button);
+    }
+    const lid=document.createElement("button");
+    lid.textContent="合上表盖";
+    lid.onclick=async()=>{
+      lidClosed=!lidClosed;
+      const time=viewer.currentTime;
+      viewer.animationName=lidClosed?"Closed":"Open";
+      await viewer.updateComplete;
+      viewer.currentTime=time;
+      lid.textContent=lidClosed?"打开表盖":"合上表盖";
+    };
+    states.append(lid);
+  }
   function rotate(on) {
     viewer.autoRotate = on;
     get("spin").setAttribute("aria-pressed", String(on));
   }
-  function view(angle = 65) {
+  function view(angle = model.id==="crowbar_01" ? null : model.id==="watch" ? 0 : model.rear ? 195 : model.elevation ? 25 : 65) {
     rotate(false);
     viewer.resetTurntableRotation();
     viewer.cameraTarget = "auto auto auto";
     viewer.fieldOfView = "auto";
-    viewer.cameraOrbit = angle + "deg " + (angle === 65 ? 80 : 90) + "deg auto";
+    viewer.cameraOrbit = angle === null ? "0deg 53deg auto" : angle + "deg " + (angle === 195 ? 82 : angle === 25 ? model.elevation : angle === 65 ? 80 : 90) + "deg auto";
   }
+  if (["watch","crowbar_01"].includes(model.id) || (params.has("part") && model.id==="chess")) {
+    document.querySelector('[data-angle="90"]').textContent="侧面";
+    document.querySelector('[data-angle="0"]').textContent="正面";
+    const rear = document.createElement("button");
+    rear.dataset.angle="180";
+    rear.textContent="背面";
+    get("spin").before(rear);
+  }
+  const controls = document.querySelectorAll(".controls button");
+  controls.forEach(b => b.disabled = true);
   const speed = get("speed");
   function updateSpeed() {
     const multiplier = speed.valueAsNumber;
@@ -95,8 +226,14 @@ function show(model) {
 
   get("reset").onclick = () => view();
   document.querySelectorAll("[data-angle]").forEach(b => b.onclick = () => view(Number(b.dataset.angle)));
-  viewer.addEventListener("load", () => {
-    viewer.style.removeProperty("background-image");
+  viewer.addEventListener("load", async () => {
+    if (model.id==="watch") {
+      viewer.animationName=lidClosed?"Closed":"Open";
+      await viewer.updateComplete;
+      viewer.play();
+      viewer.currentTime=watchPhase*viewer.duration;
+    }
+    if (model.id !== "watch" || !get("source").href.endsWith("/active.glb")) viewer.style.removeProperty("background-image");
     if (model.background) viewer.style.background = model.background;
     controls.forEach(b => b.disabled = false);
     get("hint").textContent = "拖动旋转 · 滚轮或双指缩放 · 右键拖动平移";
@@ -111,21 +248,23 @@ function show(model) {
       document.head.append(el);
     });
   }
-  async function load() {
-    const offline = location.protocol === "file:";
-    await Promise.all([
-      script("vendor/model-viewer.min.js"),
-      offline ? script(model.file.replace(/\.glb$/, ".js")) : null
-    ]);
-    if (!customElements.get("model-viewer")) throw new Error("查看器未能启动");
-    viewer.autoRotateDelay = 0;
-    if (offline) {
+  let blobUrl;
+  async function setSource(file) {
+    if (location.protocol === "file:") {
+      await script(file.replace(/\.glb$/, ".js"));
       const bytes = Uint8Array.from(atob(window.localGLB), c => c.charCodeAt(0));
       delete window.localGLB;
-      viewer.src = URL.createObjectURL(new Blob([bytes], {type:"model/gltf-binary"}));
+      if (blobUrl) URL.revokeObjectURL(blobUrl);
+      viewer.src = blobUrl = URL.createObjectURL(new Blob([bytes], {type:"model/gltf-binary"}));
     } else {
-      viewer.src = model.file;
+      viewer.src = file;
     }
+  }
+  async function load() {
+    await script("vendor/model-viewer.min.js");
+    if (!customElements.get("model-viewer")) throw new Error("查看器未能启动");
+    viewer.autoRotateDelay = 0;
+    await setSource(model.file);
     view();
   }
   load().catch(error => get("hint").textContent = error.message);

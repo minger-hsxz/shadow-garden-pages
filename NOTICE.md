@@ -15,8 +15,9 @@
 
 - 暗影的衣角：559 生日彩蛋，使用 Python 生成的史莱姆长袍局部同人模型，建模脚本见 [build.py](可视化/3D模型/assets/shadow_hem/build.py)。
 - 暗影之剑：同人模型，作者 MasterKGH（[MakerWorld](https://makerworld.com/zh/models/794539-shadow-s-sword#profileId-733480)），CC0；本仓库保留原始 3MF 文件与剑形，将网页展示版改为黑紫色史莱姆材质，受光处呈柔和的灰紫色。
-- 撬棍：作者 Alexander Otterbeck（[Poly Haven](https://polyhaven.com/a/crowbar_01)），CC0；仅用于演示 3D 浏览功能，与动画中的撬棍造型不同。
+- 暗影国际象棋、怀表、撬棍：影实资料整理组（AI 辅助建模）同人模型。国际象棋建模脚本见 [build_chess.py](可视化/3D模型/build_chess.py)，怀表与撬棍见 [build_props.py](可视化/3D模型/build_props.py)。
 - 3D 查看器使用 `<model-viewer>`（`可视化/3D模型/vendor/`），其许可见同目录 `LICENSE`。
+- 提醒：目前建模精细程度还不太够，光泽度还原也不够理想，且带有推测性质。
 
 `assets/readme/` 与页签图标（`assets/favicon-*`）中的插图来自维护者本地「杂项」，为影实主题装饰变体（**大肥鱼**、GPT 娘等），**不是**影实官方立绘，仅用于 README 与站点非商业展示。这些图用的是 **Q 版二头身** 造型，直接参考 B 站 UP **这个刀子真甜** 的 Q 版大肥鱼与 Q 版 GPT 小龙娘，不是 ZipZipPipe 的正常比例立绘。
 
