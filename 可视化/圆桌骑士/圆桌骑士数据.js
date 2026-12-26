@@ -57,7 +57,7 @@ window.knightsOfRounds = {
       tags: ["第13席"],
       profile_id: "sinmara",
       summary:
-        "穆斯贝尔酋长国的精灵酋长，统治火山岛，出钱雇佣兵猎杀袭击岛屿的魔物（出自《七影列传》）。"
+        "幕斯佩尔大公国的精灵大公，统治火山岛，出钱雇佣兵猎杀袭击岛屿的魔物（出自《七影列传》）。"
     },
     mordred: {
       id: "mordred",
