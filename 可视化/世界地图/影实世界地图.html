@@ -98,7 +98,7 @@
       </nav>
       <article id="detail" aria-live="polite"></article>
     </main>
-    <footer>底图与固定云层由 AI 复原，海岸线仅供参考。手游在多岛海峡合标拉瓦卡司和阿尔缇娜，各国对应岛屿尚待确认。<a href="https://ja.wikipedia.org/wiki/陰の実力者になりたくて!#:~:text=多島海峡">地名参考 ↗</a></footer>
+    <footer>海岸线仅供参考。手游在多岛海峡合标拉瓦卡司和阿尔缇娜，各国对应岛屿尚待确认。<a href="https://ja.wikipedia.org/wiki/陰の実力者になりたくて!#:~:text=多島海峡">地名参考 ↗</a></footer>
   </div>
   <script src="vendor/leaflet/leaflet.js"></script>
   <script src="地图数据.js"></script>
@@ -126,8 +126,8 @@
       attributionControl: false,
     });
 
-    L.imageOverlay("复现原地图.png", bounds, { interactive: false, className: "pass-through" }).addTo(map);
-    L.imageOverlay("复现云层.png", bounds, { opacity: 1, interactive: false, className: "pass-through" }).addTo(map);
+    L.imageOverlay("底图.webp", bounds, { interactive: false, className: "pass-through" }).addTo(map);
+    L.imageOverlay("云图.webp", bounds, { opacity: 1, interactive: false, className: "pass-through" }).addTo(map);
     function adjustLabels() {
       map.getContainer().classList.toggle("compact", map.getZoom() < -1.55);
     }
@@ -265,7 +265,7 @@
       if (item.id !== "oriana") return;
 
       const latlngs = item.polygon.map((xy) => toLatLng(xy));
-      orianaLayer = L.polygon(latlngs, orianaIdle);
+      orianaLayer = L.polygon(latlngs, { ...orianaIdle, smoothFactor: 0 });
       orianaLayer.on("click", (ev) => {
         L.DomEvent.stopPropagation(ev);
         openCountry("oriana_kingdom");

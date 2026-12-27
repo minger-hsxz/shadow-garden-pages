@@ -84,9 +84,9 @@
       "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-shadow-adult-image.png?1748855469",
       "early_art": "assets/mog/shadow-early_art.webp",
       "early_art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-shadow-kids-image.png?1748855469",
-      "field_note": "苹果汁为用户补充的喜好。；化名按伪装身份收录；让·皮埃尔为漫画原创。；化名／身份可点进已有档案；无单独档案者仅列文字。",
+      "field_note": "苹果汁为用户补充的喜好。；化名按伪装身份收录；让·皮埃尔为漫画原创。；化名／身份可点进已有档案；无单独档案者仅列文字。暗影的各种马甲国籍都记米德加尔王国。漆黑之骑士是希德在地球用的化名／身份。",
       "department": "暗影花园盟主",
-      "public_name": "时髦暴汉杀手（前世）、时髦盗贼杀手（幼时）、吉米那・塞涅、约翰·史密斯、铃木·霍普、开膛手杰克、纳佐诺・塞涅（第七卷）、让·皮埃尔（漫画原创）",
+      "public_name": "时髦暴汉杀手（前世）、时髦盗贼杀手（幼时）、吉米那・塞涅、约翰·史密斯、铃木·霍普、开膛手杰克、纳佐诺・塞涅（第七卷）、漆黑之骑士（地球）、让·皮埃尔（漫画原创）",
       "relationships": [
         {
           "label": "总指挥",
@@ -103,7 +103,7 @@
             "nazono",
             "suzuki-hope"
           ],
-          "note": "伪装身份；本尊吉米那见吉米那档案说明。开膛手杰克等暂无单独档案。"
+          "note": "伪装身份，国籍都记米德加尔王国。本尊吉米那见另一条档案。漆黑之骑士是希德在地球用的化名／身份。开膛手杰克等暂无单独档案。"
         },
         {
           "label": "前世",
@@ -375,6 +375,9 @@
         {
           "label": "纳佐诺・塞涅（第七卷）",
           "profile_id": "nazono"
+        },
+        {
+          "label": "漆黑之骑士（地球）"
         },
         {
           "label": "让·皮埃尔（漫画原创）"
@@ -652,7 +655,8 @@
       "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-alpha-adult-image.png?1748855469",
       "early_art": "assets/mog/alpha-early_art.webp",
       "early_art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-alpha-kids-image.png?1748855469",
-      "title": "最优（最優）",
+      "title": "最优秀（最優）",
+      "field_note": "称号按 TeamCaravan 的译名写作「最优秀」。此前档案写作「最优」。",
       "department": "总指挥",
       "number_label": "七影第 1 席（Α · Alpha）",
       "member_numbers": [
@@ -732,7 +736,9 @@
         "阿尔弗雷德",
         "桔梗",
         "阿尔法版 I AM ATOMIC",
-        "拉吉塔"
+        "拉吉塔",
+        "最优",
+        "最优秀"
       ],
       "anime_bios": [
         {
@@ -1613,6 +1619,7 @@
       "early_art": "assets/mog/delta-early_art.webp",
       "early_art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-delta-kids-image.png?1748855469",
       "title": "暴君",
+      "field_note": "德尔塔与贾格诺特都被称作「暴君」。贾格诺特是德尔塔杀的。有说法是德尔塔抢了他的暴君称号，也有说法是两者恰巧都叫暴君。目前还不能确定是哪一种。",
       "department": "军令部",
       "number_label": "七影第 4 席（Δ · Delta）",
       "member_numbers": [
@@ -1656,9 +1663,16 @@
         {
           "label": "击杀的人",
           "people": [
-            "mundane"
+            "jimina-true"
           ],
           "note": "《七影列传》中击杀本尊吉米那·塞涅"
+        },
+        {
+          "label": "击杀的人",
+          "people": [
+            "juggernaut"
+          ],
+          "note": "无法都市黑塔的暴君"
         },
         {
           "label": "治疗者",
@@ -2628,8 +2642,8 @@
       ],
       "ln_bios": [
         {
-          "text": "七阴第七席，精灵。寡言、懒散、爱睡。在暗影花园主责研发，以「阴之睿智」为据发明各种东西。为研究不惜牺牲，执着于解开阴之睿智。希德觉得她「为少数所爱之物抛下其余」的生活方式与自己相似，却因对方总缠着要智慧而对她略显粗暴。",
-          "quote": "「阴之睿智的发展，本来就会伴随牺牲啊」",
+          "text": "七阴第七席，精灵。寡言、懒散、爱睡。在暗影花园主责研发，以「影之睿智」为据发明各种东西。为研究不惜牺牲，执着于解开影之睿智。希德觉得她「为少数所爱之物抛下其余」的生活方式与自己相似，却因对方总缠着要智慧而对她略显粗暴。",
+          "quote": "「影之睿智的发展，本来就会伴随牺牲啊」",
           "age": "17 岁",
           "sources": [
             {
@@ -2639,7 +2653,7 @@
           ]
         }
       ],
-      "quote_zh": "「阴之睿智的发展，本来就会伴随牺牲啊」",
+      "quote_zh": "「影之睿智的发展，本来就会伴随牺牲啊」",
       "ln_card": "轻小说人物档案图/伊塔.jpg",
       "abilities": [
         {
@@ -3204,7 +3218,8 @@
           "age": 18,
           "url": "https://altema.jp/kagemasu/chara/25"
         }
-      ]
+      ],
+      "nationality": "米德加尔王国"
     },
     {
       "id": "pai",
@@ -3702,7 +3717,8 @@
         }
       ],
       "quote_zh": "「您还记得我，不胜荣幸。我是欧米伽」",
-      "ln_card": "轻小说人物档案图/欧米伽.jpg"
+      "ln_card": "轻小说人物档案图/欧米伽.jpg",
+      "nationality": "贝卡达帝国"
     },
     {
       "id": "victoria",
@@ -5882,6 +5898,7 @@
           ]
         }
       ],
+      "title": "灾厄魔女",
       "search_terms": [
         "血枪",
         "灾厄魔女",
@@ -6695,6 +6712,7 @@
         "Original Knight",
         "救世主"
       ],
+      "title": "初始的骑士",
       "age_records": [
         {
           "value": "20 岁",
@@ -7274,15 +7292,15 @@
           ]
         },
         {
-          "label": "击杀者",
+          "label": "本尊",
           "people": [
-            "delta"
+            "jimina-true"
           ],
-          "note": "《七影列传》，本尊吉米那·塞涅"
+          "note": "希德借用了本尊的名字和相貌"
         }
       ],
-      "bio_zh": "本条同时指两层：①《七影列传》中的本尊吉米那・塞涅——落魄魔剑士，遭德尔塔击杀；②希德／暗影参加武心祭时，模仿其外貌的伪装身份。页面立绘与动画角色页主要对应后者。",
-      "field_note": "「吉米那・塞涅」一名兼指列传本尊与暗影化身；本尊无独立官方立绘条目时，资料合在本页说明。",
+      "bio_zh": "希德／暗影参加武心祭时使用的伪装身份，外貌模仿五年前已死的本尊吉米那・塞涅。本尊另见单独档案。",
+      "field_note": "这一条是暗影假扮的吉米那・塞涅，国籍记米德加尔王国。列传本尊见「吉米那・塞涅（本尊）」。",
       "cards": [
         {
           "age_state": "empty",
@@ -7293,7 +7311,7 @@
           "url": "https://altema.jp/kagemasu/chara/50"
         }
       ],
-      "nationality": "阿尔缇娜帝国"
+      "nationality": "米德加尔王国"
     },
     {
       "id": "quinton",
@@ -7674,6 +7692,16 @@
         "暴君",
         "Juggernaut"
       ],
+      "title": "暴君",
+      "field_note": "贾格诺特号称「暴君」。德尔塔也有「暴君」称号，并且是德尔塔杀了他。有说法是德尔塔抢了他的暴君称号，也有说法是两者恰巧都叫暴君。目前还不能确定是哪一种。",
+      "relationships": [
+        {
+          "label": "击杀者",
+          "people": [
+            "delta"
+          ]
+        }
+      ],
       "age_records": [],
       "sources": [
         {
@@ -7805,7 +7833,8 @@
           "age": null,
           "url": "https://altema.jp/kagemasu/chara/80"
         }
-      ]
+      ],
+      "nationality": "米德加尔王国"
     },
     {
       "id": "gettan",
@@ -8589,7 +8618,8 @@
       "art": "assets/ln/nazono-art.png",
       "icon": "assets/ln/nazono-icon.png",
       "art_source": "轻小说人物档案图/",
-      "art_url": "轻小说人物档案图/纳佐诺.webp"
+      "art_url": "轻小说人物档案图/纳佐诺.webp",
+      "nationality": "米德加尔王国"
     },
     {
       "group": "七影与暗影",
