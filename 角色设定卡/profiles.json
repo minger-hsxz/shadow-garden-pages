@@ -143,6 +143,12 @@
             "eta"
           ],
           "note": "维多利亚：动画婚闹篇，治疗好 559 号，由她斩杀关德伊；七影全员：均为被暗影治好的凭依者"
+        },
+        {
+          "label": "红月事件中以漆黑旋救下",
+          "people": [
+            "clautia"
+          ]
         }
       ],
       "search_terms": [
@@ -298,7 +304,7 @@
             },
             {
               "name": "I AM RECOVERY ATOMIC",
-              "desc": "治疗核弹：可广域疗伤、治愈魔力暴走等。"
+              "desc": "大范围治疗术，能疗伤、平息魔力暴走，也能治疗食尸鬼。"
             },
             {
               "name": "I AM ATOMIC SWORD",
@@ -344,6 +350,14 @@
             {
               "name": "超载",
               "desc": "小时候救姐姐时使用。当时身体强度还不够的「妥协式」技能，可暂时超载。"
+            },
+            {
+              "name": "史莱姆狙击",
+              "desc": "瘦骑士事件中，暗影把史莱姆凝成小球，用魔力将其射出。"
+            },
+            {
+              "name": "漆黑旋",
+              "desc": "卷起漆黑的魔力旋风。暗影在红月事件中用这招救下库洛缇娅，《七影列传》中也曾出现。"
             }
           ]
         }
@@ -567,7 +581,8 @@
           }
         }
       ],
-      "nationality": "米德加尔王国"
+      "nationality": "米德加尔王国",
+      "magic_color": "青紫色（小说明确描写）"
     },
     {
       "id": "alpha",
@@ -917,7 +932,8 @@
           "url": "https://www.bilibili.com/video/BV1pc8M6zEor/"
         }
       ],
-      "nationality": "精灵之国的远之清流"
+      "nationality": "精灵之国的远之清流",
+      "magic_color": "蓝色"
     },
     {
       "id": "beta",
@@ -1538,7 +1554,8 @@
           "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
           "url": "https://www.bilibili.com/video/BV1uzoaYdEM9/"
         }
-      ]
+      ],
+      "magic_color": "蓝色"
     },
     {
       "id": "delta",
@@ -1836,7 +1853,8 @@
           "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
           "url": "https://www.bilibili.com/video/BV1WYJJzcERs/"
         }
-      ]
+      ],
+      "magic_color": "蓝色"
     },
     {
       "id": "epsilon",
@@ -2188,7 +2206,8 @@
           "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
           "url": "https://www.bilibili.com/video/BV1m6G26yEPE/"
         }
-      ]
+      ],
+      "magic_color": "蓝色"
     },
     {
       "id": "zeta",
@@ -3906,7 +3925,8 @@
           "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
           "url": "https://www.bilibili.com/video/BV16dFBzbER9/"
         }
-      ]
+      ],
+      "magic_color": "深蓝色"
     },
     {
       "id": "664",
@@ -4069,7 +4089,8 @@
         }
       ],
       "quote_zh": "「禁止独断，知道吗？」",
-      "ln_card": "轻小说人物档案图/664、665.jpg"
+      "ln_card": "轻小说人物档案图/664、665.jpg",
+      "magic_color": "深蓝色"
     },
     {
       "id": "665",
@@ -4482,7 +4503,8 @@
           "name_zh": "魔人化公主"
         }
       ],
-      "nationality": "奥里亚那王国"
+      "nationality": "奥里亚那王国",
+      "magic_color": "恶魔凭依前为金色，666时期为绿色，成为女王后又呈金色"
     },
     {
       "id": "alexiamid",
@@ -4669,7 +4691,8 @@
           ]
         }
       ],
-      "nationality": "米德加尔王国"
+      "nationality": "米德加尔王国",
+      "magic_color": "金色、银白色"
     },
     {
       "id": "irismid",
@@ -4799,7 +4822,8 @@
           "note": "武心祭，未击杀"
         }
       ],
-      "nationality": "米德加尔王国"
+      "nationality": "米德加尔王国",
+      "magic_color": "常态红色，动画第一季第20集败给暗影后转为红黑色"
     },
     {
       "id": "clare",
@@ -5006,7 +5030,8 @@
           "url": "https://www.bilibili.com/video/BV1aFXCY7EWQ/"
         }
       ],
-      "nationality": "米德加尔王国"
+      "nationality": "米德加尔王国",
+      "magic_color": "黄色"
     },
     {
       "id": "shelly",
@@ -5491,7 +5516,8 @@
           "note": "武心祭，未击杀"
         }
       ],
-      "nationality": "精灵之国"
+      "nationality": "精灵之国",
+      "magic_color": "银色"
     },
     {
       "id": "yukime",
@@ -5664,7 +5690,8 @@
           ]
         }
       ],
-      "nationality": "无法都市"
+      "nationality": "无法都市",
+      "magic_color": "金色（金毛九尾形态）"
     },
     {
       "id": "annerose",
@@ -5787,7 +5814,8 @@
           "note": "武心祭，未击杀"
         }
       ],
-      "nationality": "贝卡达帝国"
+      "nationality": "贝卡达帝国",
+      "magic_color": "黄色"
     },
     {
       "id": "aurora",
@@ -5894,6 +5922,10 @@
             {
               "name": "血枪",
               "desc": "以血为媒介操控液体并射出攻击。暗影在对战中从她处学得「血枪」，并扩展为可控制水、史莱姆等更多液体。"
+            },
+            {
+              "name": "I AM THE ALL RANGE ATOMIC（尝试未成）",
+              "desc": "动画中，奥罗拉借用克莱尔的身体尝试复现暗影的招式，因克莱尔的身体无法承受而中断。仅凭这一幕无法判断奥罗拉本人能否施展。"
             }
           ]
         }
@@ -5948,7 +5980,8 @@
           ],
           "note": "圣域，未击杀"
         }
-      ]
+      ],
+      "magic_color": "黑红或暗红，受红色背景影响，黑色条纹不明显"
     },
     {
       "id": "elizabeth",
@@ -6028,6 +6061,10 @@
             {
               "name": "血枪",
               "desc": "以血为媒介操控液体并射出攻击（血枪）。与奥罗拉同属液体控制系能力，主要控制血液。"
+            },
+            {
+              "name": "飞行",
+              "desc": "能在空中飞行。"
             }
           ]
         }
@@ -6072,7 +6109,9 @@
           "note": "血月事件，未击杀"
         }
       ],
-      "nationality": "无法都市"
+      "nationality": "无法都市",
+      "title": "血之女王",
+      "magic_color": "红色"
     },
     {
       "id": "ollivier",
@@ -6179,7 +6218,8 @@
             "beatrix"
           ]
         }
-      ]
+      ],
+      "magic_color": "疑似金色"
     },
     {
       "id": "riri",
@@ -6868,7 +6908,8 @@
           "note": "救出克莱尔时"
         }
       ],
-      "nationality": "米德加尔王国"
+      "nationality": "米德加尔王国",
+      "magic_color": "黑红色（服药后）"
     },
     {
       "id": "zenon",
@@ -6922,7 +6963,8 @@
           "note": "王都地下研究设施"
         }
       ],
-      "nationality": "米德加尔王国"
+      "nationality": "米德加尔王国",
+      "magic_color": "黑红色（服药后）"
     },
     {
       "id": "glen",
@@ -6960,7 +7002,8 @@
           ]
         }
       ],
-      "nationality": "米德加尔王国"
+      "nationality": "米德加尔王国",
+      "title": "狮子髭"
     },
     {
       "id": "marco",
@@ -7072,7 +7115,8 @@
           ]
         }
       ],
-      "nationality": "米德加尔王国"
+      "nationality": "米德加尔王国",
+      "magic_color": "黑红色"
     },
     {
       "id": "thin-knight",
@@ -7136,7 +7180,8 @@
           ]
         }
       ],
-      "nationality": "米德加尔王国"
+      "nationality": "米德加尔王国",
+      "magic_color": "黑红色"
     },
     {
       "id": "rex",
@@ -7173,7 +7218,20 @@
             }
           ]
         }
-      ]
+      ],
+      "title": "叛逆游戏",
+      "abilities": [
+        {
+          "category": "技能",
+          "items": [
+            {
+              "name": "撒网",
+              "desc": "动画中以魔力丝线在周围布网，能在有人触网的瞬间察觉对方，却没能发现暗影。"
+            }
+          ]
+        }
+      ],
+      "magic_color": "黑红色"
     },
     {
       "id": "nelson",
@@ -7481,7 +7539,20 @@
           ],
           "note": "武心祭，未击杀"
         }
-      ]
+      ],
+      "title": "不败金龙／常胜金龙",
+      "abilities": [
+        {
+          "category": "技能",
+          "items": [
+            {
+              "name": "邪神秒杀·金龙剑",
+              "desc": "动画中，耀眼的金色魔力在闪光中化作一条金龙。"
+            }
+          ]
+        }
+      ],
+      "magic_color": "闪亮的金黄色"
     },
     {
       "id": "doem",
@@ -7675,7 +7746,8 @@
           ]
         }
       ],
-      "nationality": "无法都市"
+      "nationality": "无法都市",
+      "magic_color": "红色"
     },
     {
       "id": "juggernaut",
@@ -7724,7 +7796,8 @@
           ]
         }
       ],
-      "nationality": "无法都市"
+      "nationality": "无法都市",
+      "magic_color": "黑金色"
     },
     {
       "id": "crimson",
@@ -7774,7 +7847,8 @@
           "note": "红月之夜"
         }
       ],
-      "nationality": "无法都市"
+      "nationality": "无法都市",
+      "magic_color": "红色"
     },
     {
       "id": "john-smith",
@@ -7892,7 +7966,8 @@
           ],
           "note": "假钞篇"
         }
-      ]
+      ],
+      "magic_color": "黑红色"
     },
     {
       "id": "garter",

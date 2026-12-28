@@ -55,13 +55,16 @@ small{white-space:nowrap}
 <p id="intro"></p>
 <div class="tags" id="tags" hidden></div>
 <dl><dt>模型作者</dt><dd id="author"></dd><dt>授权</dt><dd id="license"></dd><dt>来源</dt><dd><a id="source" target="_blank" rel="noopener"></a></dd></dl>
+<div class="tags" id="references" hidden style="margin-top:16px"></div>
 </aside></main>
 <footer>同人及通用素材，作者与授权见各模型信息。提醒：目前建模精细程度还不太够，光泽度还原也不够理想，且带有推测性质。</footer>
 <script src="assets/chess/parts.js"></script>
 <script src="items.js"></script>
 <script>
 const model = MODELS.find(m => m.id === params.get("id"));
-if (params.has("q")) get("back").href += "?q=" + encodeURIComponent(params.get("q"));
+const backQuery = new URLSearchParams();
+for (const key of ["q","category"]) if (params.get(key)) backQuery.set(key,params.get(key));
+if (backQuery.toString()) get("back").href += "?" + backQuery;
 if (!model) {
   document.querySelector("main").textContent = "没有找到该物品，请返回图鉴重新选择。";
 } else {
@@ -150,6 +153,7 @@ function show(model) {
   document.title = model.name + " · 物品图鉴";
   for (const key of ["intro","author","license"]) get(key).textContent = model[key];
   fillTags(get("tags"), model);
+  fillReferences(get("references"), model);
   get("title").textContent = model.name;
   get("source").href = model.source;
   get("source").textContent = model.label || model.source;

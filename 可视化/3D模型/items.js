@@ -26,11 +26,12 @@ const MODELS = [
    alternate:{file:"assets/crowbar_01/web.glb", label:"下载史莱姆撬棍（GLB）",
      intro:"黑紫色史莱姆塑成的撬棍。一端压扁成薄刃，另一端直角弯折，末端分为双齿。",
      tags:[{label:"持有者", id:"shadow", name:"希德·卡盖诺"}]}},
-  {id:"watch", name:"怀表", category:"古遗物类", keywords:"时间 激活 激发 古文字 pocket watch 不可逆转之怀表 不可逆の懐中時計", file:"assets/watch/web.glb", poster:"assets/watch/preview.webp",
+  {id:"watch", name:"不可逆转之怀表", category:"古遗物/魔道具", keywords:"时间 激活 激发 古文字 pocket watch 不可逆转之怀表 不可逆の懐中時計", file:"assets/watch/web.glb", poster:"assets/watch/preview.webp",
    author:"影实资料整理组（AI 辅助建模）", license:"同人模型，原作设定版权归原权利方",
    source:"assets/watch/web.glb", label:"下载正常态（GLB）",
-   intro:"打开金色表盖，三根指针顺时针加速走动。激活后以四倍速度逆转，星形刻度和宝石亮起红光。",
-   tags:[{label:"持有者", id:"alpha", name:"阿尔法"},{label:"持有者", id:"shadow", name:"希德·卡盖诺"},{label:"持有者", id:"freya", name:"芙蕾雅"}]}
+   intro:"外典《献给凋零之影的镇魂歌》中的关键古遗物，能让人穿越时空。关于它能否改变历史，读者仍有不同解读。模型演示：打开金色表盖，三根指针顺时针加速走动。激活后以四倍速度逆转，星形刻度和宝石亮起红光。",
+   tags:[{label:"持有者", id:"alpha", name:"阿尔法"},{label:"持有者", id:"shadow", name:"希德·卡盖诺"},{label:"持有者", id:"freya", name:"芙蕾雅"}],
+   references:[{"floor": 2, "url": "https://tieba.baidu.com/p/11212030953?pid=154160625677", "label": "参考 · 第 2 楼"}]}
 ];
 const get = id => document.getElementById(id);
 const params = new URLSearchParams(location.search);
@@ -61,6 +62,20 @@ function fillTags(box, model) {
     note.className = "tag-note";
     note.textContent = model.tag_note;
     box.append(note);
+  }
+  box.hidden = !box.childNodes.length;
+}
+
+function fillReferences(box, model) {
+  box.replaceChildren();
+  for (const reference of model.references || []) {
+    const link = document.createElement("a");
+    link.href = reference.url;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent = reference.label;
+    link.title = "米德加尔的恶鬼〈个人向影实古遗物收录大全〉";
+    box.append(link);
   }
   box.hidden = !box.childNodes.length;
 }

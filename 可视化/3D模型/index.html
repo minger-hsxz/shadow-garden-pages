@@ -23,18 +23,30 @@ h2{margin:6px 0}
 .tag{color:var(--accent);background:var(--well)}
 .tag:hover{border-color:var(--purple);color:var(--fg)}
 .tag-note{color:var(--muted)}
+.references{display:flex;flex-wrap:wrap;gap:4px 12px;padding:0 18px 16px;font-size:12px}
+.references a{color:var(--muted)}
+.references a:hover{color:var(--accent)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 24px}
+.filters button{padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--well);color:var(--fg);font:inherit;font-size:14px;cursor:pointer}
+.filters button[aria-pressed=true]{border-color:var(--purple);color:var(--accent)}
+.card{display:flex;flex-direction:column}
+.card>a{flex:1}
+.info p{line-height:1.7}
 </style>
 <body class="page">
 <header class="mast"><div><a href="../../index.html">← 影实资料</a><h1>物品图鉴</h1></div><small>Beta 测试</small></header>
 <main>
 <p class="notice">提醒：目前建模精细程度还不太够，光泽度还原也不够理想，且带有推测性质。</p>
 <div class="search"><input type="search" id="search" aria-label="搜索物品" placeholder="搜索物品名称、类别、标签或英文名"><span id="count" role="status"></span></div>
+<div class="filters" id="filters" role="group" aria-label="按类别筛选"></div>
 <div id="items"></div>
-<template id="card"><article class="card"><a><img alt=""><div class="info"><strong>查看 3D →</strong><span></span><h2></h2><p></p></div></a><div class="tags"></div></article></template>
+<p class="notice" id="artifact-reference">古遗物/魔道具参考来源 · 百度贴吧 米德加尔的恶鬼〈<a href="https://tieba.baidu.com/p/11212030953" target="_blank" rel="noopener">个人向影实古遗物收录大全</a>〉。本类收录古代遗物、新开发的魔道具及部分秘药，内容根据该帖及其评论整理，其中的推测和存疑之处已在相应条目中注明。</p>
+<template id="card"><article class="card"><a><img alt=""><div class="info"><strong>查看 3D →</strong><span></span><h2></h2><p></p></div></a><div class="tags"></div><div class="references" hidden></div></article></template>
 </main>
 <footer>同人及通用素材，作者与授权见各模型信息</footer>
 <script src="assets/chess/parts.js"></script>
 <script src="items.js"></script>
+<script src="artifacts.js"></script>
 <script>
 const chessSet = MODELS.find(m => m.id === "chess");
 const pieces = chessModels.filter(p=>p.id!=="board").map(p=>({
@@ -45,13 +57,42 @@ const pieces = chessModels.filter(p=>p.id!=="board").map(p=>({
 }));
 const search = get("search");
 search.value = params.get("q") || "";
+const existingPending = [
+  {name:"契约戒指", intro:"奥里亚纳王国婚礼事件中，关德伊夺走戒指，随后遭到559号率队强袭。",
+   tags:[{label:"相关人物",id:"kouadoi",name:"关德伊"},{label:"相关人物",id:"victoria",name:"维多利亚（559）"}]},
+  {name:"伊塔的治疗用魔道具（暂称）", intro:"泽塔曾借助伊塔的古遗物治疗妮娜的恶魔凭依。具体名称与外形待考。",
+   tags:[{label:"相关人物",id:"eta",name:"伊塔"},{label:"使用者",id:"zeta",name:"泽塔"},{label:"治疗对象",id:"nina",name:"妮娜"}]}
+];
+const categories = ["武器类","古遗物/魔道具","其他"];
+const pending = [...artifactItems,...existingPending].map(item => ({...item,category:item.category || "古遗物/魔道具",poster:"waiting.svg"}));
+let activeCategory = categories.includes(params.get("category")) ? params.get("category") : "";
+function renderFilters() {
+  get("filters").replaceChildren();
+  for (const category of ["", ...categories]) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = category || "全部";
+    button.setAttribute("aria-pressed", String(activeCategory === category));
+    button.onclick = () => {
+      activeCategory = category;
+      const url = new URL(location.href);
+      if (category) url.searchParams.set("category", category);
+      else url.searchParams.delete("category");
+      try { history.replaceState(null, "", url); } catch (error) { /* 本地文件页面可能不允许修改地址 */ }
+      filterItems();
+    };
+    get("filters").append(button);
+  }
+}
+
 function filterItems() {
   const q = search.value.trim().toLowerCase();
-  const matches = [...MODELS,...pieces].filter(m => [m.name,m.category,m.label,m.keywords,m.keywords_extra,tagText(m)].join(" ").toLowerCase().includes(q));
+  const matches = [...MODELS,...pending,...pieces].filter(m => (!activeCategory || m.category === activeCategory) && [m.name,m.category,m.label,m.keywords,m.keywords_extra,m.intro,tagText(m)].join(" ").toLowerCase().includes(q));
+  renderFilters();
   get("count").textContent = matches.length + " 件物品";
   get("items").replaceChildren();
   if (!matches.length) get("items").textContent = "没有匹配的物品，请换个关键词。";
-  for (const category of ["武器类","古遗物类","其他"]) {
+  for (const category of categories) {
     const group = matches.filter(m => m.category === category);
     if (!group.length) continue;
     const title = document.createElement("h2");
@@ -64,8 +105,10 @@ function filterItems() {
     const query = new URLSearchParams({id:m.id});
     if (m.part) query.set("part",m.part);
     if (q) query.set("q",search.value);
+    if (activeCategory) query.set("category",activeCategory);
     const view = card.querySelector("a");
-    view.href = "viewer.html?" + query;
+    if (!m.id) view.querySelector("strong").remove();
+    else view.href = "viewer.html?" + query;
     card.querySelector("img").loading = "lazy";
     card.querySelector("img").src = m.poster;
     card.querySelector("img").alt = m.name;
@@ -73,6 +116,7 @@ function filterItems() {
     card.querySelector("h2").textContent = m.name;
     card.querySelector("p").textContent = m.intro;
     fillTags(card.querySelector(".tags"), m.alternate ? {...m, tags:modelTags(m)} : m);
+    fillReferences(card.querySelector(".references"), m);
     cards.append(card);
     }
   }

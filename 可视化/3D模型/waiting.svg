@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+<rect width="600" height="400" fill="#191827"/>
+<path d="M300 62l72 41v84l-72 42-72-42v-84z M228 103l72 42 72-42 M300 145v84" fill="none" stroke="#c9af7d" stroke-width="3"/>
+<text x="300" y="306" text-anchor="middle" fill="#eed7ab" font-size="32" letter-spacing="6">等待建模</text>
+</svg>

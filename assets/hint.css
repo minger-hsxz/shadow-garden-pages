@@ -1,0 +1,15 @@
+body button.sg-hint {
+  display:inline-grid; place-items:center; vertical-align:middle;
+  width:20px; height:20px; min-width:0; min-height:0; padding:0; margin:-2px 0 0 4px;
+  border:0; background:transparent; border-radius:50%; color:#afa2d1; cursor:help;
+  box-shadow:none; line-height:1;
+}
+body button.sg-hint svg { width:15px; height:15px; }
+body button.sg-hint:is(:hover,:focus-visible) { color:#eadcff; background:#9581cc2b; }
+#sg-tooltip {
+  position:fixed; z-index:9999; box-sizing:border-box; width:max-content;
+  max-width:min(330px, calc(100vw - 24px)); max-height:calc(50vh - 30px); overflow:auto;
+  padding:10px 14px; border:1px solid #635579; border-radius:10px;
+  background:#262333; color:#f1edf9; box-shadow:0 6px 22px #0006;
+  font:400 13px/1.7 "Microsoft YaHei",sans-serif; white-space:pre-line; overflow-wrap:anywhere;
+}

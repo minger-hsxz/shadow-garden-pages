@@ -1,6 +1,6 @@
 # Shadow Garden Notes (*The Eminence in Shadow*) (Unofficial)
 
-**Version:** [0.1.4](VERSION) · [Changelog](CHANGELOG.md) (Chinese)
+**Version:** [0.1.5](VERSION) · [Changelog](CHANGELOG.md) (Chinese)
 
 **Languages:** [中文](README.md) · **English** · [日本語](README.ja.md)
 

@@ -51,7 +51,8 @@
           ]
         }
       ],
-      "nationality": "米德加尔王国"
+      "nationality": "米德加尔王国",
+      "magic_color": "黑红色（实验体状态）"
     },
     {
       "group": "其他",
@@ -319,7 +320,8 @@
       "name_jp": "マクシミリアン",
       "affiliation": "迪亚波罗斯教团 · 莫德雷德派（奥里亚纳残党）",
       "bio_zh": "手游付章角色。外号「冷酷」。莫德与多艾姆败亡后的奥里亚纳教团残党；化妆舞会线中与纽、克莱尔冲突后败死。",
-      "nationality": "奥里亚那王国"
+      "nationality": "奥里亚那王国",
+      "title": "冷酷"
     },
     {
       "group": "其他",
@@ -1728,7 +1730,8 @@
           ],
           "note": "与莫德雷德融合；手游称超究极魔王莫德雷德"
         }
-      ]
+      ],
+      "magic_color": "黑白两色"
     },
     {
       "group": "日本",
@@ -2498,6 +2501,55 @@
         }
       ],
       "nationality": "阿尔缇娜帝国"
+    },
+    {
+      "id": "grain",
+      "name_zh": "古莱因",
+      "group": "魔剑士协会",
+      "affiliation": "魔剑士协会",
+      "alias": [],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "icon": "",
+      "art": "",
+      "bio_zh": "红月事件中，在食尸鬼的进攻下负伤。",
+      "title": "刚腕",
+      "relationships": [
+        {
+          "label": "协会同僚",
+          "people": [
+            "clautia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clautia",
+      "name_zh": "库洛缇娅",
+      "group": "魔剑士协会",
+      "affiliation": "魔剑士协会",
+      "alias": [],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "icon": "",
+      "art": "",
+      "bio_zh": "对魔剑士协会高层颇为不满。红月事件中，她掩护其他魔剑士撤退，随后被暗影救下。",
+      "relationships": [
+        {
+          "label": "协会同僚",
+          "people": [
+            "grain"
+          ]
+        },
+        {
+          "label": "红月事件中救下她的人",
+          "people": [
+            "shadow"
+          ]
+        }
+      ]
     }
   ]
 }
