@@ -1,10 +1,12 @@
 # 影实（《想要成为影之实力者》）资料（非官方整理）
 
-**版本:** [0.1.5](VERSION) · [更新日志](CHANGELOG.md)
+**版本:** [0.2.0](VERSION) · [更新日志](CHANGELOG.md)
 
 **语言 / Languages:** **中文** · [English](README.en.md) · [日本語](README.ja.md)
 
 **在线浏览:** [https://minger-hsxz.github.io/shadow-garden-pages/](https://minger-hsxz.github.io/shadow-garden-pages/)
+
+[二创图库](https://minger-hsxz.github.io/shadow-garden-pages/二创图库/) 收录非官方月历与梗图，仅供非商业交流。欢迎通过 [Issues](https://github.com/minger-hsxz/shadow-garden-pages/issues) 投稿或联系删除。如版权方要求，我们会尽快删除相关作品。
 
 <p align="center">
   <img src="assets/readme/slime-dafeiyu.png" alt="影实相关装饰图 · 史莱姆大肥鱼" width="300">

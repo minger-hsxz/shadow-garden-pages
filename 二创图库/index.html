@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二创图库 · 影实资料</title>
+<link rel="stylesheet" href="../可视化/影实界面.css">
+<link rel="icon" href="../assets/favicon-32.png">
+<style>
+.notice { margin:20px 0; line-height:1.85; color:var(--muted); }
+strong,h2 { color:var(--accent) }
+.filters { display:flex; flex-wrap:wrap; gap:8px; margin:24px 0 16px }
+button { border:1px solid var(--line); border-radius:24px; padding:6px 16px; background:var(--panel); color:var(--fg) }
+button:hover,button[aria-pressed=true] { background:var(--accent); color:var(--bg) }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,235px),1fr)); gap:20px }
+article { background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden }
+article a:not(.author) { display:block; color:var(--fg); text-decoration:none }
+article a:not(.author):focus-visible { outline-offset:-3px }
+img { display:block; width:100%; aspect-ratio: 5/7; object-fit:contain; background:#0d0c13 }
+h2 { font-size:19px; padding:12px 16px }
+article p { padding:0 16px 16px; color:var(--muted) }
+#works-memes { grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); max-width:960px }
+#works-memes img { aspect-ratio:1 }
+small { color:var(--muted); align-self:center }
+.credit { font-size:14px; padding-bottom:12px }
+.ai { display:inline-block; margin-top:6px; padding:2px 8px; background:#362c4c; color:#dfcaff; border-radius:6px; font-size:13px }
+</style>
+</head>
+<body>
+<main class="page">
+<header class="mast">
+<div><h1>二创图库</h1><p>影实月历与梗图 · 现有作品均由本站维护者 minger-hsxz 制作，主要采用素材拼接的方式。</p></div>
+<a href="../index.html">← 返回首页</a>
+</header>
+<div class="panel notice">
+<p><strong>非官方二次创作 · 仅供非商业交流</strong></p>
+<p>本站不以这些作品营利，请勿商用。原作角色及素材的权利归各自权利人所有，图片不适用仓库的代码许可。
+如版权方要求删除，请<a href="https://github.com/minger-hsxz/shadow-garden-pages/issues/new?title=图库删除请求">告知作品名称或链接</a>，我们会尽快删除。</p>
+<p><strong>欢迎投稿</strong>　<a href="https://github.com/minger-hsxz/shadow-garden-pages/issues/new?title=二创图库投稿">在 GitHub 提交作品</a>，请附上本人创作的图片、署名、素材来源和创作说明，并注明同意本站非商业展示。</p>
+</div>
+<div class="filters" role="group" aria-label="作品分类">
+<button aria-pressed="true" aria-controls="works-calendar">月历 · 14</button>
+<button aria-pressed="false" aria-controls="works-memes">梗图 · 2</button>
+<small>点击作品查看高清图，可放大或保存</small>
+</div>
+<section class="grid" id="works-calendar" aria-label="月历"></section>
+<section class="grid" id="works-memes" aria-label="梗图" hidden></section>
+</main>
+<script>
+const aiMaterials = new Set(['26-6', '26-8-变体', '26-12']);
+function addWork(section, file, title, note = '', author = 'minger-hsxz') {
+  const card = document.createElement('article');
+  card.innerHTML = `<a href="${file}.webp"><img loading="lazy" src="${file}-small.webp" alt=""><h2>${title}</h2></a>`;
+  const credit = document.createElement('p');
+  credit.className = 'credit';
+  credit.textContent = '二创作者 · ';
+  const name = document.createElement('a');
+  name.className = 'author';
+  name.href = 'https://github.com/' + encodeURIComponent(author);
+  name.textContent = author;
+  credit.append(name);
+  if (aiMaterials.has(file)) {
+    const label = document.createElement('span');
+    label.className = 'ai';
+    label.textContent = '部分素材由 AI 生成';
+    credit.append(document.createElement('br'), label);
+  }
+  card.append(credit);
+  if (note) {
+    const caption = document.createElement('p');
+    caption.textContent = note;
+    card.append(caption);
+  }
+  document.getElementById("works-" + section).append(card);
+}
+addWork('calendar', '27-1', '2027 年 1 月');
+for (let month = 12; month >= 1; month--) {
+  const title = `2026 年 ${month} 月`;
+  addWork('calendar', '26-' + month, title);
+  if (month === 8) addWork('calendar', '26-8-变体', title + ' · 变体');
+}
+addWork('memes', '暗影的帝国式控制', '暗影的帝国式控制', '模仿黄仁勋的「帝国式控制」梗图，换暗影来演。');
+addWork('memes', '二公主调教', '二公主调教', '把二公主拿希德当波奇逗、大公主对妹妹的偏爱，还有贝塔的醋意，都放进同一条朋友圈。');
+const buttons = document.querySelectorAll('.filters button');
+function selectCategory() {
+  const active = location.hash === '#memes' ? 'memes' : 'calendar';
+  for (const button of buttons) {
+    const id = button.getAttribute('aria-controls');
+    button.setAttribute('aria-pressed', id === "works-" + active);
+    document.getElementById(id).hidden = id !== "works-" + active;
+  }
+}
+for (const button of buttons) {
+  button.onclick = () => {
+    history.replaceState(null, '', '#' + button.getAttribute('aria-controls').slice(6));
+    selectCategory();
+  };
+}
+selectCategory();
+window.addEventListener('hashchange', selectCategory);
+</script>
+</body>
+</html>
