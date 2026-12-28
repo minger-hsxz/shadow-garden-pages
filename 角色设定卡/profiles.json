@@ -582,7 +582,15 @@
         }
       ],
       "nationality": "米德加尔王国",
-      "magic_color": "青紫色（小说明确描写）"
+      "magic_color": "青紫色（小说明确描写）",
+      "alternate_art": {
+        "label": "希德",
+        "default_label": "暗影",
+        "art": "assets/mog/sid-art.webp",
+        "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-sid-adult-image.png?1748855469",
+        "early_art": "assets/mog/sid-early_art.webp",
+        "early_art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-sid-kids-image.png?1748855469"
+      }
     },
     {
       "id": "alpha",
@@ -2764,7 +2772,8 @@
       "likes": [
         "海",
         "森林",
-        "跳舞"
+        "跳舞",
+        "根汁汽水"
       ],
       "dislikes": [
         "葱"
@@ -2891,7 +2900,8 @@
       ],
       "alias": [
         "Iota"
-      ]
+      ],
+      "field_note": "根汁汽水为用户补充的喜好。"
     },
     {
       "id": "lambda",

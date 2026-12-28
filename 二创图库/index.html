@@ -40,7 +40,7 @@ small { color:var(--muted); align-self:center }
 </div>
 <div class="filters" role="group" aria-label="作品分类">
 <button aria-pressed="true" aria-controls="works-calendar">月历 · 14</button>
-<button aria-pressed="false" aria-controls="works-memes">梗图 · 2</button>
+<button aria-pressed="false" aria-controls="works-memes">梗图 · 3</button>
 <small>点击作品查看高清图，可放大或保存</small>
 </div>
 <section class="grid" id="works-calendar" aria-label="月历"></section>
@@ -48,6 +48,7 @@ small { color:var(--muted); align-self:center }
 </main>
 <script>
 const aiMaterials = new Set(['26-6', '26-8-变体', '26-12']);
+const aiGenerated = new Set(['糖葫芦']);
 function addWork(section, file, title, note = '', author = 'minger-hsxz') {
   const card = document.createElement('article');
   card.innerHTML = `<a href="${file}.webp"><img loading="lazy" src="${file}-small.webp" alt=""><h2>${title}</h2></a>`;
@@ -59,10 +60,10 @@ function addWork(section, file, title, note = '', author = 'minger-hsxz') {
   name.href = 'https://github.com/' + encodeURIComponent(author);
   name.textContent = author;
   credit.append(name);
-  if (aiMaterials.has(file)) {
+  if (aiMaterials.has(file) || aiGenerated.has(file)) {
     const label = document.createElement('span');
     label.className = 'ai';
-    label.textContent = '部分素材由 AI 生成';
+    label.textContent = aiGenerated.has(file) ? 'AI 生成' : '部分素材由 AI 生成';
     credit.append(document.createElement('br'), label);
   }
   card.append(credit);
@@ -81,6 +82,7 @@ for (let month = 12; month >= 1; month--) {
 }
 addWork('memes', '暗影的帝国式控制', '暗影的帝国式控制', '模仿黄仁勋的「帝国式控制」梗图，换暗影来演。');
 addWork('memes', '二公主调教', '二公主调教', '把二公主拿希德当波奇逗、大公主对妹妹的偏爱，还有贝塔的醋意，都放进同一条朋友圈。');
+addWork('memes', '糖葫芦', '糖葫芦', '手游语音里出现过「榛果杏仁焦糖巧克力摩卡香草鲜奶油浓缩咖啡蜂蜜星冰乐」，由此联想到最近的咒语糖葫芦，做了「暗影大人特制黑色史莱姆巧克力奶油奶酪芋泥奶皮子血糯米麻糍开心果碎杨枝甘露草莓蓝莓山楂糖葫芦」，让阿尔法一本正经地宣传它。');
 const buttons = document.querySelectorAll('.filters button');
 function selectCategory() {
   const active = location.hash === '#memes' ? 'memes' : 'calendar';
