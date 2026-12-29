@@ -57,6 +57,49 @@
     {
       "group": "其他",
       "alias": [
+        "89",
+        "No. 89",
+        "89番",
+        "89号"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "89",
+      "name_zh": "89号",
+      "name_jp": "89番",
+      "affiliation": "暗影花园 · 89 号",
+      "number_label": "89 号",
+      "member_numbers": [
+        89
+      ],
+      "race": "精灵",
+      "bio_zh": "暗影花园 89 号，精灵少女。小说曾提到她在换位比试中输给 559 号，因此一度丧失自信。第七卷中属于暗影庭院前往精灵之国的随行人员之一；后获准在精灵之国自行决断，并查明安诺里昂王离世及迪亚波罗斯教团插手王位继承战。",
+      "relationships": [
+        {
+          "label": "换位比试中击败她的人",
+          "people": [
+            "victoria"
+          ],
+          "note": "559 号指名挑战并落败"
+        },
+        {
+          "label": "同属庭院",
+          "people": [
+            "alpha",
+            "sakura"
+          ],
+          "note": "第七卷精灵之国随行"
+        }
+      ],
+      "nationality": "精灵之国"
+    },
+    {
+      "group": "其他",
+      "alias": [
         "Loki"
       ],
       "age_records": [],
@@ -1263,7 +1306,7 @@
       "name_zh": "隆",
       "name_jp": "リュウ",
       "affiliation": "精灵之国 · 保守派",
-      "bio_zh": "精灵剑士。序章中带着混混在基萨纳加围堵拉拉诺娅，被纳佐诺震断佩剑后逃离；后来以保守派一方的身份随肯度出现（文库第 7 卷；七卷阵营图标为「骑士侧」）。",
+      "bio_zh": "精灵剑士，曾是剑神的亲传弟子；后来是放弃培养还是另有原因，原文没有说明。序章中带着混混在基萨纳加围堵拉拉诺娅，被纳佐诺震断佩剑后逃离；后来以保守派一方的身份随肯度出现（文库第 7 卷；七卷阵营图标为「骑士侧」）。",
       "relationships": [
         {
           "label": "主君（候选人）",
@@ -1282,6 +1325,13 @@
           "people": [
             "nazono"
           ]
+        },
+        {
+          "label": "师父",
+          "people": [
+            "kenshin"
+          ],
+          "note": "曾作为亲传弟子受培养"
         }
       ],
       "nationality": "精灵之国"
@@ -1367,6 +1417,13 @@
           "people": [
             "otoutrion"
           ]
+        },
+        {
+          "label": "师父",
+          "people": [
+            "kenshin"
+          ],
+          "note": "据 Fandom，约百年前；已没人记得他曾师从剑神"
         }
       ],
       "nationality": "精灵之国"
@@ -1480,6 +1537,13 @@
             "nazono",
             "lalanoa"
           ]
+        },
+        {
+          "label": "相关人物",
+          "people": [
+            "nazono"
+          ],
+          "note": "预选中用消除身形的魔道具偷袭"
         }
       ],
       "nationality": "精灵之国"
@@ -2550,6 +2614,52 @@
           ]
         }
       ]
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "Sword God",
+        "剣神",
+        "剑神殿下"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "暂无可用官方立绘；据作品提及整理的简档，仅供检索，细节待原作核对。",
+      "icon": "",
+      "art": "",
+      "id": "kenshin",
+      "name_zh": "剑神",
+      "name_jp": "剣神",
+      "affiliation": "精灵之国 · 长老会",
+      "title": "剑神",
+      "bio_zh": "精灵之国长老会成员，剑术高手。第七卷中阿尔法等窃听长老会时被他察觉，他从窗边看向潜伏者，阿尔法随即下令撤退。隆以前曾作为他的亲传弟子受培养；后来是放弃培养还是另有原因，原文没有说明。萨基沙据 Fandom 记约百年前也曾师从剑神。",
+      "relationships": [
+        {
+          "label": "曾以亲传弟子培养",
+          "people": [
+            "ryuu"
+          ],
+          "note": "后续是否放弃培养，原文未说明"
+        },
+        {
+          "label": "曾指导",
+          "people": [
+            "sakisa"
+          ],
+          "note": "据 Fandom，约百年前"
+        },
+        {
+          "label": "察觉窃听的一方",
+          "people": [
+            "alpha",
+            "beta",
+            "eta",
+            "epsilon"
+          ]
+        }
+      ],
+      "nationality": "精灵之国"
     }
   ]
 }

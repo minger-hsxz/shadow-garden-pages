@@ -6,7 +6,7 @@ const MODELS = [
    intro:"影庭主题棋具，点击棋子可单独查看正面和背面。黑兵穿史莱姆装，白兵的披肩以菱形宝石固定。黑棋中的阿尔法和德尔塔按参考图外形辨认，棋位参照标准开局。",
    tag_note:"持有者待核查",
    tags:[{label:"参考原型", id:"alpha", name:"阿尔法"},{label:"参考原型", id:"delta", name:"德尔塔"},{label:"参考原型", id:"shadow", name:"希德·卡盖诺"}]},
-  {id:"shadow_hem", exposure:0.95, name:"暗影的衣角", category:"其他", keywords:"559 维多利亚 Victoria 生日 彩蛋 史莱姆长袍 袍角 Shadow",
+  {id:"shadow_hem", exposure:0.95, name:"暗影的衣角", category:"服装类", keywords:"559 维多利亚 Victoria 生日 彩蛋 史莱姆长袍 袍角 Shadow",
    file:"assets/shadow_hem/web.glb", poster:"assets/shadow_hem/preview.webp",
    author:"影实资料整理组（AI 辅助建模）", license:"同人模型，原作设定版权归原权利方",
    source:"assets/shadow_hem/web.glb", label:"下载衣角模型（GLB）",

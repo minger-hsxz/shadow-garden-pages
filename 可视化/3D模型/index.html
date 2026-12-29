@@ -4,6 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>物品图鉴 | 影实资料</title>
 <link rel="stylesheet" href="../影实界面.css">
+<link rel="stylesheet" href="../../assets/hint.css">
 <style>
 small{color:var(--accent);border:1px solid currentColor;border-radius:20px;padding:4px 12px}
 .search{display:flex;align-items:center;gap:18px;margin:28px 0 20px}
@@ -40,10 +41,11 @@ h2{margin:6px 0}
 <div class="search"><input type="search" id="search" aria-label="搜索物品" placeholder="搜索物品名称、类别、标签或英文名"><span id="count" role="status"></span></div>
 <div class="filters" id="filters" role="group" aria-label="按类别筛选"></div>
 <div id="items"></div>
-<p class="notice" id="artifact-reference">古遗物/魔道具参考来源 · 百度贴吧 米德加尔的恶鬼〈<a href="https://tieba.baidu.com/p/11212030953" target="_blank" rel="noopener">个人向影实古遗物收录大全</a>〉。本类收录古代遗物、新开发的魔道具及部分秘药，内容根据该帖及其评论整理，其中的推测和存疑之处已在相应条目中注明。</p>
+<p class="notice" id="artifact-reference">古遗物/魔道具参考来源 · 百度贴吧 米德加尔的恶鬼〈<a href="https://tieba.baidu.com/p/11212030953" target="_blank" rel="noopener">个人向影实古遗物收录大全</a>〉。图鉴另分武器、秘术、服装、场景等类。内容根据该帖、小说第七卷、外典及维护者补充整理，其中的推测和存疑之处已在相应条目中注明。</p>
 <template id="card"><article class="card"><a><img alt=""><div class="info"><strong>查看 3D →</strong><span></span><h2></h2><p></p></div></a><div class="tags"></div><div class="references" hidden></div></article></template>
 </main>
 <footer>同人及通用素材，作者与授权见各模型信息</footer>
+<script src="../../assets/hint.js"></script>
 <script src="assets/chess/parts.js"></script>
 <script src="items.js"></script>
 <script src="artifacts.js"></script>
@@ -63,7 +65,7 @@ const existingPending = [
   {name:"伊塔的治疗用魔道具（暂称）", intro:"泽塔曾借助伊塔的古遗物治疗妮娜的恶魔凭依。具体名称与外形待考。",
    tags:[{label:"相关人物",id:"eta",name:"伊塔"},{label:"使用者",id:"zeta",name:"泽塔"},{label:"治疗对象",id:"nina",name:"妮娜"}]}
 ];
-const categories = ["武器类","古遗物/魔道具","其他"];
+const categories = ["武器类","古遗物/魔道具","秘术","服装类","场景","其他"];
 const pending = [...artifactItems,...existingPending].map(item => ({...item,category:item.category || "古遗物/魔道具",poster:"waiting.svg"}));
 let activeCategory = categories.includes(params.get("category")) ? params.get("category") : "";
 function renderFilters() {
@@ -87,7 +89,7 @@ function renderFilters() {
 
 function filterItems() {
   const q = search.value.trim().toLowerCase();
-  const matches = [...MODELS,...pending,...pieces].filter(m => (!activeCategory || m.category === activeCategory) && [m.name,m.category,m.label,m.keywords,m.keywords_extra,m.intro,tagText(m)].join(" ").toLowerCase().includes(q));
+  const matches = [...MODELS,...pending,...pieces].filter(m => (!activeCategory || m.category === activeCategory) && [m.name,m.category,m.label,m.keywords,m.keywords_extra,m.intro,m.hint,tagText(m)].join(" ").toLowerCase().includes(q));
   renderFilters();
   get("count").textContent = matches.length + " 件物品";
   get("items").replaceChildren();
@@ -114,7 +116,9 @@ function filterItems() {
     card.querySelector("img").alt = m.name;
     card.querySelector("span").textContent = m.category;
     card.querySelector("h2").textContent = m.name;
-    card.querySelector("p").textContent = m.intro;
+    const intro = card.querySelector("p");
+    intro.textContent = m.intro;
+    if (m.hint) intro.append(makeHint("查看猜想", m.hint));
     fillTags(card.querySelector(".tags"), m.alternate ? {...m, tags:modelTags(m)} : m);
     fillReferences(card.querySelector(".references"), m);
     cards.append(card);
