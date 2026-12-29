@@ -122,10 +122,18 @@ def main():
     records = json.loads(
         (WORKSPACE / "角色设定卡" / "profiles.json").read_text(encoding="utf-8")
     )["profiles"]
+    brief_records = json.loads(
+        (WORKSPACE / "角色设定卡" / "profiles_no_art.json").read_text(encoding="utf-8")
+    )["profiles"]
+    character_keys = ("name_zh", "icon", "title", "department", "true_name",
+                      "public_name", "number_label", "alias")
     characters = {
-        p["id"]: {key: p[key] for key in ("name_zh", "icon", "title", "department", "true_name",
-                                          "public_name", "number_label", "alias") if key in p}
+        p["id"]: {key: p[key] for key in character_keys if key in p}
         for p in records
+    }
+    briefs = {
+        p["id"]: {key: p[key] for key in character_keys if key in p}
+        for p in brief_records
     }
     archive_names = {**{p["name_zh"]: p["id"] for p in records}, **BIRTHDAY_ALIASES}
     for birthday in times["birthdays"]:
@@ -139,6 +147,7 @@ def main():
     payload = {
         "times": times,
         "characters": characters,
+        "briefs": briefs,
         "roomIds": ROOM_IDS,
         "network": {
             "head": "alpha",

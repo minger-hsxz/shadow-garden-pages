@@ -14,16 +14,57 @@ const searchAliases = {
   annerose: ["安妮罗洁", "安妮萝洁"],
   "664": ["娜美"], "665": ["玛奇", "Magi"],
   crimson: ["红之塔", "深红高塔", "红色高塔"],
+  mu: ["多库托尔·梅迪", "多库托尔"],
+  millia: ["米莉亚"], loki: ["洛基"],
+  jormungandr: ["耶梦加得", "耶梦加德"], shiva: ["希瓦"], fenrir: ["芬里尔"],
+  sergei: ["谢尔盖"],
+  rawagas: ["洛德·拉瓦加斯", "拉瓦加斯"],
+  ragitta: ["拉吉塔"], kouadoi: ["关德伊"],
+  willow: ["细柳", "司书长"],
+  klaus: ["克劳斯·米德加尔", "米德加尔国王", "米德嘉尔王"],
+  brad: ["普拉德·达库艾肯", "达库艾肯侯爵", "达库艾肯"],
+  eliza: ["伊莱莎"],
+  gode: ["歌德·莫诺"],
+  "oshoku-white": ["奥肖克·怀特", "怀特宅邸", "怀特伯爵"],
+  anorion: ["安诺里昂", "精灵王"], ainoa: ["艾诺雅"],
+  otoutrion: ["奥托特里昂", "王弟派"],
+  sekandari: ["塞康达利"],
+  "mist-dragon": ["雾龙", "雾之龙"],
+  nidhogg: ["尼德霍格", "第十二魔界之主"],
+  malak: ["马拉克"], ragnarok: ["拉纳洛克"], sinmara: ["辛莫拉"],
+  "suzuki-hope": ["铃木·霍普", "霍普家"],
+  luna: ["露娜商会会长", "真露娜"],
+  elva: ["尔瓦", "兽神尔瓦"],
+  "luna-fake": ["露娜女士（伪）", "假扮会长"],
 };
-const profiles = Object.entries(data.characters).filter(([id, person]) =>
+function aliasMatches(text, alias) {
+  const needle = normalize(alias);
+  return /^\d+$/.test(alias) ?
+    new RegExp("(^|[^\\d])" + alias + "(?!\\d)").test(text) : text.includes(needle);
+}
+function mentionAllowed(id, text) {
+  if (id === "klaus") return /米德加尔国王|米德嘉尔王|克劳斯/.test(text);
+  if (id === "rawagas") {
+    const stripped = text.replace(/学术都市「拉瓦加斯」/g, "").replace(/拉瓦加斯留学/g, "").replace(/拉瓦加斯研究所/g, "");
+    return /洛德·拉瓦加斯|拉瓦加斯/.test(stripped);
+  }
+  if (id === "luna") return /露娜商会会长|真露娜/.test(text) || (text.includes("露娜女士") && !text.includes("露娜女士（伪）"));
+  if (id === "luna-fake") return /露娜女士（伪）|假扮会长/.test(text);
+  if (id === "calamity") return text.includes("灾厄") && !text.includes("灾厄魔女");
+  if (id === "suzuki-hope") return /铃木·霍普|霍普家/.test(text);
+  if (id === "jimina-true") return /本尊/.test(text);
+  if (id === "hikaye") return /希卡埃/.test(text);
+  if (id === "elva") return /(?:^|[^西])尔瓦/.test(text);
+  return true;
+}
+const profiles = [...Object.entries(data.characters), ...Object.entries(data.briefs || {})].filter(([id, person]) =>
   person.name_zh.length > 1 || (searchAliases[id] || []).length);
 const namedReferences = timeline.events.map(event => {
   const text = normalize(event.text);
   const matches = profiles.filter(([id, person]) => {
     const names = person.name_zh.length > 1 ? [person.name_zh] : [];
     names.push(...(searchAliases[id] || []));
-    return names.some(alias => /^\d+$/.test(alias) ?
-      new RegExp("(^|[^\\d])" + alias + "(?!\\d)").test(text) : text.includes(normalize(alias)));
+    return names.some(alias => aliasMatches(text, alias)) && mentionAllowed(id, event.text);
   });
   return {...event, people: matches.map(([id]) => id)};
 });
@@ -73,7 +114,7 @@ function enableTimeline() {
   const reset = $("timeline-reset");
   let category = "all";
   let linked = linkedCharacter();
-  if (!data.characters[linked]) linked = null;
+  if (!profileOf(linked)) linked = null;
   for (const period of new Set(namedReferences.map(event => event.time))) periods.add(new Option(period, period));
   for (const [id, label] of Object.entries(labels)) {
     const button = element("button", label, "control");
@@ -93,8 +134,10 @@ function enableTimeline() {
       return categoryMatch && (!periods.value || event.time === periods.value) &&
         (!linked || event.people.includes(linked)) &&
         (!query || normalize([event.text, event.time, event.column, event.date,
-          ...event.people.flatMap(id => [data.characters[id].name_zh, data.characters[id].true_name,
-            data.characters[id].public_name])].join(" ")).includes(query));
+          ...event.people.flatMap(id => {
+            const person = profileOf(id) || {};
+            return [person.name_zh, person.true_name, person.public_name];
+          })].join(" ")).includes(query));
     });
     const eras = new Map();
     for (const event of results) {
@@ -104,7 +147,7 @@ function enableTimeline() {
       times.get(event.time).push(event);
     }
     for (const button of categories.children) button.setAttribute("aria-pressed", String(button.dataset.category === category));
-    $("timeline-count").textContent = (linked ? data.characters[linked].name_zh + " · " : "") +
+    $("timeline-count").textContent = (linked ? profileOf(linked).name_zh + " · " : "") +
       results.length + " / " + namedReferences.length + " 条事件 · " + results.filter(event => event.date).length + " 条有具体日期";
     reset.hidden = !(query || periods.value || category !== "all" || linked);
     list.replaceChildren();

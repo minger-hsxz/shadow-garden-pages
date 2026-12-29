@@ -19,8 +19,10 @@ article a:not(.author):focus-visible { outline-offset:-3px }
 img { display:block; width:100%; aspect-ratio: 5/7; object-fit:contain; background:#0d0c13 }
 h2 { font-size:19px; padding:12px 16px }
 article p { padding:0 16px 16px; color:var(--muted) }
-#works-memes { grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); max-width:960px }
+#works-memes { grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr)); max-width:760px }
 #works-memes img { aspect-ratio:1 }
+#works-memes article { max-width:260px }
+#works-memes h2 { font-size:17px }
 small { color:var(--muted); align-self:center }
 .credit { font-size:14px; padding-bottom:12px }
 .ai { display:inline-block; margin-top:6px; padding:2px 8px; background:#362c4c; color:#dfcaff; border-radius:6px; font-size:13px }
@@ -28,9 +30,19 @@ small { color:var(--muted); align-self:center }
 </head>
 <body>
 <main class="page">
+<nav class="site-nav" aria-label="影实资料">
+  <a href="../index.html">首页</a>
+  <a href="../角色设定卡/影实角色档案.html">档案</a>
+  <a href="../可视化/影实生日表.html">生日表</a>
+  <a href="../可视化/影实个人房间.html">个人房间</a>
+  <a href="../可视化/影实人物关系.html">各组织关系</a>
+  <a href="../可视化/3D模型/index.html">物品图鉴</a>
+  <a href="../可视化/世界地图/影实世界地图.html">世界地图</a>
+  <a href="../时间线/影实时间线_可视化.html">剧情时间线</a>
+  <a href="../二创图库/index.html" aria-current="page">二创图库</a>
+</nav>
 <header class="mast">
 <div><h1>二创图库</h1><p>影实月历与梗图 · 现有作品均由本站维护者 minger-hsxz 制作，主要采用素材拼接的方式。</p></div>
-<a href="../index.html">← 返回首页</a>
 </header>
 <div class="panel notice">
 <p><strong>非官方二次创作 · 仅供非商业交流</strong></p>

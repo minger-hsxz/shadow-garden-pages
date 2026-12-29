@@ -12,8 +12,12 @@ function characterHash(id) {
 function linkedCharacter() {
   return new URLSearchParams(location.hash.slice(1)).get("角色");
 }
-function archiveLink(id, text = data.characters[id].name_zh) {
-  const link = element("a", text);
+function profileOf(id) {
+  return (data.characters && data.characters[id]) || (data.briefs && data.briefs[id]) || null;
+}
+function archiveLink(id, text) {
+  const person = profileOf(id);
+  const link = element("a", text || (person && person.name_zh) || id);
   link.href = "../角色设定卡/影实角色档案.html" + characterHash(id);
   return link;
 }

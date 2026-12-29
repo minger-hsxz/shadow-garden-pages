@@ -1,7 +1,26 @@
 (function () {
-  const data = window.shadowEarthTimeline;
+  const dataEarth = window.shadowEarthTimeline;
   const $ = id => document.getElementById(id);
-  const normalize = s => String(s || "").toLowerCase().replace(/\s+/g, "");
+  const earthAliases = {
+    shadow: ["希德", "漆黑之骑士"],
+    minoru: ["影野实", "时髦暴汉杀手"],
+    alpha: ["阿尔法"],
+    beta: ["贝塔", "夏目"],
+    zeta: ["泽塔"],
+    akane: ["西野茜", "茜", "初始的骑士"],
+    mordred: ["莫德雷德"],
+    "nishino-akira": ["西野明", "明为研究", "明散布", "明提到", "明否决", "明在某事件", "射杀明", "垂死的明"],
+    saejima: ["冴岛悠代", "冴岛"],
+    yuuka: ["悠香"],
+    haitani: ["灰谷"],
+    brutor: ["布鲁托尔"],
+    "john-dog": ["狗约翰"],
+  };
+  const people = Object.keys(earthAliases).filter(id => profileOf(id));
+
+  function mentioned(id, text) {
+    return earthAliases[id].some(alias => text.includes(alias));
+  }
 
   function el(tag, text, cls) {
     const node = document.createElement(tag);
@@ -31,7 +50,7 @@
     if (last < text.length) parent.append(text.slice(last));
   }
 
-  const groups = data.groups;
+  const groups = dataEarth.groups;
   const eras = [];
   for (const g of groups) if (!eras.includes(g.era)) eras.push(g.era);
 
@@ -58,6 +77,12 @@
     const p = el("p");
     richText(p, event.text);
     article.append(tags, p);
+    const ids = people.filter(id => mentioned(id, event.text));
+    if (ids.length) {
+      const links = el("div", "", "event-links");
+      links.append(...ids.map(id => archiveLink(id)));
+      article.append(links);
+    }
     return article;
   }
 
@@ -73,8 +98,11 @@
       for (const g of eraGroups) {
         total += g.events.length;
         if (period.value && period.value !== era) continue;
-        const events = g.events.filter(e =>
-          !query || normalize([e.time, e.text, e.source, g.sub, g.era].join(" ")).includes(query));
+        const events = g.events.filter(e => {
+          const ids = people.filter(id => mentioned(id, e.text));
+          const names = ids.map(id => profileOf(id).name_zh).join(" ");
+          return !query || normalize([e.time, e.text, e.source, g.sub, g.era, names].join(" ")).includes(query);
+        });
         if (!events.length) continue;
         shown += events.length;
         const block = el("li", "", "time-block");

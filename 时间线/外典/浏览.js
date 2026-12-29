@@ -49,20 +49,7 @@ function render() {
     const color = /回溯|重置|路线/.test(e.tag) ? 'other' : e.tag==='魔人化' ? 'cult' : 'surface';
     add(tags,'span',e.tag,'tag '+color);
     const line = add(article,'p',e.text);
-    if (e.question) {
-      const button=add(line,'button','?','hint-toggle');
-      const note=add(article,'p',e.question,'hypothesis');
-      note.id='note-'+total;
-      note.hidden=true;
-      button.type='button';
-      button.setAttribute('aria-label','查看补充说明与推测');
-      button.setAttribute('aria-expanded','false');
-      button.setAttribute('aria-controls',note.id);
-      button.onclick=()=>{
-        note.hidden=!note.hidden;
-        button.setAttribute('aria-expanded',String(!note.hidden));
-      };
-    }
+    if (e.question) line.append(makeHint('查看补充说明与推测', e.question));
     const links = add(article,'div','','event-links');
     if (e.text.includes('帕基路娜') || e.stage.includes('帕基路娜'))
       add(links,'a','帕基路娜地图').href='../可视化/世界地图/影实世界地图.html#国家=pakiruna';
