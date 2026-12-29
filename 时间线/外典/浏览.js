@@ -27,10 +27,10 @@ function render() {
   let lastPart, lastGroup, entries, cards, total=0;
   for (const e of events) {
     if (part.value && e.part != part.value || stage.value && stage.value!==e.group) continue;
-    if (only && !/魔人化|解除失控|控制魔力|恢复自制|治好伊塔/.test(e.tag+e.text)) continue;
+    if (only && !/魔人暗影|魔人化|解除失控|控制魔力|恢复自制|治好伊塔/.test(e.tag+e.text)) continue;
     const cast = Object.keys(people).filter(name => e.text.replaceAll('暗影庭院','').includes(name));
     const aliases = cast.map(n => people[n].alias).join(' ');
-    if (![e.stage,e.tag,e.text,aliases].join(' ').toLowerCase().includes(q)) continue;
+    if (![e.stage,e.tag,e.text,aliases,(e.stage+e.text).includes('帕基路娜') ? "帕基尔纳" : ""].join(' ').toLowerCase().includes(q)) continue;
     if (lastPart !== e.part) {
       const era = add($('events'),'section','','era');
       add(era,'h2',partLabel(e.part));
@@ -48,8 +48,24 @@ function render() {
     const tags = add(article,'div','','event-tags');
     const color = /回溯|重置|路线/.test(e.tag) ? 'other' : e.tag==='魔人化' ? 'cult' : 'surface';
     add(tags,'span',e.tag,'tag '+color);
-    add(article,'p',e.text);
+    const line = add(article,'p',e.text);
+    if (e.question) {
+      const button=add(line,'button','?','hint-toggle');
+      const note=add(article,'p',e.question,'hypothesis');
+      note.id='note-'+total;
+      note.hidden=true;
+      button.type='button';
+      button.setAttribute('aria-label','查看推测或存疑之处');
+      button.setAttribute('aria-expanded','false');
+      button.setAttribute('aria-controls',note.id);
+      button.onclick=()=>{
+        note.hidden=!note.hidden;
+        button.setAttribute('aria-expanded',String(!note.hidden));
+      };
+    }
     const links = add(article,'div','','event-links');
+    if (e.text.includes('帕基路娜') || e.stage.includes('帕基路娜'))
+      add(links,'a','帕基路娜地图').href='../可视化/世界地图/影实世界地图.html#国家=pakiruna';
     const ids = new Set();
     for (const name of cast) {
       const {id} = people[name];

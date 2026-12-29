@@ -2224,7 +2224,7 @@
       "name_zh": "盖奇兹勇",
       "name_jp": "ゲキツヨン",
       "affiliation": "外典 · 吸血鬼军队领袖",
-      "bio_zh": "外典中依附迪亚波罗斯的吸血鬼军队领袖。第 2 章阿尔法一行强袭其据点；第 5 至 6 章其大军压向帕基尔纳。在某次轮回中，被魔人化的伊普西龙与魔人化的贝塔击杀。",
+      "bio_zh": "外典中依附迪亚波罗斯的吸血鬼军队领袖。第 2 章阿尔法一行强袭其据点；第 5 至 6 章其大军压向帕基路娜。在某次轮回中，被魔人化的伊普西龙与魔人化的贝塔击杀。",
       "relationships": [
         {
           "label": "击杀者",
@@ -2244,6 +2244,12 @@
           "label": "同时代的始祖",
           "people": [
             "elizabeth"
+          ]
+        },
+        {
+          "label": "部下",
+          "people": [
+            "sokosokozuyon"
           ]
         }
       ]
@@ -2660,6 +2666,40 @@
         }
       ],
       "nationality": "精灵之国"
+    },
+    {
+      "group": "其他",
+      "alias": [
+        "索科兹勇",
+        "索科索科勇",
+        "索科勇"
+      ],
+      "age_records": [],
+      "sources": [],
+      "no_official_art": true,
+      "field_note": "《手游外典》第三部第5～10章。中文名据录像字幕整理。",
+      "icon": "",
+      "art": "",
+      "id": "sokosokozuyon",
+      "name_zh": "索科索科兹勇",
+      "name_jp": "",
+      "affiliation": "吸血鬼 · 盖奇兹勇麾下",
+      "number_label": "",
+      "bio_zh": "盖奇兹勇的部下，自称第一亲信。曾率部毁灭奥莉薇的故乡，后来担任当地的地方官。奥莉薇在远征中找到他，亲手为父母报仇。",
+      "relationships": [
+        {
+          "label": "上司",
+          "people": [
+            "gekitsuyon"
+          ]
+        },
+        {
+          "label": "击杀者",
+          "people": [
+            "ollivier"
+          ]
+        }
+      ]
     }
   ]
 }
