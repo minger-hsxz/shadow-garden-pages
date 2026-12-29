@@ -20,70 +20,45 @@ function stages() {
     stage.add(new Option(partLabel(e.part)+' · '+e.stage,e.group));
   }
 }
-const mentions = e => Object.keys(people).filter(name => (e.title+e.text+e.note).replaceAll('暗影庭院','').includes(name));
 function render() {
   const q = query.value.trim().toLowerCase();
   const only = demon.getAttribute('aria-pressed')==='true';
   $('events').replaceChildren();
-  $('toc').replaceChildren();
-  let section, last, total=0;
-  const clips = new Set();
+  let lastPart, lastGroup, entries, cards, total=0;
   for (const e of events) {
     if (part.value && e.part != part.value || stage.value && stage.value!==e.group) continue;
-    if (only && !e.note && !/魔人化|解除失控/.test(e.title+e.text)) continue;
-    const cast = mentions(e);
+    if (only && !/魔人化|解除失控|控制魔力|恢复自制|治好伊塔/.test(e.tag+e.text)) continue;
+    const cast = Object.keys(people).filter(name => e.text.replaceAll('暗影庭院','').includes(name));
     const aliases = cast.map(n => people[n].alias).join(' ');
-    if (![e.stage,e.clip,e.title,e.text,e.note,aliases].join(' ').toLowerCase().includes(q)) continue;
-    if (last !== e.group) {
-      section = add($('events'),'section','');
-      section.id = last = e.group;
-      add(section,'div',partLabel(e.part),'chapter');
-      add(section,'h2',e.stage);
-      add($('toc'),'a',e.part+' · '+e.stage).href='#'+last;
+    if (![e.stage,e.tag,e.text,aliases].join(' ').toLowerCase().includes(q)) continue;
+    if (lastPart !== e.part) {
+      const era = add($('events'),'section','','era');
+      add(era,'h2',partLabel(e.part));
+      entries = add(era,'ol','','era-entries');
+      lastPart = e.part;
+    }
+    if (lastGroup !== e.group) {
+      const block = add(entries,'li','','time-block');
+      add(block,'h3',e.stage);
+      cards = add(block,'div','','timeline-cards');
+      lastGroup = e.group;
     }
     total++;
-    clips.add(e.clip);
-    const article = add(section,'article','');
-    const label = e.clip.startsWith('1-') ? e.clip.slice(2).replace('支放-',' · 放').replaceAll('-',' · ') : '第'+e.clip.split('.')[1].replace('-', '–')+'章';
-    add(article,'small',label+'　/　'+e.start+(e.end===e.start?'':' – '+e.end));
-    add(article,'h3',e.title);
+    const article = add(cards,'article','','event well');
+    const tags = add(article,'div','','event-tags');
+    const color = /回溯|重置|路线/.test(e.tag) ? 'other' : e.tag==='魔人化' ? 'cult' : 'surface';
+    add(tags,'span',e.tag,'tag '+color);
     add(article,'p',e.text);
-    if (e.note) {
-      const note = add(article,'p','','extra');
-      add(note,'b','魔人化');
-      note.append(e.note);
-    }
-    const links = add(article,'div','','people');
+    const links = add(article,'div','','event-links');
     const ids = new Set();
     for (const name of cast) {
-      const {id,icon} = people[name];
+      const {id} = people[name];
       if (ids.has(id)) continue;
       ids.add(id);
-      const link = add(links,'a','');
-      link.href='../角色设定卡/影实角色档案.html#角色='+id;
-      const img=add(link,'img','');
-      img.alt='';
-      img.loading='lazy';
-      img.src='../角色设定卡/'+icon;
-      link.append(name);
+      add(links,'a',name).href='../角色设定卡/影实角色档案.html#角色='+id;
     }
   }
-  $('count').textContent=total ? total+' 条事件　·　'+clips.size+' 段录像' : '没有匹配的事件，请更换关键词或重置筛选。';
-  highlight();
-}
-function highlight() {
-  const links = [...$('toc').children];
-  let current=links[0];
-  for (const a of links) {
-    if ($(a.hash.slice(1)).getBoundingClientRect().top<=100) current=a;
-    else break;
-  }
-  for (const a of links) a.classList.toggle('current',a===current);
-  if (current && $('toc').offsetWidth) {
-    const box=current.closest('aside');
-    if (current.offsetTop<box.scrollTop || current.offsetTop+current.offsetHeight>box.scrollTop+box.clientHeight)
-      box.scrollTop=current.offsetTop-40;
-  }
+  $('count').textContent=total ? total+' / '+events.length+' 条事件' : '没有匹配的事件，请更换关键词或重置筛选。';
 }
 part.onchange=()=>{stages();render()};
 stage.onchange=query.oninput=render;
@@ -116,5 +91,3 @@ for (const [name,clip,change,outcome] of window.waidian.index) {
 query.value=new URLSearchParams(location.search).get('q')||'';
 stages();
 render();
-window.addEventListener('scroll',highlight,{passive:true});
-document.getElementById(location.hash.slice(1))?.scrollIntoView();
