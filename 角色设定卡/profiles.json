@@ -4803,6 +4803,12 @@
           "people": [
             "klaus"
           ]
+        },
+        {
+          "label": "绑架后拘禁并抽血的研究者",
+          "people": [
+            "white-coat"
+          ]
         }
       ],
       "nationality": "米德加尔王国",
@@ -7072,6 +7078,75 @@
       "magic_color": "黑红色（服药后）"
     },
     {
+      "id": "white-coat",
+      "group": "迪亚波罗斯教团",
+      "name_zh": "白衣男子",
+      "name_jp": "白衣の男",
+      "affiliation": "迪亚波罗斯教团 · 研究者",
+      "birthday": null,
+      "race": null,
+      "cv": "野岛裕史",
+      "likes": null,
+      "dislikes": null,
+      "alias": [
+        "白衣研究员",
+        "白衣の男",
+        "Hakui no Otoko",
+        "Man in White Coat",
+        "白衣男"
+      ],
+      "age_records": [],
+      "sources": [
+        {
+          "label": "日文维基 · 米莉亚与杰诺",
+          "url": "https://ja.wikipedia.org/wiki/%E9%99%B0%E3%81%AE%E5%AE%9F%E5%8A%9B%E8%80%85%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%8F%E3%81%A6!"
+        },
+        {
+          "label": "中文维基 · 白衣研究员",
+          "url": "https://zh.wikipedia.org/wiki/%E6%88%91%E6%83%B3%E6%88%90%E7%82%BA%E5%BD%B1%E4%B9%8B%E5%BC%B7%E8%80%85%EF%BC%81"
+        },
+        {
+          "label": "哔哩轻小说百科",
+          "url": "https://www.linovelib.com/wiki/75.html"
+        }
+      ],
+      "art": "assets/anime/white-coat-art.png",
+      "icon": "assets/anime/white-coat-icon.png",
+      "art_source": "动画角色设定图",
+      "art_url": "assets/anime/white-coat-art.png",
+      "bio_zh": "迪亚波罗斯教团的无名研究者，原作没有给出本名。他对奥尔巴之女米莉亚开展实验，把她当作失败的实验体关在王都地下设施。杰诺·古利菲绑架阿蕾克西娅后，他拘束阿蕾克西娅，反复抽取王族之血做研究。动画设定图写明：拘束阿蕾克西娅，并用王族之血进行研究。暗影庭院攻入时，他把试作药剂注入米莉亚；变异后的米莉亚挣脱拘束，将他压死。",
+      "field_note": "动画制作名单记为「白衣の男」，声优野岛裕史。动画第1季官网角色页没有单独列出此人。立绘裁自动画角色设定图。",
+      "relationships": [
+        {
+          "label": "实验对象",
+          "people": [
+            "millia"
+          ],
+          "note": "注入试作药剂"
+        },
+        {
+          "label": "拘禁并抽取王族之血",
+          "people": [
+            "alexiamid"
+          ]
+        },
+        {
+          "label": "共同参与绑架",
+          "people": [
+            "zenon"
+          ],
+          "note": "阿蕾克西娅绑架篇"
+        },
+        {
+          "label": "击杀者",
+          "people": [
+            "millia"
+          ],
+          "note": "米莉亚被注入药剂并变异之后"
+        }
+      ]
+    },
+    {
       "id": "zenon",
       "group": "王国与学园",
       "name_zh": "杰诺·古利菲",
@@ -7121,6 +7196,13 @@
             "shadow"
           ],
           "note": "王都地下研究设施"
+        },
+        {
+          "label": "共同参与绑架的研究者",
+          "people": [
+            "white-coat"
+          ],
+          "note": "阿蕾克西娅绑架篇"
         }
       ],
       "nationality": "米德加尔王国",
