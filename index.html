@@ -11,6 +11,9 @@
   <link rel="stylesheet" href="可视化/影实界面.css">
   <link rel="stylesheet" href="可视化/影实工具.css">
   <style>
+    .mast nav a { white-space: nowrap; }
+    .mast { flex-wrap: wrap; }
+    @media (max-width: 850px) { .mast nav { width:100%; } }
     .hub-lead { max-width: 42em; color: var(--muted); margin-top: 10px; }
     .hub-note {
       margin-top: 18px;
@@ -60,7 +63,7 @@
         <h1>影实资料</h1>
         <p class="hub-lead">按角色、阵营与时间探索《想要成为影之实力者》的故事。</p>
       </div>
-      <nav aria-label="影实资料">
+      <nav class="home-links" aria-label="影实资料">
         <a href="index.html" aria-current="page">首页</a>
         <a href="角色设定卡/影实角色档案.html">档案</a>
         <a href="可视化/影实生日表.html">生日表</a>
@@ -72,7 +75,6 @@
         <a href="可视化/3D模型/index.html">物品图鉴</a>
         <a href="可视化/世界地图/影实世界地图.html">世界地图</a>
         <a href="时间线/影实时间线_可视化.html">剧情时间线</a>
-        <a href="时间线/影实外典时间线.html">外典时间线</a>
         <a href="二创图库/index.html">二创图库</a>
       </nav>
     </header>

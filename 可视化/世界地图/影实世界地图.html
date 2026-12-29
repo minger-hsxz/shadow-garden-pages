@@ -11,7 +11,7 @@
     body { background:#12111b; }
     #app { max-width:1720px; margin:auto; padding:0 clamp(12px,3vw,52px) 32px; }
     header, .toolbar, .chips, .people { display:flex; align-items:center; flex-wrap:wrap; gap:8px 16px; }
-    header { padding:14px 0; }
+    header { padding:0 0 14px; }
     h1, #detail strong { font: bold 24px/1.4 Georgia,"Songti SC",SimSun,serif; letter-spacing:.08em; }
     h1 { margin:0; }
     .beta { font-size:11px; color:var(--accent); border:1px solid #766447; padding:0 7px; border-radius:4px; letter-spacing:.1em; }
@@ -73,8 +73,21 @@
 </head>
 <body>
   <div id="app">
+<nav class="site-nav" aria-label="影实资料">
+  <a href="../../index.html">首页</a>
+  <a href="../../角色设定卡/影实角色档案.html">档案</a>
+  <a href="../../可视化/影实生日表.html">生日表</a>
+  <a href="../../可视化/影实个人房间.html">个人房间</a>
+  <a href="../../可视化/影实人物关系.html">人物关系</a>
+  <a href="../../可视化/七卷阵营/影实七卷阵营.html">七卷阵营</a>
+  <a href="../../可视化/圆桌骑士/影实圆桌骑士.html">圆桌骑士</a>
+  <a href="../../可视化/贝卡达七武剑/影实贝卡达七武剑.html">贝卡达七武剑</a>
+  <a href="../../可视化/3D模型/index.html">物品图鉴</a>
+  <a href="../../可视化/世界地图/影实世界地图.html" aria-current="page">世界地图</a>
+  <a href="../../时间线/影实时间线_可视化.html">剧情时间线</a>
+  <a href="../../二创图库/index.html">二创图库</a>
+</nav>
     <header>
-      <a href="../../index.html">← 影实资料</a>
       <h1>世界地图</h1><span class="beta">BETA</span>
       <div class="toolbar">
         <label><input id="togRegion" type="checkbox" checked>奥里亚那轮廓</label>
@@ -91,8 +104,10 @@
         <div class="chips" id="islands"></div>
         <div class="group">其他国家 · 图上位置未定</div>
         <div class="chips" id="unmapped"></div>
-        <div class="group">都市与古代王国</div>
+        <div class="group">独立都市</div>
         <div class="chips" id="others"></div>
+        <div class="group">古代城市与地区</div>
+        <div class="chips" id="ancient"></div>
         <div class="group">城市与地区</div>
         <div class="chips" id="districts"></div>
       </nav>
@@ -197,6 +212,10 @@
     }
 
     function showPlace(item) {
+      if (item.ancient) {
+        showCountry(item);
+        return;
+      }
       setChip(item.id);
       setOriana(false);
       const coord = item.kind === "city" ? item.anchor_xy : item.label_xy;
@@ -214,6 +233,8 @@
         html += "<p><b>" + name + "</b>" + text + "</p>";
       }
       html += "<span class='hint'>出处：" + item.source + "</span>";
+      const modern = item.modernId && data.places.find(p => p.id === item.modernId);
+      if (modern) html += " · <a href='#" + new URLSearchParams({"地区":modern.id}) + "' id='modern-place'>查看现今的" + modern.name + "</a>";
       if (item.ref) html += " · <a href='" + item.ref + "'>原作对照 ↗</a>";
       if (item.id === "elf") html += " · <a href='../七卷阵营/影实七卷阵营.html'>七卷阵营图 ↗</a>";
       if (people.length) {
@@ -227,6 +248,10 @@
       }
       if (item.note) html += "<p class='hint'>" + item.note + "</p>";
       detail.innerHTML = html;
+      if (modern) document.getElementById("modern-place").onclick = ev => {
+        ev.preventDefault();
+        openPlace(modern);
+      };
     }
 
     function openCountry(id) {
@@ -256,7 +281,7 @@
       btn.textContent = item.name;
       btn.setAttribute("aria-pressed", "false");
       btn.onclick = () => openCountry(item.id);
-      const section = {"都市国家群":"islands", "其他国家":"unmapped"}[item.group] || "others";
+      const section = {"都市国家群":"islands", "其他国家":"unmapped", "古代王国":"ancient"}[item.group] || "others";
       const row = item.group ? document.getElementById(section) : chips;
       row.appendChild(btn);
     });
@@ -291,7 +316,7 @@
         button.dataset.id = item.id;
         button.textContent = item.name;
         button.onclick = () => openPlace(item);
-        document.getElementById("districts").appendChild(button);
+        document.getElementById(item.ancient ? "ancient" : "districts").appendChild(button);
       }
       if (!item.label_xy && !item.anchor_xy) return;
       const focus = !!COUNTRY_PLACES[item.id];
