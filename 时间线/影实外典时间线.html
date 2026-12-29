@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>外典时间线 · 影实资料</title>
+<link rel="icon" href="../assets/favicon-32.png">
+<link rel="stylesheet" href="../可视化/影实界面.css">
+<style>
+.page{max-width:1200px}
+.mast strong,.chapter,summary,article small{color:var(--accent)}
+.mast strong,.chapter{font-size:13px;letter-spacing:.12em}
+h1{margin-top:7px}
+summary{cursor:pointer;font-weight:bold}
+details p{margin-top:12px;line-height:1.85}
+details b{color:var(--purple);margin-right:10px}
+.layout{display:grid;grid-template-columns:235px minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+aside{position:sticky;top:12px;align-self:start;max-height:calc(100vh - 30px);overflow:auto}
+aside a{display:block;border-left:2px solid var(--line);text-decoration:none;padding:7px 12px;font-size:14px;color:var(--muted)}
+aside a:hover,aside a.current{background:var(--panel);color:var(--accent);border-color:var(--accent)}
+aside h2{font-size:17px;padding-bottom:12px}
+#events h2{font-size:24px;line-height:1.4;margin:4px 0 18px}
+section+section{margin-top:36px}
+article{border-left:1px solid #635473;position:relative;padding:0 0 26px 23px;margin-left:6px}
+article:before{content:"";position:absolute;left:-5px;top:7px;width:9px;height:9px;transform:rotate(45deg);background:var(--purple)}
+article small{font-variant-numeric:tabular-nums}
+article h3{margin:4px 0 7px;font-size:19px}
+article p{line-height:1.9}
+.extra{margin-top:12px;padding:11px 15px;background:var(--panel);border-left:3px solid var(--purple);color:#ddd5ef;font-size:14px}
+.extra b{color:var(--purple);margin-right:10px}
+.people{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:12px}
+.people a{display:inline-flex;align-items:center;gap:6px;font-size:13px;text-decoration:none}
+.people a:hover{text-decoration:underline}
+.people img{width:26px;height:26px;object-fit:cover;border-radius:50%;background:#30273d}
+.toolbar input{flex:1;min-width:150px}
+#count{font-size:14px;margin:12px 0 24px}
+#toplink{position:fixed;bottom:14px;right:14px;text-decoration:none}
+@media(max-width:780px){.layout{display:block}aside{display:none}article{padding-left:17px}.mast{align-items:start;flex-direction:column}.toolbar input{flex-basis:100%}select{max-width:100%}}
+</style>
+<script defer src="外典/事件.js"></script>
+<script defer src="外典/浏览.js"></script>
+</head>
+<body id="top">
+<main class="page">
+<header class="mast">
+<div><strong>手游剧情　/　全八部 · 含结局剧透</strong><h1>外典时间线</h1><p>按故事展开顺序阅读。回溯后，同一晚可能有几种不同的结局。</p></div>
+<nav><a href="../index.html">首页</a><a href="../角色设定卡/影实角色档案.html">角色档案</a><a href="影实时间线_可视化.html">异世界时间线</a><a href="影实地球篇时间线.html">地球时间线</a></nav>
+</header>
+<details class="panel section">
+<summary>为什么一次次回到暗影倒下之后？</summary>
+<p><b>原来的历史</b>组织用适应者的性命为封印之楔提供魔力，事后又抹去了她们的功绩。晚年的芙蕾雅向怀表求助，希德在盗贼的货物中听到了她的声音。</p>
+<p><b>回溯的起点</b>亲眼看见暗影救下杜艾后被吞没，芙蕾雅才设下起点。此后无论重来多少次，她都回不到暗影出手前。众人一度以为迪亚波罗斯干扰了怀表。</p>
+<p><b>魔人化的代价</b>德尔塔魔人化时，被替换出来的魔力流入封印之楔。芙蕾雅由此想到用暗影庭院的魔力换取适应者的生还，再让同伴假死脱身。牢房里的失踪案另有隐情，暗影也在暗中研究怎么救人。</p>
+<p class="muted">真相见第八部第 8–9、11–18 章。下方时间为各段录像内的分秒。人物头像通往档案，魔人化性格分析属于剧情解读。</p>
+</details>
+<details id="guide" class="panel section">
+<summary>15 人魔人化一览 · 谁失控了，谁帮她恢复？</summary>
+<p class="muted">按剧情揭示顺序列出关键片段。点角色名查看性格分析，点片段查看相关事件。第八部决战时众人能清醒地使用力量，战后集体解除。</p>
+<div class="table-scroll"><table style="min-width:640px"><thead><tr><th>角色</th><th>片段</th><th style="width:34%">魔人化时的变化</th><th style="width:40%">干预与结果</th></tr></thead><tbody id="guide-rows"></tbody></table></div>
+</details>
+<div class="toolbar section" id="filters">
+<input id="query" type="search" placeholder="搜人物、地点或事件，如萝兹、安布拉" aria-label="搜索剧情">
+<select id="part" aria-label="部次"><option value="">全部八部</option></select>
+<select id="stage" aria-label="事件分区"><option value="">全部阶段</option></select>
+<button class="control" id="demon" aria-pressed="false">只看魔人化</button>
+<button class="control" id="reset">重置</button>
+</div>
+<p class="muted" id="count" role="status"></p>
+<div class="layout"><aside><h2>事件分区</h2><nav id="toc"></nav></aside><div id="events"></div></div>
+<a id="toplink" class="control" href="#top">回顶部 ↑</a>
+<noscript>请开启 JavaScript 查看剧情。</noscript>
+</main>
+</body></html>
