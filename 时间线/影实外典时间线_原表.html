@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>外典时间线原表 · 影实资料</title>
+<link rel="icon" href="../assets/favicon-32.png">
+<link rel="stylesheet" href="../可视化/影实界面.css">
+<link rel="stylesheet" href="影实时间线.css">
+<script defer src="外典/事件.js"></script>
+<script defer src="外典/原表.js"></script>
+<style>
+.timeline-sheet table{table-layout:fixed}
+.timeline-sheet td{overflow-wrap:anywhere}
+.timeline-sheet thead th{position:sticky;top:0;z-index:1}
+.timeline-sheet .table-scroll{max-height:74vh}
+.timeline-sheet tr:hover td{background:#302840}
+.timeline-sheet tr.break>*{border-top:2px solid #78628e}
+.timeline-sheet tbody th{color:var(--accent)}
+</style>
+</head>
+<body id="top">
+<main class="page">
+<header class="mast">
+      <div><h1>影实外典时间线原表</h1><p>手游外典全八部，含结局剧透。按事件发生顺序整理。<a href="#guide">查看魔人化一览</a></p></div>
+      <nav aria-label="影实资料"><a href="../index.html">首页</a><a href="../角色设定卡/影实角色档案.html">档案</a><a href="../可视化/影实生日表.html">生日表</a><a href="../可视化/影实个人房间.html">个人房间</a><a href="../可视化/影实人物关系.html">人物关系</a><a href="../可视化/七卷阵营/影实七卷阵营.html">七卷阵营</a><a href="../可视化/圆桌骑士/影实圆桌骑士.html">圆桌骑士</a><a href="../可视化/贝卡达七武剑/影实贝卡达七武剑.html">贝卡达七武剑</a><a href="影实时间线_可视化.html">剧情时间线</a></nav>
+    </header>
+    <nav class="section toolbar timeline-views" aria-label="时间线视图">
+      <a class="control" href="影实时间线_可视化.html">异世界时间线</a>
+      <a class="control" href="影实地球篇时间线.html">地球时间线</a>
+      <a class="control" href="影实外典时间线.html">外典时间线</a>
+      <a class="download" href="影实外典时间线_原表.html" aria-current="page">原表</a>
+      <a class="download" href="外典/影实外典时间线.xlsx" download>Excel 原表</a>
+    </nav>
+<section class="section timeline-sheet">
+<h2>剧情事件</h2>
+<div class="table-scroll panel" tabindex="0" aria-label="外典时间线原表"><table id="story"></table></div>
+</section>
+<section id="guide" class="section timeline-sheet">
+<h2>魔人化一览</h2>
+<div class="table-scroll panel" tabindex="0" aria-label="魔人化一览"><table id="forms"></table></div>
+</section>
+<footer class="source-line"><a href="#top">回顶部</a><a href="影实外典时间线.html">外典时间线</a></footer>
+</main></body></html>

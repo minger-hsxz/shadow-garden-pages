@@ -55,7 +55,7 @@ function render() {
       note.id='note-'+total;
       note.hidden=true;
       button.type='button';
-      button.setAttribute('aria-label','查看推测或存疑之处');
+      button.setAttribute('aria-label','查看补充说明与推测');
       button.setAttribute('aria-expanded','false');
       button.setAttribute('aria-controls',note.id);
       button.onclick=()=>{
