@@ -135,6 +135,11 @@ window.waidian = {
       "icon": "assets/anime/mary-icon.png",
       "alias": "梅莉 玛丽"
     },
+    "克里姆森": {
+      "id": "crimson",
+      "icon": "assets/anime/crimson-icon.png",
+      "alias": "克里姆森 Crimson"
+    },
     "萨拉莎": {
       "id": "sarasa",
       "icon": "assets/mog/sarasa-icon.webp",
@@ -296,6 +301,14 @@ window.waidian = {
       "group": "stage-8",
       "tag": "救治",
       "text": "奥罗拉救下克莱尔，平息史莱姆暴动。暗影随后潜入牢房治好伊塔。被误当成主犯的希琪在芙蕾雅劝说下前往安布拉。",
+      "question": null
+    },
+    {
+      "part": 5,
+      "stage": "来到伊丽莎白的城市帕基路娜",
+      "group": "stage-9",
+      "tag": "合作",
+      "text": "阿尔法等人与梅莉交流后决定合作。梅莉说明谋反的克里姆森已被识破：他本想在红月之夜往伊丽莎白食物里掺人血，计谋败露后改为直接向伊丽莎白挑战，被反杀。",
       "question": null
     },
     {

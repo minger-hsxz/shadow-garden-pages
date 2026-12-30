@@ -1,7 +1,7 @@
 const timeline = window.shadowTimelineData;
 const labels = {all: "全部事件", surface: "表世界", garden: "暗影庭院", cult: "教团", other: "其他", dated: "有具体日期"};
 const searchAliases = {
-  shadow: ["希德", "影野实", "约翰·史密斯"], beatrix: ["贝阿朵丽丝", "剑圣贝阿特丽克斯"],
+  shadow: ["希德", "暗影", "影野实", "约翰·史密斯"], beatrix: ["贝阿朵丽丝", "剑圣贝阿特丽克斯"],
   alpha: ["桔梗"], camma: ["露娜商会会长露娜"], delta: ["萨拉"],
   epsilon: ["伊普西隆"], zeta: ["莉莉姆"], alexiamid: ["阿蕾克西雅", "阿蕾克西亞"],
   clare: ["克莱尔", "克蕾娅"],
@@ -43,6 +43,19 @@ function aliasMatches(text, alias) {
     new RegExp("(^|[^\\d])" + alias + "(?!\\d)").test(text) : text.includes(needle);
 }
 function mentionAllowed(id, text) {
+  if (id === "shadow") {
+    const stripped = text.replace(/暗影庭院/g, "");
+    return /希德|影野实|约翰·史密斯|暗影/.test(stripped);
+  }
+  if (id === "pai") {
+    if (/派伊|帕伊|编号派|81号/.test(text)) return true;
+    const stripped = text
+      .replace(/芬里尔派|洛基派|耶梦加德派|耶梦加得派|改革派|保守派|王弟派/g, "")
+      .replace(/一派|派系|派别/g, "")
+      .replace(/(?:泽塔|阿尔法|贝塔|伽马|德尔塔|伊普西龙|伊塔|暗影|希德)派/g, "")
+      .replace(/派(?=559|贝塔|莉莉|\d)/g, "");
+    return /(?:^|[与和、，,])派(?:$|[在与和、，,])/.test(stripped);
+  }
   if (id === "klaus") return /米德加尔国王|米德嘉尔王|克劳斯/.test(text);
   if (id === "rawagas") {
     const stripped = text.replace(/学术都市「拉瓦加斯」/g, "").replace(/拉瓦加斯留学/g, "").replace(/拉瓦加斯研究所/g, "");
@@ -97,7 +110,9 @@ function eventCard(event) {
   const tags = element("div", "", "event-tags");
   tags.append(element("span", labels[event.category] || event.column, "tag " + event.category));
   if (event.date) tags.append(element("span", event.date, "date tag"));
-  card.append(tags, element("p", event.text));
+  const line = element("p", event.text);
+  if (event.question && typeof makeHint === "function") line.append(makeHint("查看补充说明", event.question));
+  card.append(tags, line);
   if (event.people.length) {
     const links = element("div", "", "event-links");
     links.append(...event.people.map(id => archiveLink(id)));
@@ -133,7 +148,7 @@ function enableTimeline() {
       const categoryMatch = category === "all" || (category === "dated" ? event.date : event.category === category);
       return categoryMatch && (!periods.value || event.time === periods.value) &&
         (!linked || event.people.includes(linked)) &&
-        (!query || normalize([event.text, event.time, event.column, event.date,
+        (!query || normalize([event.text, event.question, event.time, event.column, event.date,
           ...event.people.flatMap(id => {
             const person = profileOf(id) || {};
             return [person.name_zh, person.true_name, person.public_name];

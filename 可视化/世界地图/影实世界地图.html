@@ -225,7 +225,9 @@
       setChip(item.id);
       setOriana(item.region_id === "oriana");
       const people = item.people || [];
-      let html = "<strong>" + item.name + "</strong><p>" + item.summary + "</p>";
+      let html = "<strong>" + item.name + "</strong>";
+      if (item.alias && item.alias.length) html += "<p class='hint'>别名：" + item.alias.join("、") + "</p>";
+      html += "<p>" + item.summary + "</p>";
       for (const [name, text] of item.cities || []) {
         html += "<p><b>" + name + "</b>" + text + "</p>";
       }
@@ -275,7 +277,8 @@
       const btn = document.createElement("button");
       btn.type = "button";
       btn.dataset.id = item.id;
-      btn.textContent = item.name;
+      btn.textContent = item.alias && item.alias.length ? item.name + "（" + item.alias.join("、") + "）" : item.name;
+      if (item.alias && item.alias.length) btn.title = "别名：" + item.alias.join("、");
       btn.setAttribute("aria-pressed", "false");
       btn.onclick = () => openCountry(item.id);
       const section = {"都市国家群":"islands", "其他国家":"unmapped", "古代王国":"ancient"}[item.group] || "others";
