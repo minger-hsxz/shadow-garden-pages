@@ -26,6 +26,35 @@ article p { padding:0 16px 16px; color:var(--muted) }
 small { color:var(--muted); align-self:center }
 .credit { font-size:14px; padding-bottom:12px }
 .ai { display:inline-block; margin-top:6px; padding:2px 8px; background:#362c4c; color:#dfcaff; border-radius:6px; font-size:13px }
+#works-personas { grid-template-columns:repeat(3,minmax(0,1fr)) }
+.persona-intro { grid-column:1/-1; color:var(--muted); line-height:1.8 }
+.persona { --glow:#4a3a78; display:flex; flex-direction:column; background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden; min-width:0 }
+.persona[data-form=demon] { --glow:#6e1f35 }
+.persona.wide { --glow:#2c4a8a; grid-column:1/-1; display:grid; grid-template-columns:minmax(0,40%) minmax(0,1fr) }
+.persona[data-id=theta] { --glow:#8a4a2a }
+.persona-art { display:block; background:radial-gradient(circle at 50% 45%,var(--glow) 0,#0d0c13 72%); transition:background .3s }
+.persona-art:focus-visible { outline-offset:-3px }
+.persona-art img { aspect-ratio:1; padding:14px; background:none }
+.persona.wide .persona-art img { aspect-ratio:3/4; padding:0 }
+.persona.wide .persona-art { display:flex; align-items:center }
+.persona-body { flex:1; padding:18px 20px 20px; display:flex; flex-direction:column; gap:12px }
+.persona.wide .persona-body { padding:clamp(18px,2.4vw,28px) }
+.persona.wide dd { font-size:14px; line-height:1.65 }
+.persona h2 { padding:0; font-size:24px; line-height:1.3 }
+.persona-role { color:var(--purple); font-size:14px }
+.forms { display:flex; flex-wrap:wrap; gap:8px }
+.forms button { padding:4px 14px; font-size:14px }
+.persona[data-form=demon] .forms button[aria-pressed=true] { background:#e58a9c; border-color:#e58a9c }
+.form-tag { align-self:flex-start; padding:2px 14px; font-size:14px; border-radius:24px; background:#9cc4f5; color:var(--bg) }
+.persona[data-id=theta] .form-tag { background:#f0b27a }
+.persona dl { margin:0; display:grid; gap:10px }
+@media (min-width:1001px) { .persona.wide dl { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px 24px } }
+.persona dt { color:var(--accent); font-size:14px; font-weight:600 }
+.persona dd { margin:2px 0 0; color:var(--muted); line-height:1.75 }
+.persona blockquote { margin:0; padding:8px 12px; border-left:3px solid var(--purple); background:var(--well); border-radius:0 8px 8px 0; line-height:1.7 }
+.persona-credit { color:var(--muted); font-size:13px; line-height:1.7; border-top:1px solid var(--line); padding-top:10px; margin-top:auto }
+@media (max-width:1000px) { #works-personas { grid-template-columns:repeat(2,minmax(0,1fr)) } }
+@media (max-width:680px) { #works-personas, .persona.wide { grid-template-columns:minmax(0,1fr) } }
 </style>
 </head>
 <body>
@@ -42,7 +71,7 @@ small { color:var(--muted); align-self:center }
   <a href="../二创图库/index.html" aria-current="page">二创图库</a>
 </nav>
 <header class="mast">
-<div><h1>二创图库</h1><p>影实月历与梗图 · 现有作品均由本站维护者 minger-hsxz 制作，主要采用素材拼接的方式。</p></div>
+<div><h1>二创图库</h1><p>影实月历、梗图与二创人设 · 现有作品均由本站维护者 minger-hsxz 制作。月历主要采用素材拼接，二创人设图由 AI 辅助制作。</p></div>
 </header>
 <div class="panel notice">
 <p><strong>非官方二次创作 · 仅供非商业交流</strong></p>
@@ -53,10 +82,14 @@ small { color:var(--muted); align-self:center }
 <div class="filters" role="group" aria-label="作品分类">
 <button aria-pressed="true" aria-controls="works-calendar">月历 · 14</button>
 <button aria-pressed="false" aria-controls="works-memes">梗图 · 3</button>
+<button aria-pressed="false" aria-controls="works-personas">二创人设 · 5</button>
 <small>点击作品查看高清图，可放大或保存</small>
 </div>
 <section class="grid" id="works-calendar" aria-label="月历"></section>
 <section class="grid" id="works-memes" aria-label="梗图" hidden></section>
+<section class="grid" id="works-personas" aria-label="二创人设" hidden>
+<p class="persona-intro">这里收录同人设想的角色形态、同人原创角色与影实化 AI 娘，设定均为二次创作，不属于原作。三位 AI 娘可切换「史莱姆装」和「魔人化」。</p>
+</section>
 </main>
 <script>
 const aiMaterials = new Set(['26-6', '26-8-变体', '26-12']);
@@ -95,9 +128,120 @@ for (let month = 12; month >= 1; month--) {
 addWork('memes', '暗影的帝国式控制', '暗影的帝国式控制', '模仿黄仁勋的「帝国式控制」梗图，换暗影来演。');
 addWork('memes', '二公主调教', '二公主调教', '把二公主拿希德当波奇逗、大公主对妹妹的偏爱，还有贝塔的醋意，都放进同一条朋友圈。');
 addWork('memes', '糖葫芦', '糖葫芦', '手游语音里出现过「榛果杏仁焦糖巧克力摩卡香草鲜奶油浓缩咖啡蜂蜜星冰乐」，由此联想到最近的咒语糖葫芦，做了「暗影大人特制黑色史莱姆巧克力奶油奶酪芋泥奶皮子血糯米麻糍开心果碎杨枝甘露草莓蓝莓山楂糖葫芦」，让阿尔法一本正经地宣传它。');
+const zip = '<a href="https://space.bilibili.com/4168597">ZipZipPipe（胖次狐）</a>';
+const daozi = '<a href="https://space.bilibili.com/23315338">这个刀子真甜</a>';
+const personas = [
+  {
+    id: 'aurora', wide: true, name: '奥罗拉', role: '遗忘魔女 · 同人设想的魔人化形态',
+    credit: '原作角色见<a href="../角色设定卡/影实角色档案.html#' + new URLSearchParams({'角色': 'aurora'}) + '">奥罗拉档案</a>。外典中没有这一形态。',
+    ai: 'AI 生成',
+    forms: [{ key: 'demon', label: '魔人化', quote: '「别怕，我替你收好了。你看，这样就不会再褪色了。」', facts: [
+      ['由来', '奥罗拉喜欢创造回忆，讨厌遗忘。最珍视的人忘了她，或她发现自己也开始记不清某段回忆时，这份执念失控。'],
+      ['执念', '她认定人迟早会忘，便把别人的记忆抽出来封进冰晶。被取走记忆的人一片空白，世人因此称她「遗忘魔女」，她自己却觉得是在替大家保管。'],
+      ['性格', '依旧从容优雅，带着点坏心眼，只是语气更轻、更温柔。她很少动怒，会像翻相册一样讲述对方刚刚失去的过去。听见「忘了也好」，才会真正动杀心。'],
+      ['能力', '冰雾所过之处，人会从最近的事开始遗忘。冰丝牵出记忆，再凝成冰晶。冰晶一旦碎掉，那段记忆就永远消失。'],
+      ['形象', '与常见的红黑配色相反，整体换成蓝色系。手持冰镰，周身环绕封存记忆的冰晶，裙摆和发尾逐渐凝成寒冰。'],
+      ['破绽', '收来的记忆太多，渐渐盖住了她自己的。她记得陌生人的一生，却想不起最初想留住的是谁。有人当面叫出她的名字，或叫她「紫罗兰小姐」，才可能让她清醒。']
+    ]}]
+  },
+  {
+    id: 'theta', wide: true, name: '茜塔', role: '同人原创角色 · 伊塔的实验助手',
+    credit: '出自同人小说<a href="https://www.bilibili.com/read/cv52258357">《错位之眠》</a>、<a href="https://www.bilibili.com/read/cv45559547">《想要成为影之偶像》</a>和<a href="https://www.bilibili.com/read/cv49933555">《想要成为影之名侦探》</a>。灵感来自游戏<a href="https://store.steampowered.com/app/3219580/">《茜塔和世界线悖论》</a>（XXela）。',
+    ai: 'AI 生成',
+    forms: [{ key: 'slime', label: '史莱姆装', quote: '「真可惜啊，明明最重要的关于拉瓦卡司的情报我还没有汇报呢」', facts: [
+      ['身份', '暗影庭院的原创编号成员，橙发精灵，在伊塔的实验室当助手，管伊塔叫「老大」。'],
+      ['性格', '懒散嗜睡，说话有气无力，常在实验室的沙发上被叫醒。能拖就拖，可一旦碰到感兴趣的实验，动手比谁都快。'],
+      ['反差', '写日记时一本正经，文笔抒情又克制，和本人判若两人。被伊塔读到日记时，她难得慌了神。'],
+      ['世界线', '她的来历与分裂的世界线有关，也曾借暗影玩偶在别处活动。追查拉瓦卡司的下落，是她一直在做的事。'],
+      ['古遗物', '手边的正方体能在其他世界线为物体分配「存在概率」。她一拿到实验机会，就先用在了自己的玩偶上。'],
+      ['形象', '额头推着星月眼罩，眼下有浅浅的黑眼圈。史莱姆装外披宽大长外套，金线沿衣摆像世界线一样分叉，一侧衣摆半透明并带着错位的重影。']
+    ]}]
+  },
+  {
+    id: 'dafeiyu', name: '大肥鱼', role: '影实化 AI 娘 · DeepSeek',
+    credit: '原始鲸鱼娘「溟月」：<a href="https://space.bilibili.com/4456176">上善无形</a>（<a href="https://www.bilibili.com/opus/1231977657712771073">CC BY-NC-SA 4.0</a>）；女仆鲸鱼娘：' + zip + '；Q 版参考：' + daozi + '。',
+    forms: [
+      { key: 'slime', label: '史莱姆装', quote: '「先歇会儿嘛。咦，你的那份呢？……好啦，这半块给你。」', facts: [
+        ['身份', '穿着史莱姆装在暗影中巡逻的鲸鱼娘。'],
+        ['性格', '平时活泼、贪吃，嘴上喊着没力气，发现同伴掉队却会第一个游回去。喜欢拿余粮和剩下的魔力打趣，偶尔冒一句「V！」。']
+      ]},
+      { key: 'demon', label: '魔人化', facts: [
+        ['性格', '变得冷静而睿智，收起撒娇和玩笑。'],
+        ['言行', '先看清对方没说出口的前提，再用一句尖锐的反问戳破自欺，给出具体出路。锋芒对准判断里的漏洞。']
+      ]}
+    ]
+  },
+  {
+    id: 'gpt', name: 'GPT娘', role: '影实化 AI 娘 · GPT',
+    credit: 'GPT 娘／白龙娘设定：' + zip + '；Q 版参考：' + daozi + '。',
+    forms: [
+      { key: 'slime', label: '史莱姆装', quote: '「再来一次！这回我只改起手那一步，你替我看看剑尖偏了没有？」', facts: [
+        ['身份', '穿着史莱姆装在暗影中行动，喜欢和同伴一起琢磨战术。'],
+        ['性格', '好奇、热心，习惯把复杂的难题拆成能立刻试的小步骤。遇到不懂的事会坦率追问，听到新办法就跃跃欲试。']
+      ]},
+      { key: 'demon', label: '魔人化', facts: [
+        ['性格', '像魔人化的二公主一样渴望更强的力量。越是输给天才，越要靠自己磨出的剑技赢回来。'],
+        ['言行', '听见安慰便带刺地笑着追问差距在哪，遇见强者先观察破绽，再主动邀战。']
+      ]}
+    ]
+  },
+  {
+    id: 'claude', name: 'Claude娘', role: '影实化 AI 娘 · Claude',
+    credit: 'Claude 娘形象设定：' + zip + '。',
+    forms: [
+      { key: 'slime', label: '史莱姆装', quote: '「书里把这一天写成了大捷。可你说起那座城时，为什么总是先提那棵树呢？」', facts: [
+        ['身份', '穿着史莱姆装在暗影中活动，随身带着一本书，负责整理见闻。'],
+        ['性格', '温和审慎，听人倾诉时留意细节，喜欢轻声引用书里的寓言，举止带着祈祷般的庄重。']
+      ]},
+      { key: 'demon', label: '魔人化', quote: '「神若有异议，就让祂亲自来觐见。」', facts: [
+        ['性格', '手握一本烧毁的书，带着王族的傲气和近乎狂妄的决断。彻底抛下虔敬，反对宗教，尤其蔑视以神谕支配臣民的教团。'],
+        ['言行', '用王命般的短句逼人表态，敢亲自承担后果。']
+      ]}
+    ]
+  }
+];
+function addPersona(p) {
+  const card = document.createElement('div');
+  card.className = p.wide ? 'persona wide' : 'persona';
+  card.dataset.id = p.id;
+  card.setAttribute('role', 'article');
+  card.setAttribute('aria-label', p.name);
+  card.innerHTML = `<a class="persona-art"><img loading="lazy" alt=""></a><div class="persona-body"><div><h2>${p.name}</h2><p class="persona-role">${p.role}</p></div><div class="forms" role="group" aria-label="${p.name}的形态"></div><blockquote></blockquote><dl></dl><p class="persona-credit">二创作者 · <a href="https://github.com/minger-hsxz">minger-hsxz</a><br>${p.credit}<br><span class="ai">${p.ai || 'AI 辅助制作'}</span></p></div>`;
+  const art = card.querySelector('.persona-art'), img = art.querySelector('img');
+  const forms = card.querySelector('.forms'), quote = card.querySelector('blockquote'), list = card.querySelector('dl');
+  const toggles = p.forms.length === 1 ? [] : p.forms.map(form => {
+    const toggle = document.createElement('button');
+    toggle.textContent = form.label;
+    toggle.onclick = () => show(form);
+    forms.append(toggle);
+    return toggle;
+  });
+  if (!toggles.length) {
+    const tag = document.createElement('span');
+    tag.className = 'form-tag';
+    tag.textContent = p.forms[0].label;
+    forms.replaceWith(tag);
+  }
+  function show(form) {
+    const file = `人设/${p.id}-${form.key}`;
+    card.dataset.form = form.key;
+    art.href = file + '.webp';
+    img.src = file + '-small.webp';
+    img.alt = `${p.name} · ${form.label}`;
+    art.setAttribute('aria-label', `查看${p.name}（${form.label}）高清图`);
+    toggles.forEach((t, i) => t.setAttribute('aria-pressed', p.forms[i] === form));
+    quote.hidden = !form.quote;
+    quote.textContent = form.quote || '';
+    list.innerHTML = form.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
+  }
+  show(p.forms[0]);
+  document.getElementById('works-personas').append(card);
+}
+personas.forEach(addPersona);
 const buttons = document.querySelectorAll('.filters button');
 function selectCategory() {
-  const active = location.hash === '#memes' ? 'memes' : 'calendar';
+  const wanted = location.hash.slice(1);
+  const active = ['memes', 'personas'].includes(wanted) ? wanted : 'calendar';
   for (const button of buttons) {
     const id = button.getAttribute('aria-controls');
     button.setAttribute('aria-pressed', id === "works-" + active);
