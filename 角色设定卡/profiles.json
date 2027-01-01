@@ -1271,6 +1271,16 @@
         },
         {
           "age_state": "unfetched",
+          "role": "绿·坦克",
+          "note": "2027 年 1 月 1 日随新春活动「無法無頼！チュウイゼアスロン！」推出的期间限定卡。官方记为坦克；属性按卡面绿标记录。Altema 卡页尚未收录，年龄待补。链接为官网卡池公告。",
+          "id": "mog:gacha-270101-01",
+          "name": "秘密の願い事",
+          "age": null,
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-270101-01/?from=ingame",
+          "name_zh": "秘密的祈愿"
+        },
+        {
+          "age_state": "unfetched",
           "role": "蓝·辅助",
           "id": 9,
           "name": "明るい世界",
