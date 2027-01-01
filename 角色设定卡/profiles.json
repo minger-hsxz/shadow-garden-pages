@@ -435,7 +435,8 @@
           "id": 1,
           "name": "モブ式奥義",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/1"
+          "url": "https://altema.jp/kagemasu/chara/1",
+          "note": "官网卡池公告有「[モブ式奥義]シド」。年龄仍待 Altema 卡页资料栏核对。"
         },
         {
           "age_state": "empty",
@@ -448,21 +449,22 @@
         },
         {
           "id": "bili:BV1HCZuYmEAh",
-          "name": "至高紫色光辉（联动同框）",
+          "name": "君臨する紫光",
           "name_zh": "至高紫色光辉（联动同框）",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1HCZuYmEAh/"
+          "note": "官网卡池公告已收录日文卡名「君臨する紫光」。联动同框卡，属性限定卡池将其列入红属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-241114-01/?from=ingame",
+          "role": "红"
         },
         {
           "id": "bili:BV1LHsiz3EuA",
-          "name": "影之双始者（联动同框）",
+          "name": "陰の双始者",
           "name_zh": "影之双始者（联动同框）",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1LHsiz3EuA/"
+          "note": "官网卡池公告已收录日文卡名「陰の双始者」。联动同框卡；卡池页未写职能、颜色与年龄；Altema 卡页尚未收录。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-251030-01/?from=ingame"
         }
       ],
       "kill_groups": [
@@ -934,21 +936,21 @@
         },
         {
           "id": "bili:BV1JWRuBcE1Y",
-          "name": "最优秀",
+          "name": "最優",
           "name_zh": "最优秀",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1JWRuBcE1Y/"
+          "note": "官网卡池公告已收录日文卡名「最優」。卡池页未写职能、颜色与年龄；Altema 卡页尚未收录。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-260507-01/?from=ingame"
         },
         {
           "id": "bili:BV1LHsiz3EuA",
-          "name": "影之双始者（联动同框）",
+          "name": "陰の双始者",
           "name_zh": "影之双始者（联动同框）",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1LHsiz3EuA/"
+          "note": "官网卡池公告已收录日文卡名「陰の双始者」。联动同框卡；卡池页未写职能、颜色与年龄；Altema 卡页尚未收录。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-251030-01/?from=ingame"
         },
         {
           "id": "bili:BV1pc8M6zEor",
@@ -956,8 +958,8 @@
           "name_zh": "魔人化第一席",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1pc8M6zEor/"
+          "note": "官网卡池公告已收录日文卡名「魔人化第一席」。卡池页未写职能、颜色与年龄；Altema 卡页尚未收录。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-260827-01/?from=ingame"
         }
       ],
       "nationality": "精灵之国的远之清流",
@@ -1285,15 +1287,18 @@
           "id": 9,
           "name": "明るい世界",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/9"
+          "url": "https://altema.jp/kagemasu/chara/9",
+          "note": "官网卡池公告检索 984 页未见「明るい世界」。年龄仍待补。"
         },
         {
           "age_state": "unfetched",
           "id": 106,
-          "name": "阿吽の好敵手（联动同框）",
+          "name": "阿吽の好敵手",
           "age": null,
           "url": "https://altema.jp/kagemasu/chara/106",
-          "name_zh": "最佳劲敌拍档（联动同框）"
+          "name_zh": "最佳劲敌拍档（联动同框）",
+          "note": "官网卡池公告有「[阿吽の好敵手]イプシロン＆ベータ」；青属性卡池将其列入青属性。职能与年龄仍待补。",
+          "role": "蓝"
         },
         {
           "age_state": "unfetched",
@@ -1302,7 +1307,8 @@
           "name": "白き陰の第二席",
           "age": null,
           "url": "https://altema.jp/kagemasu/chara/147",
-          "name_zh": "白影第二席"
+          "name_zh": "白影第二席",
+          "note": "官网卡池公告有「[白き陰の第二席]ベータ」；黄属性卡池将其列入黄属性。年龄仍待补。"
         }
       ],
       "waidian": {
@@ -1617,8 +1623,9 @@
           "name_zh": "魔人化第三席",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1uzoaYdEM9/"
+          "note": "官网卡池公告已收录日文卡名「魔人化第三席」。属性限定卡池将其列入黄属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-240801-01/?from=ingame",
+          "role": "黄"
         }
       ],
       "magic_color": "蓝色",
@@ -1905,7 +1912,8 @@
           "id": 100,
           "name": "やんちゃ女子高生",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/100"
+          "url": "https://altema.jp/kagemasu/chara/100",
+          "note": "官网卡池公告有「[やんちゃ女子高生]デルタ」；青属性卡池将其列入青属性。年龄仍待补。"
         },
         {
           "id": "bili:BV1UzoaYRE9t",
@@ -1913,17 +1921,19 @@
           "name_zh": "魔人化第四席",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1UzoaYRE9t/"
+          "note": "官网卡池公告已收录日文卡名「魔人化第四席」。属性限定卡池将其列入绿属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-240704-01/?from=ingame",
+          "role": "绿"
         },
         {
           "id": "bili:BV1WYJJzcERs",
-          "name": "暴天双牙（联动同框）",
+          "name": "暴天双牙",
           "name_zh": "暴天双牙（联动同框）",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1WYJJzcERs/"
+          "note": "官网卡池公告已收录日文卡名「暴天双牙」。联动同框卡，属性限定卡池将其列入绿属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-250529-01/?from=ingame",
+          "role": "绿"
         }
       ],
       "magic_color": "蓝色",
@@ -2259,10 +2269,12 @@
         {
           "age_state": "unfetched",
           "id": 106,
-          "name": "阿吽の好敵手（联动同框）",
+          "name": "阿吽の好敵手",
           "age": null,
           "url": "https://altema.jp/kagemasu/chara/106",
-          "name_zh": "最佳劲敌拍档（联动同框）"
+          "name_zh": "最佳劲敌拍档（联动同框）",
+          "note": "官网卡池公告有「[阿吽の好敵手]イプシロン＆ベータ」；青属性卡池将其列入青属性。职能与年龄仍待补。",
+          "role": "蓝"
         },
         {
           "id": "bili:BV131pazHEz2",
@@ -2270,26 +2282,29 @@
           "name_zh": "魔人化第五席",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV131pazHEz2/"
+          "note": "官网卡池公告已收录日文卡名「魔人化第五席」。属性限定卡池将其列入绿属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-250925-01/?from=ingame",
+          "role": "绿"
         },
         {
           "id": "bili:BV1A5oeYDEKU",
-          "name": "白影第五席",
+          "name": "白き陰の第五席",
           "name_zh": "白影第五席",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1A5oeYDEKU/"
+          "note": "官网卡池公告已收录日文卡名「白き陰の第五席」。属性限定卡池将其列入红属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-240829-01/?from=ingame",
+          "role": "红"
         },
         {
           "id": "bili:BV1m6G26yEPE",
-          "name": "缜密逻辑的二重奏（联动同框）",
+          "name": "緻密論理の二重奏",
           "name_zh": "缜密逻辑的二重奏（联动同框）",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1m6G26yEPE/"
+          "note": "官网卡池公告已收录日文卡名「緻密論理の二重奏」。联动同框卡，属性限定卡池将其列入红属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-260528-01/?from=ingame",
+          "role": "红"
         }
       ],
       "magic_color": "蓝色",
@@ -2537,7 +2552,8 @@
           "id": 61,
           "name": "スパイの日常",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/61"
+          "url": "https://altema.jp/kagemasu/chara/61",
+          "note": "官网卡池公告有「[スパイの日常]ゼータ」。卡池页未写颜色；年龄仍待补。"
         },
         {
           "age_state": "unfetched",
@@ -2545,7 +2561,8 @@
           "id": 175,
           "name": "煌夜の待ち合わせ",
           "age": null,
-          "url": "https://altema.jp/kagemasu/chara/175"
+          "url": "https://altema.jp/kagemasu/chara/175",
+          "note": "官网卡池公告有「[煌夜の待ち合わせ]ゼータ」；青属性卡池将其列入青属性。年龄仍待补。"
         },
         {
           "age_state": "unfetched",
@@ -2554,7 +2571,8 @@
           "name": "白き陰の第六席",
           "age": null,
           "url": "https://altema.jp/kagemasu/chara/190",
-          "name_zh": "白影第六席"
+          "name_zh": "白影第六席",
+          "note": "官网卡池公告将其列入「小説7巻発売記念」阴之选择卡池；黄属性卡池将其列入黄属性。未见单独首次卡池标题。年龄仍待补。"
         },
         {
           "id": "bili:BV1JwodYuEah",
@@ -2562,17 +2580,19 @@
           "name_zh": "魔人化第六席",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1JwodYuEah/"
+          "note": "官网卡池公告已收录日文卡名「魔人化第六席」。属性限定卡池将其列入绿属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-250213-01/?from=ingame",
+          "role": "绿"
         },
         {
           "id": "bili:BV1WYJJzcERs",
-          "name": "暴天双牙（联动同框）",
+          "name": "暴天双牙",
           "name_zh": "暴天双牙（联动同框）",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1WYJJzcERs/"
+          "note": "官网卡池公告已收录日文卡名「暴天双牙」。联动同框卡，属性限定卡池将其列入绿属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-250529-01/?from=ingame",
+          "role": "绿"
         }
       ],
       "waidian": {
@@ -2831,26 +2851,28 @@
           "name_zh": "魔人化第七席",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1AxKJzfE3V/"
+          "note": "官网卡池公告已收录日文卡名「魔人化第七席」。属性限定卡池将其列入蓝属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-250703-01/?from=ingame",
+          "role": "蓝"
         },
         {
           "id": "bili:BV1kDGc63EAJ",
-          "name": "恶梦",
+          "name": "悪夢",
           "name_zh": "恶梦",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1kDGc63EAJ/"
+          "note": "官网卡池公告已收录日文卡名「悪夢」。卡池页未写职能、颜色与年龄；Altema 卡页尚未收录。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-260730-02/?from=ingame"
         },
         {
           "id": "bili:BV1m6G26yEPE",
-          "name": "缜密逻辑的二重奏（联动同框）",
+          "name": "緻密論理の二重奏",
           "name_zh": "缜密逻辑的二重奏（联动同框）",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1m6G26yEPE/"
+          "note": "官网卡池公告已收录日文卡名「緻密論理の二重奏」。联动同框卡，属性限定卡池将其列入红属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-260528-01/?from=ingame",
+          "role": "红"
         }
       ],
       "waidian": {
@@ -4046,8 +4068,9 @@
           "name_zh": "魔人化狂信者",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV16dFBzbER9/"
+          "note": "官网卡池公告已收录日文卡名「魔人化狂信者」。属性限定卡池将其列入黄属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-260212-01/?from=ingame",
+          "role": "黄"
         }
       ],
       "magic_color": "深蓝色",
@@ -4789,21 +4812,23 @@
         },
         {
           "id": "bili:BV13FXCY7EoA",
-          "name": "平庸剑法",
+          "name": "持たざる者の剣",
           "name_zh": "平庸剑法",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV13FXCY7EoA/"
+          "note": "官网卡池公告已收录日文卡名「持たざる者の剣」。属性限定卡池将其列入蓝属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-230928-01/?from=ingame",
+          "role": "蓝"
         },
         {
           "id": "bili:BV1A5oeYDEYL",
-          "name": "魔人化第二公主",
+          "name": "魔人化第二王女",
           "name_zh": "魔人化第二公主",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1A5oeYDEYL/"
+          "note": "官网卡池公告已收录日文卡名「魔人化第二王女」。属性限定卡池将其列入蓝属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-240926-01/?from=ingame",
+          "role": "蓝"
         }
       ],
       "relationships": [
@@ -5163,21 +5188,23 @@
         },
         {
           "id": "bili:BV1DWu2zRE6B",
-          "name": "魔人化附体者",
+          "name": "魔人化憑依者",
           "name_zh": "魔人化附体者",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1DWu2zRE6B/"
+          "note": "官网卡池公告已收录日文卡名「魔人化憑依者」。属性限定卡池将其列入红属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-250731-01/?from=ingame",
+          "role": "红"
         },
         {
           "id": "bili:BV1aFXCY7EWQ",
-          "name": "存在左手的那股力量",
+          "name": "その力は左手に",
           "name_zh": "存在左手的那股力量",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1aFXCY7EWQ/"
+          "note": "官网卡池公告已收录日文卡名「その力は左手に」。属性限定卡池将其列入红属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-231026-01/?from=ingame",
+          "role": "红"
         }
       ],
       "nationality": "米德加尔王国",
@@ -5432,11 +5459,11 @@
       "cards": [
         {
           "id": "bili:BV18T9jBcEth",
-          "name": "我们也想成为主角（联动同框）",
+          "name": "俺たちも主役になりたくて",
           "name_zh": "我们也想成为主角（联动同框）",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "note": "2026 年 4 月 1 日官网更新公告写明活动「俺たちも主役になりたくて！マスターオブモテ」举办。官方 Steam 新闻写出卡名「[俺たちも主役になりたくて]ヒョロ＆ジャガ」，为活动登录奖励，不是卡池卡。官网卡池公告未见此卡；颜色、职能与年龄待补。链接暂留 B 站角色介绍 PV。",
           "url": "https://www.bilibili.com/video/BV18T9jBcEth/"
         }
       ],
@@ -5540,11 +5567,11 @@
       "cards": [
         {
           "id": "bili:BV18T9jBcEth",
-          "name": "我们也想成为主角（联动同框）",
+          "name": "俺たちも主役になりたくて",
           "name_zh": "我们也想成为主角（联动同框）",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
+          "note": "2026 年 4 月 1 日官网更新公告写明活动「俺たちも主役になりたくて！マスターオブモテ」举办。官方 Steam 新闻写出卡名「[俺たちも主役になりたくて]ヒョロ＆ジャガ」，为活动登录奖励，不是卡池卡。官网卡池公告未见此卡；颜色、职能与年龄待补。链接暂留 B 站角色介绍 PV。",
           "url": "https://www.bilibili.com/video/BV18T9jBcEth/"
         }
       ],
@@ -6117,21 +6144,23 @@
         },
         {
           "id": "bili:BV137oyYbEtQ",
-          "name": "游荡于月夜下",
+          "name": "月夜に揺蕩う",
           "name_zh": "游荡于月夜下",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV137oyYbEtQ/"
+          "note": "官网卡池公告已收录日文卡名「月夜に揺蕩う」。属性限定卡池将其列入红属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-240121-01/?from=ingame",
+          "role": "红"
         },
         {
           "id": "bili:BV1HCZuYmEAh",
-          "name": "至高紫色光辉（联动同框）",
+          "name": "君臨する紫光",
           "name_zh": "至高紫色光辉（联动同框）",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1HCZuYmEAh/"
+          "note": "官网卡池公告已收录日文卡名「君臨する紫光」。联动同框卡，属性限定卡池将其列入红属性；职能与年龄官网未写，待补。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-241114-01/?from=ingame",
+          "role": "红"
         }
       ],
       "relationships": [
@@ -6565,8 +6594,8 @@
           "name_zh": "魔人化英雄",
           "age": null,
           "age_state": "unfetched",
-          "note": "卡名仅见于 B 站官方视频标题，Altema 卡页尚未收录；日文卡名、颜色、年龄待补。",
-          "url": "https://www.bilibili.com/video/BV1ke4b6dER6/"
+          "note": "官网卡池公告已收录日文卡名「魔人化英雄」。卡池页未写职能、颜色与年龄；Altema 卡页尚未收录。链接为官网卡池公告。",
+          "url": "https://www.shadow-garden-mog.jp/information/gacha-261112-01/?from=ingame"
         }
       ],
       "relationships": [
