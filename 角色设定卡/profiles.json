@@ -6,7 +6,7 @@
       "group": "七影与暗影",
       "name_zh": "希德·卡盖诺",
       "name_jp": "シド・カゲノー／シャドウ",
-      "affiliation": "暗影花园 · 创立者",
+      "affiliation": "暗影庭院 · 创立者",
       "birthday": {
         "month": 1,
         "day": 10
@@ -38,7 +38,7 @@
           "link_label": "轻小说设定卡 ↗"
         }
       ],
-      "bio_zh": "转生后以不起眼的学园生生活，并用暗影的身份创立暗影花园。",
+      "bio_zh": "转生后以不起眼的学园生生活，并用暗影的身份创立暗影庭院。",
       "age_summary": "13／15",
       "art_source": "https://www.shadow-garden-mog.jp/#character",
       "sources": [
@@ -85,7 +85,7 @@
       "early_art": "assets/mog/shadow-early_art.webp",
       "early_art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-shadow-kids-image.png?1748855469",
       "field_note": "苹果汁为用户补充的喜好。；化名按伪装身份收录；让·皮埃尔为漫画原创。；化名／身份可点进已有档案；无单独档案者仅列文字。暗影的各种马甲国籍都记米德加尔王国。漆黑之骑士是希德在地球用的化名／身份。",
-      "department": "暗影花园盟主",
+      "department": "暗影庭院盟主",
       "public_name": "时髦暴汉杀手（前世）、时髦盗贼杀手（幼时）、吉米那・塞涅、约翰·史密斯、铃木·霍普、开膛手杰克、纳佐诺・塞涅（第七卷）、漆黑之骑士（地球）、让·皮埃尔（漫画原创）",
       "relationships": [
         {
@@ -239,7 +239,7 @@
       ],
       "ln_bios": [
         {
-          "text": "为成为「影之实力者」反复修行，却因悲剧事故转生异世界。正为在异世界实现前世未能完成的梦想而奋斗。他是暗影花园创立者「暗影」的正体——但只是建了组织，君临却不统治，只想变身暗影、演影之实力者。",
+          "text": "为成为「影之实力者」反复修行，却因悲剧事故转生异世界。正为在异世界实现前世未能完成的梦想而奋斗。他是暗影庭院创立者「暗影」的正体——但只是建了组织，君临却不统治，只想变身暗影、演影之实力者。",
           "quote": "「路人也有路人的战斗」",
           "age": "15 岁",
           "sources": [
@@ -632,7 +632,7 @@
           "link_label": "轻小说设定卡 ↗"
         }
       ],
-      "bio_zh": "希德治愈的首位凭依者，负责暗影花园的实际运营。",
+      "bio_zh": "希德治愈的首位凭依者，负责暗影庭院的实际运营。",
       "age_summary": "13／15",
       "art_source": "https://www.shadow-garden-mog.jp/#character",
       "sources": [
@@ -823,7 +823,7 @@
       ],
       "ln_bios": [
         {
-          "text": "经希德的治疗（实验）从腐肉块中苏醒的精灵少女。因获救而深深感激，并心醉于希德。是暗影花园第一位成员、七阴第一席；希德什么都不做，她便成了实质上的统治者。暗影花园急速成长，也因她能干得过头。",
+          "text": "经希德的治疗（实验）从腐肉块中苏醒的精灵少女。因获救而深深感激，并心醉于希德。是暗影庭院第一位成员、七阴第一席；希德什么都不做，她便成了实质上的统治者。暗影庭院急速成长，也因她能干得过头。",
           "quote": "「若是你所望，我愿献上此命……」",
           "age": "15 岁",
           "sources": [
@@ -1494,7 +1494,7 @@
       ],
       "ln_bios": [
         {
-          "text": "七阴第三席，暗影花园的头脑与内政枢纽。表世界以三越商会会长「露娜」闻名。头脑出色，却严重运动音痴，战斗力居七阴之末。日夜锻炼梦想有朝一日与暗影并肩作战，但这份努力恐怕难以开花。",
+          "text": "七阴第三席，暗影庭院的头脑与内政枢纽。表世界以三越商会会长「露娜」闻名。头脑出色，却严重运动音痴，战斗力居七阴之末。日夜锻炼梦想有朝一日与暗影并肩作战，但这份努力恐怕难以开花。",
           "quote": "「让您久等了，主上」",
           "age": "17 岁",
           "sources": [
@@ -1668,7 +1668,7 @@
           "link_label": "轻小说设定卡 ↗"
         }
       ],
-      "bio_zh": "凭依后被逐出族群，获救后加入暗影花园。长于正面战斗。",
+      "bio_zh": "凭依后被逐出族群，获救后加入暗影庭院。长于正面战斗。",
       "age_summary": "13／15",
       "art_source": "https://www.shadow-garden-mog.jp/#character",
       "sources": [
@@ -2420,7 +2420,7 @@
           ]
         },
         {
-          "label": "直属部下（非花园）",
+          "label": "直属部下（非庭院）",
           "people": [
             "nina"
           ],
@@ -2490,7 +2490,7 @@
       ],
       "ln_bios": [
         {
-          "text": "七阴第六席，金豹族少女。寡言、冷静。战斗中挥洒剑与环刃等多种武器，天赋之高被称为「天赋的泽塔」，却因容易腻而不擅专精一事。在暗影花园发挥嗅觉担任间谍，各地有独立情报网与部下。",
+          "text": "七阴第六席，金豹族少女。寡言、冷静。战斗中挥洒剑与环刃等多种武器，天赋之高被称为「天赋的泽塔」，却因容易腻而不擅专精一事。在暗影庭院发挥嗅觉担任间谍，各地有独立情报网与部下。",
           "quote": "「一切罪孽，由我来背负」",
           "age": "17 岁",
           "sources": [
@@ -2786,7 +2786,7 @@
       ],
       "ln_bios": [
         {
-          "text": "七阴第七席，精灵。寡言、懒散、爱睡。在暗影花园主责研发，以「影之睿智」为据发明各种东西。为研究不惜牺牲，执着于解开影之睿智。希德觉得她「为少数所爱之物抛下其余」的生活方式与自己相似，却因对方总缠着要智慧而对她略显粗暴。",
+          "text": "七阴第七席，精灵。寡言、懒散、爱睡。在暗影庭院主责研发，以「影之睿智」为据发明各种东西。为研究不惜牺牲，执着于解开影之睿智。希德觉得她「为少数所爱之物抛下其余」的生活方式与自己相似，却因对方总缠着要智慧而对她略显粗暴。",
           "quote": "「影之睿智的发展，本来就会伴随牺牲啊」",
           "age": "17 岁",
           "sources": [
@@ -2884,10 +2884,10 @@
     },
     {
       "id": "iota",
-      "group": "暗影花园",
+      "group": "暗影庭院",
       "name_zh": "伊奥塔",
       "name_jp": "イオタ",
-      "affiliation": "暗影花园 · Numbers",
+      "affiliation": "暗影庭院 · Numbers",
       "birthday": {
         "month": 4,
         "day": 18
@@ -2912,7 +2912,7 @@
           "link_label": "查看原始截图 ↗"
         }
       ],
-      "bio_zh": "暗影花园 Numbers 9 号。原本是巡回各村、跳仪式之舞的森之民。",
+      "bio_zh": "暗影庭院 Numbers 9 号。原本是巡回各村、跳仪式之舞的森之民。",
       "age_summary": "20",
       "art_source": "https://www.shadow-garden-mog.jp/#character",
       "sources": [
@@ -3030,10 +3030,10 @@
     },
     {
       "id": "lambda",
-      "group": "暗影花园",
+      "group": "暗影庭院",
       "name_zh": "拉姆达",
       "name_jp": "ラムダ",
-      "affiliation": "暗影花园 · Numbers",
+      "affiliation": "暗影庭院 · Numbers",
       "birthday": {
         "month": 6,
         "day": 26
@@ -3204,10 +3204,10 @@
     },
     {
       "id": "nu",
-      "group": "暗影花园",
+      "group": "暗影庭院",
       "name_zh": "纽",
       "name_jp": "ニュー",
-      "affiliation": "暗影花园 · Numbers",
+      "affiliation": "暗影庭院 · Numbers",
       "birthday": {
         "month": 8,
         "day": 28
@@ -3377,10 +3377,10 @@
     },
     {
       "id": "pai",
-      "group": "暗影花园",
+      "group": "暗影庭院",
       "name_zh": "派",
       "name_jp": "パイ",
-      "affiliation": "暗影花园 · Numbers",
+      "affiliation": "暗影庭院 · Numbers",
       "birthday": null,
       "race": "犬型兽人",
       "cv": "高垣彩阳",
@@ -3452,10 +3452,10 @@
     },
     {
       "id": "sigma",
-      "group": "暗影花园",
+      "group": "暗影庭院",
       "name_zh": "西格玛",
       "name_jp": "シグマ",
-      "affiliation": "暗影花园 · Numbers",
+      "affiliation": "暗影庭院 · Numbers",
       "birthday": null,
       "race": null,
       "cv": "佐仓绫音",
@@ -3533,10 +3533,10 @@
     },
     {
       "id": "kai",
-      "group": "暗影花园",
+      "group": "暗影庭院",
       "name_zh": "凯",
       "name_jp": "カイ",
-      "affiliation": "暗影花园 · Numbers",
+      "affiliation": "暗影庭院 · Numbers",
       "birthday": {
         "month": 5,
         "day": 4
@@ -3689,7 +3689,7 @@
       ],
       "ln_bios": [
         {
-          "text": "金发短发的男装丽人。认真刻板，却意外害羞、容易脸红。作为暗影花园 Numbers，与欧米伽一同每日努力。",
+          "text": "金发短发的男装丽人。认真刻板，却意外害羞、容易脸红。作为暗影庭院 Numbers，与欧米伽一同每日努力。",
           "quote": "「让您久等了。伏特加马天尼」",
           "age": "23 岁",
           "sources": [
@@ -3706,10 +3706,10 @@
     },
     {
       "id": "omega",
-      "group": "暗影花园",
+      "group": "暗影庭院",
       "name_zh": "欧米伽",
       "name_jp": "オメガ",
-      "affiliation": "暗影花园 · Numbers",
+      "affiliation": "暗影庭院 · Numbers",
       "birthday": {
         "month": 12,
         "day": 4
@@ -3863,7 +3863,7 @@
       ],
       "ln_bios": [
         {
-          "text": "金银异色瞳的美丽半精灵。安静的特工型，却会因无聊笑话立刻笑出来，这点令她烦恼。作为暗影花园 Numbers，与凯一同每日努力。",
+          "text": "金银异色瞳的美丽半精灵。安静的特工型，却会因无聊笑话立刻笑出来，这点令她烦恼。作为暗影庭院 Numbers，与凯一同每日努力。",
           "quote": "「您还记得我，不胜荣幸。我是欧米伽」",
           "age": "24 岁",
           "sources": [
@@ -3880,10 +3880,10 @@
     },
     {
       "id": "victoria",
-      "group": "暗影花园",
+      "group": "暗影庭院",
       "name_zh": "维多利亚",
       "name_jp": "ウィクトーリア",
-      "affiliation": "暗影花园 · 559",
+      "affiliation": "暗影庭院 · 559",
       "birthday": {
         "month": 12,
         "day": 23
@@ -3912,7 +3912,7 @@
           "link_label": "轻小说设定卡 ↗"
         }
       ],
-      "bio_zh": "加入暗影花园前曾被称作圣女，后来成为实力出众的 559 号。",
+      "bio_zh": "加入暗影庭院前曾被称作圣女，后来成为实力出众的 559 号。",
       "age_summary": "16／18",
       "art_source": "https://www.shadow-garden-mog.jp/#character",
       "sources": [
@@ -3949,7 +3949,7 @@
       "art": "assets/mog/victoria-art.webp",
       "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-victoria-image.png?1748855469",
       "department": "谍报部",
-      "number_label": "559（暗影花园成员编号）",
+      "number_label": "559（暗影庭院成员编号）",
       "member_numbers": [
         559
       ],
@@ -4011,7 +4011,7 @@
       ],
       "ln_bios": [
         {
-          "text": "暗影花园 559 号。曾因凭依濒死，被暗影所救后对其异常崇拜。实力获七阴另眼相看，被寄予干部候补期望，也有人因其狂信而视为危险。出身多谜，据说曾被称作「圣女」。",
+          "text": "暗影庭院 559 号。曾因凭依濒死，被暗影所救后对其异常崇拜。实力获七阴另眼相看，被寄予干部候补期望，也有人因其狂信而视为危险。出身多谜，据说曾被称作「圣女」。",
           "quote": "「不配追随那一位的人，一律排除」",
           "age": "18 岁",
           "sources": [
@@ -4083,10 +4083,10 @@
     },
     {
       "id": "664",
-      "group": "暗影花园",
+      "group": "暗影庭院",
       "name_zh": "664",
       "name_jp": "664",
-      "affiliation": "暗影花园 · 666 所在小队",
+      "affiliation": "暗影庭院 · 666 所在小队",
       "birthday": {
         "month": 11,
         "day": 3
@@ -4162,7 +4162,7 @@
       "art": "assets/mog/664-art.webp",
       "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-664-image.png?1779694373",
       "department": "情报部 · 664 小队队长",
-      "number_label": "664（暗影花园成员编号）",
+      "number_label": "664（暗影庭院成员编号）",
       "member_numbers": [
         664
       ],
@@ -4230,7 +4230,7 @@
       ],
       "ln_bios": [
         {
-          "text": "暗影花园新人，与萝兹同队。担任分队长，一本正经但本性温柔。经验尚浅，教官评价很高，被寄予将来期望。",
+          "text": "暗影庭院新人，与萝兹同队。担任分队长，一本正经但本性温柔。经验尚浅，教官评价很高，被寄予将来期望。",
           "quote": "「禁止独断，知道吗？」",
           "age": "18 岁",
           "sources": [
@@ -4247,10 +4247,10 @@
     },
     {
       "id": "665",
-      "group": "暗影花园",
+      "group": "暗影庭院",
       "name_zh": "665",
       "name_jp": "665",
-      "affiliation": "暗影花园 · 666 所在小队",
+      "affiliation": "暗影庭院 · 666 所在小队",
       "birthday": {
         "month": 8,
         "day": 2
@@ -4327,7 +4327,7 @@
       "art": "assets/mog/665-art.webp",
       "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-665-image.png?1779694373",
       "department": "情报部 · 664 小队",
-      "number_label": "665（暗影花园成员编号）",
+      "number_label": "665（暗影庭院成员编号）",
       "member_numbers": [
         665
       ],
@@ -4401,7 +4401,7 @@
       ],
       "ln_bios": [
         {
-          "text": "暗影花园新人，与萝兹同队。性格悠闲，擅长支援。经验尚浅，教官评价很高，被寄予将来期望。",
+          "text": "暗影庭院新人，与萝兹同队。性格悠闲，擅长支援。经验尚浅，教官评价很高，被寄予将来期望。",
           "quote": "「早啊～ 666 号酱」",
           "age": "17 岁",
           "sources": [
@@ -4486,7 +4486,7 @@
       "art": "assets/mog/rose-art.webp",
       "art_url": "https://www.shadow-garden-mog.jp/wp-content/themes/officialsite/images/home/chara-rose-image.png?1748855469",
       "department": "情报部 · 664 小队",
-      "number_label": "666（暗影花园成员编号）",
+      "number_label": "666（暗影庭院成员编号）",
       "member_numbers": [
         666
       ],
@@ -8983,7 +8983,7 @@
       "anime_bios": [],
       "ln_bios": [
         {
-          "text": "出身履历一切不明的精灵美青年魔剑士。王位继承战中，三越商会为支援「远之清流的樱」而派去的骑士。正体是潜入精灵国、阻止迪亚波罗斯教团阴谋的阿尔法。暗影花园成立前，阿尔法名为「远之清流的桔梗」，与樱同属「远之清流」一族，为各自目的而合作。",
+          "text": "出身履历一切不明的精灵美青年魔剑士。王位继承战中，三越商会为支援「远之清流的樱」而派去的骑士。正体是潜入精灵国、阻止迪亚波罗斯教团阴谋的阿尔法。暗影庭院成立前，阿尔法名为「远之清流的桔梗」，与樱同属「远之清流」一族，为各自目的而合作。",
           "quote": "「这样就够了。不过是余兴」",
           "age": "24 岁",
           "sources": [
@@ -9434,7 +9434,7 @@
       "anime_bios": [],
       "ln_bios": [
         {
-          "text": "克莱尔的挚友，魔剑士学园三年级。自称「ボク」。个子小身材却好，穿着突显曲线。心肠软，常请希德在食堂吃饭；别人拜托的事几乎照做——潜入禁书库偷禁书、代写作业、制作小抄都干过。实际是泽塔的直属部下，任务是监视克莱尔；并非暗影花园成员，独自行动。左胸有神秘大伤疤。",
+          "text": "克莱尔的挚友，魔剑士学园三年级。自称「ボク」。个子小身材却好，穿着突显曲线。心肠软，常请希德在食堂吃饭；别人拜托的事几乎照做——潜入禁书库偷禁书、代写作业、制作小抄都干过。实际是泽塔的直属部下，任务是监视克莱尔；并非暗影庭院成员，独自行动。左胸有神秘大伤疤。",
           "quote": "「真是的，尽是吃亏的差事」",
           "age": "18 岁",
           "sources": [

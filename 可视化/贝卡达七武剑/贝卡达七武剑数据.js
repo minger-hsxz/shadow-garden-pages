@@ -22,11 +22,11 @@ window.begartaSevenSwords = {
       true_name: "卡伦·冯·赫尔佐克（カレン・フォン・ヘルツォーク）",
       tags: ["前成员"],
       status_key: "exited",
-      status: "已退出 · 加入暗影花园",
+      status: "已退出 · 加入暗影庭院",
       profile_id: "kai",
       icon: "../../角色设定卡/assets/mog/kai-icon.webp",
       summary:
-        "在暗影花园中隶属伊普西龙，常与欧米伽搭档。"
+        "在暗影庭院中隶属伊普西龙，常与欧米伽搭档。"
     },
     annerose: {
       id: "annerose",
